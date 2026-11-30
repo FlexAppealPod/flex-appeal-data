@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-11-29T06:48:34-07:00",
+    "generated_at": "2026-11-30T06:51:14-07:00",
     "season": 2026,
     "league": {
       "league_id": "1311998258079371264",
@@ -10,7 +10,7 @@
     "faab_budget": 100,
     "current_week": 12,
     "counts": {
-      "transactions": 387
+      "transactions": 388
     },
     "checks": {
       "faab_spent_matches_winning_bids": true,
@@ -28,6 +28,47 @@
     ]
   },
   "transactions": [
+    {
+      "id": "1432847443375980544",
+      "type": "free_agent",
+      "week": 12,
+      "sleeper_leg": 12,
+      "phase": "regular",
+      "created": "2026-11-29T12:19:20-07:00",
+      "processed": "2026-11-29T12:19:20-07:00",
+      "status": "complete",
+      "managers": [
+        {
+          "roster_id": 9,
+          "manager": "Vlad",
+          "team_name": "WHO’s YOUR VLADDY"
+        }
+      ],
+      "headline": "Vlad adds Chig Okonkwo / drops Mark Andrews",
+      "sides": [
+        {
+          "roster_id": 9,
+          "manager": "Vlad",
+          "team_name": "WHO’s YOUR VLADDY",
+          "adds": [
+            {
+              "player_id": "8210",
+              "name": "Chig Okonkwo",
+              "position": "TE",
+              "nfl_team": "WAS"
+            }
+          ],
+          "drops": [
+            {
+              "player_id": "5012",
+              "name": "Mark Andrews",
+              "position": "TE",
+              "nfl_team": "BAL"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "1431802890447507456",
       "type": "free_agent",
@@ -16162,19 +16203,19 @@
     "totals_by_type": {
       "trade": 24,
       "waiver": 101,
-      "free_agent": 260,
+      "free_agent": 261,
       "commissioner": 2,
-      "total": 387
+      "total": 388
     },
     "regular_season_totals_by_type": {
       "trade": 16,
       "waiver": 100,
-      "free_agent": 188,
+      "free_agent": 189,
       "commissioner": 2,
-      "total": 306
+      "total": 307
     },
     "totals_by_phase": {
-      "regular": 306,
+      "regular": 307,
       "preseason": 31,
       "offseason": 50
     },
@@ -16191,7 +16232,7 @@
       "9": 24,
       "10": 30,
       "11": 18,
-      "12": 4
+      "12": 5
     },
     "most_active_manager": {
       "managers": [
@@ -16471,13 +16512,13 @@
         "roster_id": 9,
         "manager": "Vlad",
         "team_name": "WHO’s YOUR VLADDY",
-        "transactions": 44,
-        "regular_season_transactions": 39,
+        "transactions": 45,
+        "regular_season_transactions": 40,
         "trades": 0,
         "waiver_claims": 15,
-        "free_agent_moves": 29,
-        "players_added": 37,
-        "players_dropped": 38
+        "free_agent_moves": 30,
+        "players_added": 38,
+        "players_dropped": 39
       },
       {
         "roster_id": 11,
