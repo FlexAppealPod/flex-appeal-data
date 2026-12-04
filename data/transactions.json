@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-03T06:52:49-07:00",
+    "generated_at": "2026-12-04T06:52:18-07:00",
     "season": 2026,
     "league": {
       "league_id": "1311998258079371264",
@@ -10,7 +10,7 @@
     "faab_budget": 100,
     "current_week": 13,
     "counts": {
-      "transactions": 402
+      "transactions": 403
     },
     "checks": {
       "faab_spent_matches_winning_bids": true,
@@ -28,6 +28,40 @@
     ]
   },
   "transactions": [
+    {
+      "id": "1434398711705800704",
+      "type": "free_agent",
+      "week": 13,
+      "sleeper_leg": 13,
+      "phase": "regular",
+      "created": "2026-12-03T19:03:32-07:00",
+      "processed": "2026-12-03T19:03:32-07:00",
+      "status": "complete",
+      "managers": [
+        {
+          "roster_id": 4,
+          "manager": "Lij",
+          "team_name": "Taylor Swift"
+        }
+      ],
+      "headline": "Lij adds Sam Roush",
+      "sides": [
+        {
+          "roster_id": 4,
+          "manager": "Lij",
+          "team_name": "Taylor Swift",
+          "adds": [
+            {
+              "player_id": "13322",
+              "name": "Sam Roush",
+              "position": "TE",
+              "nfl_team": "CHI"
+            }
+          ],
+          "drops": []
+        }
+      ]
+    },
     {
       "id": "1434024782948495360",
       "type": "free_agent",
@@ -1909,7 +1943,7 @@
               "player_id": "7561",
               "name": "Elijah Mitchell",
               "position": "RB",
-              "nfl_team": "PHI"
+              "nfl_team": "FA"
             }
           ]
         }
@@ -4541,7 +4575,7 @@
               "player_id": "7561",
               "name": "Elijah Mitchell",
               "position": "RB",
-              "nfl_team": "PHI"
+              "nfl_team": "FA"
             }
           ],
           "drops": []
@@ -10626,7 +10660,7 @@
               "player_id": "6828",
               "name": "AJ Dillon",
               "position": "RB",
-              "nfl_team": "FA"
+              "nfl_team": "PHI"
             }
           ]
         }
@@ -11242,7 +11276,7 @@
               "player_id": "6828",
               "name": "AJ Dillon",
               "position": "RB",
-              "nfl_team": "FA"
+              "nfl_team": "PHI"
             }
           ],
           "drops": []
@@ -16399,7 +16433,7 @@
               "player_id": "1233",
               "name": "Bobby Wagner",
               "position": "LB",
-              "nfl_team": "FA"
+              "nfl_team": "DET"
             }
           ]
         }
@@ -16776,19 +16810,19 @@
     "totals_by_type": {
       "trade": 24,
       "waiver": 109,
-      "free_agent": 267,
+      "free_agent": 268,
       "commissioner": 2,
-      "total": 402
+      "total": 403
     },
     "regular_season_totals_by_type": {
       "trade": 16,
       "waiver": 108,
-      "free_agent": 195,
+      "free_agent": 196,
       "commissioner": 2,
-      "total": 321
+      "total": 322
     },
     "totals_by_phase": {
-      "regular": 321,
+      "regular": 322,
       "preseason": 31,
       "offseason": 50
     },
@@ -16806,7 +16840,7 @@
       "10": 30,
       "11": 18,
       "12": 13,
-      "13": 6
+      "13": 7
     },
     "most_active_manager": {
       "managers": [
@@ -17171,12 +17205,12 @@
         "roster_id": 4,
         "manager": "Lij",
         "team_name": "Taylor Swift",
-        "transactions": 15,
-        "regular_season_transactions": 9,
+        "transactions": 16,
+        "regular_season_transactions": 10,
         "trades": 4,
         "waiver_claims": 1,
-        "free_agent_moves": 10,
-        "players_added": 7,
+        "free_agent_moves": 11,
+        "players_added": 8,
         "players_dropped": 12
       }
     ]
