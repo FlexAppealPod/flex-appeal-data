@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-04T06:52:18-07:00",
+    "generated_at": "2026-12-05T06:49:18-07:00",
     "season": 2026,
     "league": {
       "league_id": "1311998258079371264",
@@ -10,7 +10,7 @@
     "faab_budget": 100,
     "current_week": 13,
     "counts": {
-      "transactions": 403
+      "transactions": 405
     },
     "checks": {
       "faab_spent_matches_winning_bids": true,
@@ -28,6 +28,88 @@
     ]
   },
   "transactions": [
+    {
+      "id": "1434695952484044800",
+      "type": "free_agent",
+      "week": 13,
+      "sleeper_leg": 13,
+      "phase": "regular",
+      "created": "2026-12-04T14:44:39-07:00",
+      "processed": "2026-12-04T14:44:39-07:00",
+      "status": "complete",
+      "managers": [
+        {
+          "roster_id": 11,
+          "manager": "Brett",
+          "team_name": "Paper Kings"
+        }
+      ],
+      "headline": "Brett adds Pat Bryant / drops Cam Ward",
+      "sides": [
+        {
+          "roster_id": 11,
+          "manager": "Brett",
+          "team_name": "Paper Kings",
+          "adds": [
+            {
+              "player_id": "12492",
+              "name": "Pat Bryant",
+              "position": "WR",
+              "nfl_team": "DEN"
+            }
+          ],
+          "drops": [
+            {
+              "player_id": "12522",
+              "name": "Cam Ward",
+              "position": "QB",
+              "nfl_team": "TEN"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1434688227255533568",
+      "type": "free_agent",
+      "week": 13,
+      "sleeper_leg": 13,
+      "phase": "regular",
+      "created": "2026-12-04T14:13:57-07:00",
+      "processed": "2026-12-04T14:13:57-07:00",
+      "status": "complete",
+      "managers": [
+        {
+          "roster_id": 11,
+          "manager": "Brett",
+          "team_name": "Paper Kings"
+        }
+      ],
+      "headline": "Brett adds Devin Singletary / drops Tyrone Tracy Jr.",
+      "sides": [
+        {
+          "roster_id": 11,
+          "manager": "Brett",
+          "team_name": "Paper Kings",
+          "adds": [
+            {
+              "player_id": "6130",
+              "name": "Devin Singletary",
+              "position": "RB",
+              "nfl_team": "NYG"
+            }
+          ],
+          "drops": [
+            {
+              "player_id": "11655",
+              "name": "Tyrone Tracy Jr.",
+              "position": "RB",
+              "nfl_team": "NYG"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "1434398711705800704",
       "type": "free_agent",
@@ -10641,7 +10723,7 @@
           "team_name": "Rolling With Mahomies"
         }
       ],
-      "headline": "Matt Z adds Kyle Pitts Sr. / drops AJ Dillon ($2 FAAB)",
+      "headline": "Matt Z adds Kyle Pitts Sr. / drops A.J. Dillon ($2 FAAB)",
       "sides": [
         {
           "roster_id": 2,
@@ -10658,7 +10740,7 @@
           "drops": [
             {
               "player_id": "6828",
-              "name": "AJ Dillon",
+              "name": "A.J. Dillon",
               "position": "RB",
               "nfl_team": "PHI"
             }
@@ -11265,7 +11347,7 @@
           "team_name": "Rolling With Mahomies"
         }
       ],
-      "headline": "Matt Z adds AJ Dillon",
+      "headline": "Matt Z adds A.J. Dillon",
       "sides": [
         {
           "roster_id": 2,
@@ -11274,7 +11356,7 @@
           "adds": [
             {
               "player_id": "6828",
-              "name": "AJ Dillon",
+              "name": "A.J. Dillon",
               "position": "RB",
               "nfl_team": "PHI"
             }
@@ -16810,19 +16892,19 @@
     "totals_by_type": {
       "trade": 24,
       "waiver": 109,
-      "free_agent": 268,
+      "free_agent": 270,
       "commissioner": 2,
-      "total": 403
+      "total": 405
     },
     "regular_season_totals_by_type": {
       "trade": 16,
       "waiver": 108,
-      "free_agent": 196,
+      "free_agent": 198,
       "commissioner": 2,
-      "total": 322
+      "total": 324
     },
     "totals_by_phase": {
-      "regular": 322,
+      "regular": 324,
       "preseason": 31,
       "offseason": 50
     },
@@ -16840,7 +16922,7 @@
       "10": 30,
       "11": 18,
       "12": 13,
-      "13": 7
+      "13": 9
     },
     "most_active_manager": {
       "managers": [
@@ -16851,9 +16933,9 @@
     },
     "most_active_manager_regular_season": {
       "managers": [
-        "Matt Z"
+        "Brett"
       ],
-      "count": 47
+      "count": 48
     },
     "most_trades": {
       "managers": [
@@ -16903,6 +16985,17 @@
         ]
       },
       {
+        "player_id": "6130",
+        "name": "Devin Singletary",
+        "position": "RB",
+        "nfl_team": "NYG",
+        "adds": 4,
+        "added_by": [
+          "Brett",
+          "Vlad"
+        ]
+      },
+      {
         "player_id": "12504",
         "name": "Kaleb Johnson",
         "position": "RB",
@@ -16912,6 +17005,18 @@
           "Matt A",
           "Brett",
           "Jake"
+        ]
+      },
+      {
+        "player_id": "12492",
+        "name": "Pat Bryant",
+        "position": "WR",
+        "nfl_team": "DEN",
+        "adds": 4,
+        "added_by": [
+          "Brett",
+          "Vlad",
+          "Matt Z"
         ]
       },
       {
@@ -16970,29 +17075,6 @@
           "Juan",
           "Vlad",
           "Matt Z"
-        ]
-      },
-      {
-        "player_id": "6130",
-        "name": "Devin Singletary",
-        "position": "RB",
-        "nfl_team": "NYG",
-        "adds": 3,
-        "added_by": [
-          "Brett",
-          "Vlad"
-        ]
-      },
-      {
-        "player_id": "5332",
-        "name": "Foyesade Oluokun",
-        "position": "LB",
-        "nfl_team": "JAX",
-        "adds": 3,
-        "added_by": [
-          "Matt Z",
-          "Derek",
-          "Vlad"
         ]
       }
     ],
@@ -17109,13 +17191,13 @@
         "roster_id": 11,
         "manager": "Brett",
         "team_name": "Paper Kings",
-        "transactions": 48,
-        "regular_season_transactions": 46,
+        "transactions": 50,
+        "regular_season_transactions": 48,
         "trades": 3,
         "waiver_claims": 21,
-        "free_agent_moves": 22,
-        "players_added": 38,
-        "players_dropped": 39
+        "free_agent_moves": 24,
+        "players_added": 40,
+        "players_dropped": 41
       },
       {
         "roster_id": 7,
