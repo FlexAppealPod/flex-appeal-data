@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-05T06:49:18-07:00",
+    "generated_at": "2026-12-06T06:51:30-07:00",
     "season": 2026,
     "league": {
       "league_id": "1311998258079371264",
@@ -10,7 +10,7 @@
     "faab_budget": 100,
     "current_week": 13,
     "counts": {
-      "transactions": 405
+      "transactions": 407
     },
     "checks": {
       "faab_spent_matches_winning_bids": true,
@@ -28,6 +28,88 @@
     ]
   },
   "transactions": [
+    {
+      "id": "1435298376953372673",
+      "type": "free_agent",
+      "week": 13,
+      "sleeper_leg": 13,
+      "phase": "regular",
+      "created": "2026-12-06T06:38:28-07:00",
+      "processed": "2026-12-06T06:38:28-07:00",
+      "status": "complete",
+      "managers": [
+        {
+          "roster_id": 8,
+          "manager": "Matt A",
+          "team_name": "CTE"
+        }
+      ],
+      "headline": "Matt A adds Emanuel Wilson / drops Evan Engram",
+      "sides": [
+        {
+          "roster_id": 8,
+          "manager": "Matt A",
+          "team_name": "CTE",
+          "adds": [
+            {
+              "player_id": "11435",
+              "name": "Emanuel Wilson",
+              "position": "RB",
+              "nfl_team": "SEA"
+            }
+          ],
+          "drops": [
+            {
+              "player_id": "4066",
+              "name": "Evan Engram",
+              "position": "TE",
+              "nfl_team": "DEN"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1435298242718867456",
+      "type": "free_agent",
+      "week": 13,
+      "sleeper_leg": 13,
+      "phase": "regular",
+      "created": "2026-12-06T06:37:56-07:00",
+      "processed": "2026-12-06T06:37:56-07:00",
+      "status": "complete",
+      "managers": [
+        {
+          "roster_id": 8,
+          "manager": "Matt A",
+          "team_name": "CTE"
+        }
+      ],
+      "headline": "Matt A adds Bo Nix / drops Bryce Young",
+      "sides": [
+        {
+          "roster_id": 8,
+          "manager": "Matt A",
+          "team_name": "CTE",
+          "adds": [
+            {
+              "player_id": "11563",
+              "name": "Bo Nix",
+              "position": "QB",
+              "nfl_team": "DEN"
+            }
+          ],
+          "drops": [
+            {
+              "player_id": "9228",
+              "name": "Bryce Young",
+              "position": "QB",
+              "nfl_team": "CAR"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "1434695952484044800",
       "type": "free_agent",
@@ -16892,19 +16974,19 @@
     "totals_by_type": {
       "trade": 24,
       "waiver": 109,
-      "free_agent": 270,
+      "free_agent": 272,
       "commissioner": 2,
-      "total": 405
+      "total": 407
     },
     "regular_season_totals_by_type": {
       "trade": 16,
       "waiver": 108,
-      "free_agent": 198,
+      "free_agent": 200,
       "commissioner": 2,
-      "total": 324
+      "total": 326
     },
     "totals_by_phase": {
-      "regular": 324,
+      "regular": 326,
       "preseason": 31,
       "offseason": 50
     },
@@ -16922,7 +17004,7 @@
       "10": 30,
       "11": 18,
       "12": 13,
-      "13": 9
+      "13": 11
     },
     "most_active_manager": {
       "managers": [
@@ -17122,6 +17204,13 @@
         "drops": 3
       },
       {
+        "player_id": "9228",
+        "name": "Bryce Young",
+        "position": "QB",
+        "nfl_team": "CAR",
+        "drops": 3
+      },
+      {
         "player_id": "12578",
         "name": "Carson Schwesinger",
         "position": "LB",
@@ -17140,13 +17229,6 @@
         "name": "Devin Singletary",
         "position": "RB",
         "nfl_team": "NYG",
-        "drops": 3
-      },
-      {
-        "player_id": "5332",
-        "name": "Foyesade Oluokun",
-        "position": "LB",
-        "nfl_team": "JAX",
         "drops": 3
       }
     ],
@@ -17251,13 +17333,13 @@
         "roster_id": 8,
         "manager": "Matt A",
         "team_name": "CTE",
-        "transactions": 21,
-        "regular_season_transactions": 17,
+        "transactions": 23,
+        "regular_season_transactions": 19,
         "trades": 3,
         "waiver_claims": 7,
-        "free_agent_moves": 11,
-        "players_added": 17,
-        "players_dropped": 18
+        "free_agent_moves": 13,
+        "players_added": 19,
+        "players_dropped": 20
       },
       {
         "roster_id": 10,
