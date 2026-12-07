@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-06T06:51:30-07:00",
+    "generated_at": "2026-12-07T06:54:33-07:00",
     "season": 2026,
     "league": {
       "league_id": "1311998258079371264",
@@ -10,7 +10,7 @@
     "faab_budget": 100,
     "current_week": 13,
     "counts": {
-      "transactions": 407
+      "transactions": 408
     },
     "checks": {
       "faab_spent_matches_winning_bids": true,
@@ -28,6 +28,47 @@
     ]
   },
   "transactions": [
+    {
+      "id": "1435359696717377536",
+      "type": "free_agent",
+      "week": 13,
+      "sleeper_leg": 13,
+      "phase": "regular",
+      "created": "2026-12-06T10:42:08-07:00",
+      "processed": "2026-12-06T10:42:08-07:00",
+      "status": "complete",
+      "managers": [
+        {
+          "roster_id": 11,
+          "manager": "Brett",
+          "team_name": "Paper Kings"
+        }
+      ],
+      "headline": "Brett adds Jonathon Brooks / drops Pat Bryant",
+      "sides": [
+        {
+          "roster_id": 11,
+          "manager": "Brett",
+          "team_name": "Paper Kings",
+          "adds": [
+            {
+              "player_id": "11583",
+              "name": "Jonathon Brooks",
+              "position": "RB",
+              "nfl_team": "CAR"
+            }
+          ],
+          "drops": [
+            {
+              "player_id": "12492",
+              "name": "Pat Bryant",
+              "position": "WR",
+              "nfl_team": "DEN"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "1435298376953372673",
       "type": "free_agent",
@@ -16974,19 +17015,19 @@
     "totals_by_type": {
       "trade": 24,
       "waiver": 109,
-      "free_agent": 272,
+      "free_agent": 273,
       "commissioner": 2,
-      "total": 407
+      "total": 408
     },
     "regular_season_totals_by_type": {
       "trade": 16,
       "waiver": 108,
-      "free_agent": 200,
+      "free_agent": 201,
       "commissioner": 2,
-      "total": 326
+      "total": 327
     },
     "totals_by_phase": {
-      "regular": 326,
+      "regular": 327,
       "preseason": 31,
       "offseason": 50
     },
@@ -17004,7 +17045,7 @@
       "10": 30,
       "11": 18,
       "12": 13,
-      "13": 11
+      "13": 12
     },
     "most_active_manager": {
       "managers": [
@@ -17017,7 +17058,7 @@
       "managers": [
         "Brett"
       ],
-      "count": 48
+      "count": 49
     },
     "most_trades": {
       "managers": [
@@ -17183,6 +17224,13 @@
         "drops": 4
       },
       {
+        "player_id": "12492",
+        "name": "Pat Bryant",
+        "position": "WR",
+        "nfl_team": "DEN",
+        "drops": 4
+      },
+      {
         "player_id": "8676",
         "name": "Rashid Shaheed",
         "position": "WR",
@@ -17222,13 +17270,6 @@
         "name": "Deshaun Watson",
         "position": "QB",
         "nfl_team": "CLE",
-        "drops": 3
-      },
-      {
-        "player_id": "6130",
-        "name": "Devin Singletary",
-        "position": "RB",
-        "nfl_team": "NYG",
         "drops": 3
       }
     ],
@@ -17273,13 +17314,13 @@
         "roster_id": 11,
         "manager": "Brett",
         "team_name": "Paper Kings",
-        "transactions": 50,
-        "regular_season_transactions": 48,
+        "transactions": 51,
+        "regular_season_transactions": 49,
         "trades": 3,
         "waiver_claims": 21,
-        "free_agent_moves": 24,
-        "players_added": 40,
-        "players_dropped": 41
+        "free_agent_moves": 25,
+        "players_added": 41,
+        "players_dropped": 42
       },
       {
         "roster_id": 7,
