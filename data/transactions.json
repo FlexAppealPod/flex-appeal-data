@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-07T06:54:33-07:00",
+    "generated_at": "2026-12-08T06:50:00-07:00",
     "season": 2026,
     "league": {
       "league_id": "1311998258079371264",
@@ -8,9 +8,9 @@
       "waiver_type": "FAAB"
     },
     "faab_budget": 100,
-    "current_week": 13,
+    "current_week": 14,
     "counts": {
-      "transactions": 408
+      "transactions": 409
     },
     "checks": {
       "faab_spent_matches_winning_bids": true,
@@ -28,6 +28,47 @@
     ]
   },
   "transactions": [
+    {
+      "id": "1435685220106911744",
+      "type": "free_agent",
+      "week": 13,
+      "sleeper_leg": 13,
+      "phase": "regular",
+      "created": "2026-12-07T08:15:39-07:00",
+      "processed": "2026-12-07T08:15:39-07:00",
+      "status": "complete",
+      "managers": [
+        {
+          "roster_id": 8,
+          "manager": "Matt A",
+          "team_name": "CTE"
+        }
+      ],
+      "headline": "Matt A adds Rashid Shaheed / drops Jack Bech",
+      "sides": [
+        {
+          "roster_id": 8,
+          "manager": "Matt A",
+          "team_name": "CTE",
+          "adds": [
+            {
+              "player_id": "8676",
+              "name": "Rashid Shaheed",
+              "position": "WR",
+              "nfl_team": "SEA"
+            }
+          ],
+          "drops": [
+            {
+              "player_id": "12483",
+              "name": "Jack Bech",
+              "position": "WR",
+              "nfl_team": "LV"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "1435359696717377536",
       "type": "free_agent",
@@ -17015,19 +17056,19 @@
     "totals_by_type": {
       "trade": 24,
       "waiver": 109,
-      "free_agent": 273,
+      "free_agent": 274,
       "commissioner": 2,
-      "total": 408
+      "total": 409
     },
     "regular_season_totals_by_type": {
       "trade": 16,
       "waiver": 108,
-      "free_agent": 201,
+      "free_agent": 202,
       "commissioner": 2,
-      "total": 327
+      "total": 328
     },
     "totals_by_phase": {
-      "regular": 327,
+      "regular": 328,
       "preseason": 31,
       "offseason": 50
     },
@@ -17045,7 +17086,7 @@
       "10": 30,
       "11": 18,
       "12": 13,
-      "13": 12
+      "13": 13
     },
     "most_active_manager": {
       "managers": [
@@ -17143,6 +17184,18 @@
         ]
       },
       {
+        "player_id": "8676",
+        "name": "Rashid Shaheed",
+        "position": "WR",
+        "nfl_team": "SEA",
+        "adds": 4,
+        "added_by": [
+          "Matt A",
+          "Derek",
+          "Matt Z"
+        ]
+      },
+      {
         "player_id": "11625",
         "name": "Adonai Mitchell",
         "position": "WR",
@@ -17186,18 +17239,6 @@
           "Matt A",
           "Vlad",
           "Jake"
-        ]
-      },
-      {
-        "player_id": "4017",
-        "name": "Deshaun Watson",
-        "position": "QB",
-        "nfl_team": "CLE",
-        "adds": 3,
-        "added_by": [
-          "Juan",
-          "Vlad",
-          "Matt Z"
         ]
       }
     ],
@@ -17374,13 +17415,13 @@
         "roster_id": 8,
         "manager": "Matt A",
         "team_name": "CTE",
-        "transactions": 23,
-        "regular_season_transactions": 19,
+        "transactions": 24,
+        "regular_season_transactions": 20,
         "trades": 3,
         "waiver_claims": 7,
-        "free_agent_moves": 13,
-        "players_added": 19,
-        "players_dropped": 20
+        "free_agent_moves": 14,
+        "players_added": 20,
+        "players_dropped": 21
       },
       {
         "roster_id": 10,
