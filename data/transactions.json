@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-09T06:49:55-07:00",
+    "generated_at": "2026-12-10T06:48:25-07:00",
     "season": 2026,
     "league": {
       "league_id": "1311998258079371264",
@@ -10,7 +10,7 @@
     "faab_budget": 100,
     "current_week": 14,
     "counts": {
-      "transactions": 420
+      "transactions": 421
     },
     "checks": {
       "faab_spent_matches_winning_bids": true,
@@ -28,6 +28,47 @@
     ]
   },
   "transactions": [
+    {
+      "id": "1436409596460687360",
+      "type": "free_agent",
+      "week": 14,
+      "sleeper_leg": 14,
+      "phase": "regular",
+      "created": "2026-12-09T08:14:04-07:00",
+      "processed": "2026-12-09T08:14:04-07:00",
+      "status": "complete",
+      "managers": [
+        {
+          "roster_id": 1,
+          "manager": "Jake",
+          "team_name": "Top Play"
+        }
+      ],
+      "headline": "Jake adds Sione Vaki / drops Tutu Atwell",
+      "sides": [
+        {
+          "roster_id": 1,
+          "manager": "Jake",
+          "team_name": "Top Play",
+          "adds": [
+            {
+              "player_id": "11729",
+              "name": "Sione Vaki",
+              "position": "RB",
+              "nfl_team": "DET"
+            }
+          ],
+          "drops": [
+            {
+              "player_id": "7562",
+              "name": "Tutu Atwell",
+              "position": "WR",
+              "nfl_team": "LAR"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "1436353078465957888",
       "type": "free_agent",
@@ -166,7 +207,7 @@
               "player_id": "4018",
               "name": "Joe Mixon",
               "position": "RB",
-              "nfl_team": "FA"
+              "nfl_team": "SEA"
             }
           ],
           "drops": []
@@ -9682,7 +9723,7 @@
               "player_id": "4018",
               "name": "Joe Mixon",
               "position": "RB",
-              "nfl_team": "FA"
+              "nfl_team": "SEA"
             }
           ]
         }
@@ -10238,7 +10279,7 @@
               "player_id": "4018",
               "name": "Joe Mixon",
               "position": "RB",
-              "nfl_team": "FA"
+              "nfl_team": "SEA"
             }
           ],
           "drops": [
@@ -17463,19 +17504,19 @@
     "totals_by_type": {
       "trade": 24,
       "waiver": 115,
-      "free_agent": 279,
+      "free_agent": 280,
       "commissioner": 2,
-      "total": 420
+      "total": 421
     },
     "regular_season_totals_by_type": {
       "trade": 16,
       "waiver": 114,
-      "free_agent": 207,
+      "free_agent": 208,
       "commissioner": 2,
-      "total": 339
+      "total": 340
     },
     "totals_by_phase": {
-      "regular": 339,
+      "regular": 340,
       "preseason": 31,
       "offseason": 50
     },
@@ -17494,7 +17535,7 @@
       "11": 18,
       "12": 13,
       "13": 22,
-      "14": 2
+      "14": 3
     },
     "most_active_manager": {
       "managers": [
@@ -17736,6 +17777,18 @@
         "players_dropped": 44
       },
       {
+        "roster_id": 1,
+        "manager": "Jake",
+        "team_name": "Top Play",
+        "transactions": 54,
+        "regular_season_transactions": 42,
+        "trades": 6,
+        "waiver_claims": 9,
+        "free_agent_moves": 39,
+        "players_added": 42,
+        "players_dropped": 48
+      },
+      {
         "roster_id": 2,
         "manager": "Matt Z",
         "team_name": "Rolling With Mahomies",
@@ -17746,18 +17799,6 @@
         "free_agent_moves": 40,
         "players_added": 35,
         "players_dropped": 37
-      },
-      {
-        "roster_id": 1,
-        "manager": "Jake",
-        "team_name": "Top Play",
-        "transactions": 53,
-        "regular_season_transactions": 41,
-        "trades": 6,
-        "waiver_claims": 9,
-        "free_agent_moves": 38,
-        "players_added": 41,
-        "players_dropped": 47
       },
       {
         "roster_id": 6,
