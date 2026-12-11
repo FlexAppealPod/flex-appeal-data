@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-10T06:48:25-07:00",
+    "generated_at": "2026-12-11T06:51:04-07:00",
     "season": 2026,
     "league": {
       "league_id": "1311998258079371264",
@@ -10,7 +10,7 @@
     "faab_budget": 100,
     "current_week": 14,
     "counts": {
-      "transactions": 421
+      "transactions": 424
     },
     "checks": {
       "faab_spent_matches_winning_bids": true,
@@ -28,6 +28,122 @@
     ]
   },
   "transactions": [
+    {
+      "id": "1436946242172121088",
+      "type": "free_agent",
+      "week": 14,
+      "sleeper_leg": 14,
+      "phase": "regular",
+      "created": "2026-12-10T19:46:30-07:00",
+      "processed": "2026-12-10T19:46:30-07:00",
+      "status": "complete",
+      "managers": [
+        {
+          "roster_id": 6,
+          "manager": "Juan",
+          "team_name": "Red Cross"
+        }
+      ],
+      "headline": "Juan adds T.J. Watt / drops Kimani Vidal",
+      "sides": [
+        {
+          "roster_id": 6,
+          "manager": "Juan",
+          "team_name": "Red Cross",
+          "adds": [
+            {
+              "player_id": "4070",
+              "name": "T.J. Watt",
+              "position": "LB",
+              "nfl_team": "PIT"
+            }
+          ],
+          "drops": [
+            {
+              "player_id": "11647",
+              "name": "Kimani Vidal",
+              "position": "RB",
+              "nfl_team": "LAC"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1436879348765319168",
+      "type": "free_agent",
+      "week": 14,
+      "sleeper_leg": 14,
+      "phase": "regular",
+      "created": "2026-12-10T15:20:41-07:00",
+      "processed": "2026-12-10T15:20:41-07:00",
+      "status": "complete",
+      "managers": [
+        {
+          "roster_id": 5,
+          "manager": "Doug",
+          "team_name": "9 - 5"
+        }
+      ],
+      "headline": "Doug drops AJ Barner",
+      "sides": [
+        {
+          "roster_id": 5,
+          "manager": "Doug",
+          "team_name": "9 - 5",
+          "adds": [],
+          "drops": [
+            {
+              "player_id": "11603",
+              "name": "AJ Barner",
+              "position": "TE",
+              "nfl_team": "SEA"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1436812822687264768",
+      "type": "free_agent",
+      "week": 14,
+      "sleeper_leg": 14,
+      "phase": "regular",
+      "created": "2026-12-10T10:56:20-07:00",
+      "processed": "2026-12-10T10:56:20-07:00",
+      "status": "complete",
+      "managers": [
+        {
+          "roster_id": 11,
+          "manager": "Brett",
+          "team_name": "Paper Kings"
+        }
+      ],
+      "headline": "Brett adds Isiah Pacheco / drops Harrison Wallace III",
+      "sides": [
+        {
+          "roster_id": 11,
+          "manager": "Brett",
+          "team_name": "Paper Kings",
+          "adds": [
+            {
+              "player_id": "8205",
+              "name": "Isiah Pacheco",
+              "position": "RB",
+              "nfl_team": "DET"
+            }
+          ],
+          "drops": [
+            {
+              "player_id": "13670",
+              "name": "Harrison Wallace III",
+              "position": "WR",
+              "nfl_team": "ARI"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "1436409596460687360",
       "type": "free_agent",
@@ -17504,19 +17620,19 @@
     "totals_by_type": {
       "trade": 24,
       "waiver": 115,
-      "free_agent": 280,
+      "free_agent": 283,
       "commissioner": 2,
-      "total": 421
+      "total": 424
     },
     "regular_season_totals_by_type": {
       "trade": 16,
       "waiver": 114,
-      "free_agent": 208,
+      "free_agent": 211,
       "commissioner": 2,
-      "total": 340
+      "total": 343
     },
     "totals_by_phase": {
-      "regular": 340,
+      "regular": 343,
       "preseason": 31,
       "offseason": 50
     },
@@ -17535,19 +17651,19 @@
       "11": 18,
       "12": 13,
       "13": 22,
-      "14": 3
+      "14": 6
     },
     "most_active_manager": {
       "managers": [
         "Brett"
       ],
-      "count": 55
+      "count": 56
     },
     "most_active_manager_regular_season": {
       "managers": [
         "Brett"
       ],
-      "count": 53
+      "count": 54
     },
     "most_trades": {
       "managers": [
@@ -17768,13 +17884,13 @@
         "roster_id": 11,
         "manager": "Brett",
         "team_name": "Paper Kings",
-        "transactions": 55,
-        "regular_season_transactions": 53,
+        "transactions": 56,
+        "regular_season_transactions": 54,
         "trades": 3,
         "waiver_claims": 23,
-        "free_agent_moves": 27,
-        "players_added": 43,
-        "players_dropped": 44
+        "free_agent_moves": 28,
+        "players_added": 44,
+        "players_dropped": 45
       },
       {
         "roster_id": 1,
@@ -17789,6 +17905,18 @@
         "players_dropped": 48
       },
       {
+        "roster_id": 6,
+        "manager": "Juan",
+        "team_name": "Red Cross",
+        "transactions": 54,
+        "regular_season_transactions": 45,
+        "trades": 10,
+        "waiver_claims": 14,
+        "free_agent_moves": 30,
+        "players_added": 42,
+        "players_dropped": 47
+      },
+      {
         "roster_id": 2,
         "manager": "Matt Z",
         "team_name": "Rolling With Mahomies",
@@ -17799,18 +17927,6 @@
         "free_agent_moves": 40,
         "players_added": 35,
         "players_dropped": 37
-      },
-      {
-        "roster_id": 6,
-        "manager": "Juan",
-        "team_name": "Red Cross",
-        "transactions": 53,
-        "regular_season_transactions": 44,
-        "trades": 10,
-        "waiver_claims": 14,
-        "free_agent_moves": 29,
-        "players_added": 41,
-        "players_dropped": 46
       },
       {
         "roster_id": 7,
@@ -17840,13 +17956,13 @@
         "roster_id": 5,
         "manager": "Doug",
         "team_name": "9 - 5",
-        "transactions": 31,
-        "regular_season_transactions": 20,
+        "transactions": 32,
+        "regular_season_transactions": 21,
         "trades": 3,
         "waiver_claims": 8,
-        "free_agent_moves": 20,
+        "free_agent_moves": 21,
         "players_added": 23,
-        "players_dropped": 26
+        "players_dropped": 27
       },
       {
         "roster_id": 12,
