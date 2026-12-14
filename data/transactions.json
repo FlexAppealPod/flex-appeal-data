@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-13T06:57:20-07:00",
+    "generated_at": "2026-12-14T06:47:57-07:00",
     "season": 2026,
     "league": {
       "league_id": "1311998258079371264",
@@ -10,7 +10,7 @@
     "faab_budget": 100,
     "current_week": 14,
     "counts": {
-      "transactions": 424
+      "transactions": 426
     },
     "checks": {
       "faab_spent_matches_winning_bids": true,
@@ -28,6 +28,81 @@
     ]
   },
   "transactions": [
+    {
+      "id": "1437879501001355264",
+      "type": "free_agent",
+      "week": 14,
+      "sleeper_leg": 14,
+      "phase": "regular",
+      "created": "2026-12-13T09:34:56-07:00",
+      "processed": "2026-12-13T09:34:56-07:00",
+      "status": "complete",
+      "managers": [
+        {
+          "roster_id": 1,
+          "manager": "Jake",
+          "team_name": "Top Play"
+        }
+      ],
+      "headline": "Jake adds Elic Ayomanor / drops Tyler Higbee",
+      "sides": [
+        {
+          "roster_id": 1,
+          "manager": "Jake",
+          "team_name": "Top Play",
+          "adds": [
+            {
+              "player_id": "12499",
+              "name": "Elic Ayomanor",
+              "position": "WR",
+              "nfl_team": "TEN"
+            }
+          ],
+          "drops": [
+            {
+              "player_id": "3271",
+              "name": "Tyler Higbee",
+              "position": "TE",
+              "nfl_team": "LAR"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1437862417513078784",
+      "type": "free_agent",
+      "week": 14,
+      "sleeper_leg": 14,
+      "phase": "regular",
+      "created": "2026-12-13T08:27:03-07:00",
+      "processed": "2026-12-13T08:27:03-07:00",
+      "status": "complete",
+      "managers": [
+        {
+          "roster_id": 4,
+          "manager": "Lij",
+          "team_name": "Taylor Swift"
+        }
+      ],
+      "headline": "Lij adds Salvon Ahmed",
+      "sides": [
+        {
+          "roster_id": 4,
+          "manager": "Lij",
+          "team_name": "Taylor Swift",
+          "adds": [
+            {
+              "player_id": "6918",
+              "name": "Salvon Ahmed",
+              "position": "RB",
+              "nfl_team": "CHI"
+            }
+          ],
+          "drops": []
+        }
+      ]
+    },
     {
       "id": "1436946242172121088",
       "type": "free_agent",
@@ -17620,19 +17695,19 @@
     "totals_by_type": {
       "trade": 24,
       "waiver": 115,
-      "free_agent": 283,
+      "free_agent": 285,
       "commissioner": 2,
-      "total": 424
+      "total": 426
     },
     "regular_season_totals_by_type": {
       "trade": 16,
       "waiver": 114,
-      "free_agent": 211,
+      "free_agent": 213,
       "commissioner": 2,
-      "total": 343
+      "total": 345
     },
     "totals_by_phase": {
-      "regular": 343,
+      "regular": 345,
       "preseason": 31,
       "offseason": 50
     },
@@ -17651,7 +17726,7 @@
       "11": 18,
       "12": 13,
       "13": 22,
-      "14": 6
+      "14": 8
     },
     "most_active_manager": {
       "managers": [
@@ -17896,13 +17971,13 @@
         "roster_id": 1,
         "manager": "Jake",
         "team_name": "Top Play",
-        "transactions": 54,
-        "regular_season_transactions": 42,
+        "transactions": 55,
+        "regular_season_transactions": 43,
         "trades": 6,
         "waiver_claims": 9,
-        "free_agent_moves": 39,
-        "players_added": 42,
-        "players_dropped": 48
+        "free_agent_moves": 40,
+        "players_added": 43,
+        "players_dropped": 49
       },
       {
         "roster_id": 6,
@@ -18004,12 +18079,12 @@
         "roster_id": 4,
         "manager": "Lij",
         "team_name": "Taylor Swift",
-        "transactions": 18,
-        "regular_season_transactions": 12,
+        "transactions": 19,
+        "regular_season_transactions": 13,
         "trades": 4,
         "waiver_claims": 2,
-        "free_agent_moves": 12,
-        "players_added": 9,
+        "free_agent_moves": 13,
+        "players_added": 10,
         "players_dropped": 13
       },
       {
