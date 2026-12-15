@@ -108,7 +108,7 @@ except ImportError:  # pragma: no cover
     _flex = None
 
 # Rankings ON HOLD: never publish a board week above this (None = no hold).
-FLEX_PUBLISH_MAX_BOARD = 12
+FLEX_PUBLISH_MAX_BOARD = 15
 
 # Week 3 Flex board is LOCKED (posted board). Movement vs last posted board
 # (not necessarily week_2_flex.csv). Record/PF/PD/streak come from results
@@ -169,6 +169,30 @@ POSTED_FLEX = {
     12: ["Matt Atkinson", "Douglas Sullivan", "Elijah Bruette", "Matt Zacharias",
          "Paul Bacon", "Brett Trana", "Marc Caballero", "Vlad Barber",
          "Andrew Reed", "Derek Bock", "Juan Rodriguez", "Jake Prosser"],
+    # Week 15 board (heading into Semifinal Leg 2); movement vs Week 12
+    15: ["Douglas Sullivan", "Brett Trana", "Elijah Bruette", "Marc Caballero",
+         "Matt Atkinson", "Paul Bacon", "Matt Zacharias", "Vlad Barber",
+         "Andrew Reed", "Derek Bock", "Juan Rodriguez", "Jake Prosser"],
+}
+
+# Display records for posted playoff boards (owner -> record). Playoff rule:
+# regular season record + one W/L per two-week winners-bracket round; byes and
+# the Toilet Bowl add nothing. Boards not listed use the cumulative record.
+POSTED_FLEX_RECORDS = {
+    15: {
+        "Douglas Sullivan": "17-5",
+        "Brett Trana": "13-10",
+        "Elijah Bruette": "16-7",
+        "Marc Caballero": "16-7",
+        "Matt Atkinson": "15-8",
+        "Paul Bacon": "14-9",
+        "Matt Zacharias": "15-8",
+        "Vlad Barber": "11-11",
+        "Andrew Reed": "7-15",
+        "Derek Bock": "7-15",
+        "Juan Rodriguez": "3-19",
+        "Jake Prosser": "1-21",
+    },
 }
 
 
@@ -905,8 +929,9 @@ def posted_flex(teams, weekly, board_week: int):
         c = computed[owner]
         t = next(t for t in teams.values() if t["owner"] == owner)
         mv = (prev[owner] - rank) if owner in prev else None
+        record = POSTED_FLEX_RECORDS.get(board_week, {}).get(owner, c["record"])
         rankings.append({"rank": rank, "team_name": t["team_name"], "owner": owner,
-                         "record": c["record"], "movement": mv, "pf": c["pf"],
+                         "record": record, "movement": mv, "pf": c["pf"],
                          "pd": c["pd"], "streak": c["streak"]})
     climbers = sorted([r for r in rankings if r["movement"] and r["movement"] > 0],
                       key=lambda r: r["movement"], reverse=True)
@@ -1292,6 +1317,13 @@ def main():
     # Prefer completed-data-driven week over Sleeper display_week (can lag Tue AM).
     # Week 3 board is LOCKED per league decision.
     board_week = (through + 1) if through else display_week
+    # Playoffs: results past the regular season no longer advance board_week, so a
+    # later posted board (<= FLEX_PUBLISH_MAX_BOARD) becomes the live board.
+    later_posted = [w for w in POSTED_FLEX
+                    if w > board_week and FLEX_PUBLISH_MAX_BOARD is not None
+                    and w <= FLEX_PUBLISH_MAX_BOARD]
+    if later_posted:
+        board_week = max(later_posted)
     if (FLEX_PUBLISH_MAX_BOARD is not None and board_week > FLEX_PUBLISH_MAX_BOARD
             and FLEX_PUBLISH_MAX_BOARD in POSTED_FLEX and FLEX_PUBLISH_MAX_BOARD >= 5):
         # latest posted board stays live until the next one is posted
