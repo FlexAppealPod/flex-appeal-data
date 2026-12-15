@@ -267,6 +267,9 @@ def rank_avg(items, key, reverse=True):
     return ranks
 
 
+PLAYOFF_START_WEEK = None  # set in main() from league settings
+
+
 def week_is_complete(week: int, rows, current_nfl_week: int) -> bool:
     """Standings/records only count a week after it is final (post-MNF).
 
@@ -277,6 +280,10 @@ def week_is_complete(week: int, rows, current_nfl_week: int) -> bool:
     current_nfl_week past it, any scored data means the week is final.
     """
     if not rows:
+        return False
+    if PLAYOFF_START_WEEK and week >= PLAYOFF_START_WEEK and week >= current_nfl_week:
+        # Playoff legs: byes/idle rosters always have points, so "all scored" can't prove the
+        # week is final (it flagged Monday-night Week 14 as done). Wait for Sleeper's week to flip.
         return False
     scored = [(r.get("points") or 0) > 0 for r in rows]
     if week < current_nfl_week:
@@ -576,6 +583,173 @@ def upcoming_playoff_pairings(teams, agg, settings, winners_bracket, week):
             "record_b": ab.get("record", "0-0"),
         })
     return out
+
+
+
+# ---------------------------------------------------------------------------
+# Playoffs (Bylaws 1.7): 2-week rounds, highest combined score advances.
+# Wild Card (2-7 seeds; 1 seed bye): 2v7, 3v6, 4v5. Semis: 1 seed vs LOWEST remaining seed, other two meet.
+# Sleeper's winners_bracket is not resolved this way, so the pairings are derived here.
+# Toilet Bowl (losers bracket): the LOWER combined score advances; pairings come from Sleeper's losers_bracket.
+# ---------------------------------------------------------------------------
+
+def _round_weeks(settings, pstart):
+    return {1: [pstart, pstart + 1], 2: [pstart + 2, pstart + 3], 3: [pstart + 4, pstart + 5]}
+
+
+def _leg_pts(weekly_all, rid, weeks):
+    legs = []
+    for w in weeks:
+        info = weekly_all.get(w, {}).get(rid)
+        legs.append(info["points"] if info else None)
+    return legs
+
+
+def _mk_game(weekly_all, name, bracket, weeks, a, b, seed_a=None, seed_b=None, low_advances=False):
+    la, lb_ = _leg_pts(weekly_all, a, weeks), _leg_pts(weekly_all, b, weeks)
+    done = all(x is not None for x in la + lb_)
+    ta = r2(sum(x for x in la if x is not None))
+    tb = r2(sum(x for x in lb_ if x is not None))
+    winner = adv = None
+    if done:
+        if ta != tb:
+            hi = a if ta > tb else b
+            lo = b if ta > tb else a
+            winner = hi
+            adv = lo if low_advances else hi
+        else:
+            adv = winner = None  # tie: not defined in the bylaws
+    return {"round": name, "bracket": bracket, "weeks": weeks, "a": a, "b": b,
+            "seed_a": seed_a, "seed_b": seed_b, "legs_a": la, "legs_b": lb_,
+            "total_a": ta, "total_b": tb, "complete": done, "winner": winner, "advances": adv}
+
+
+def build_bracket(teams, agg, weekly_all, settings, winners_bracket, losers_bracket):
+    pstart = PLAYOFF_START_WEEK
+    rw = _round_weeks(settings, pstart)
+    ranked = sorted(agg, key=lambda rid: (agg[rid]["wins"], agg[rid]["pf"]), reverse=True)
+    seed = {rid: i for i, rid in enumerate(ranked, 1)}
+    by_seed = {i: rid for rid, i in seed.items()}
+    games = []
+    # Wild Card
+    wc = [_mk_game(weekly_all, "Wild Card", "playoffs", rw[1], by_seed[a], by_seed[b], a, b) for a, b in ((2, 7), (3, 6), (4, 5))]
+    games += wc
+    # Semifinals
+    if all(g["complete"] and g["winner"] for g in wc):
+        alive = sorted([g["winner"] for g in wc], key=lambda rid: seed[rid])
+        low = alive[-1]
+        rest = alive[:-1]
+        pairs = [(by_seed[1], low), (rest[0], rest[1])]
+    else:
+        pairs = []
+    sf = [_mk_game(weekly_all, "Semifinals", "playoffs", rw[2], a, b, seed[a], seed[b]) for a, b in pairs]
+    games += sf
+    # Final / 3rd place (only once both semis are decided)
+    if sf and all(g["complete"] and g["winner"] for g in sf):
+        w1, w2 = sf[0]["winner"], sf[1]["winner"]
+        l1 = sf[0]["a"] if sf[0]["winner"] == sf[0]["b"] else sf[0]["b"]
+        l2 = sf[1]["a"] if sf[1]["winner"] == sf[1]["b"] else sf[1]["b"]
+        games.append(_mk_game(weekly_all, "Championship", "playoffs", rw[3], w1, w2, seed[w1], seed[w2]))
+        games.append(_mk_game(weekly_all, "3rd Place", "playoffs", rw[3], l1, l2, seed[l1], seed[l2]))
+    # 5th place semifinal / game (Sleeper winners-bracket placement games; the two Wild Card losers
+    # who are not the bye team play, the other WC loser waits). NOT part of the title bracket.
+    wb_by_r = {}
+    for g in winners_bracket or []:
+        wb_by_r.setdefault(g.get("r"), []).append(g)
+    for g in wb_by_r.get(2, []):
+        a, b = g.get("t1"), g.get("t2")
+        if a and b and {a, b}.isdisjoint({x for gm in sf for x in (gm["a"], gm["b"])}):
+            games.append(_mk_game(weekly_all, "5th Place Semifinal", "placement", rw[2], a, b, seed.get(a), seed.get(b)))
+    # Toilet Bowl from Sleeper's losers bracket (lower total advances)
+    lr = {}
+    for g in losers_bracket or []:
+        lr.setdefault(g.get("r"), []).append(g)
+    names = {1: "Toilet Bowl Round 1", 2: "Toilet Bowl Semifinals"}
+    for r_, gs in sorted(lr.items()):
+        for g in gs:
+            a, b = g.get("t1"), g.get("t2")
+            if a and b and r_ in (1, 2):
+                games.append(_mk_game(weekly_all, names[r_], "toilet_bowl", rw[r_], a, b, seed.get(a), seed.get(b), low_advances=True))
+    return {"seed": seed, "games": games, "round_weeks": rw}
+
+
+def playoff_matchup_rows(teams, weekly_po, bracket):
+    """Per-leg rows for completed weeks of the title bracket + placement games only
+    (toilet bowl lives in playoffs.json). h2h_result is the ROUND result, shown on the final leg."""
+    med = {w: next(iter(v.values()))["median"] for w, v in weekly_po.items() if v}
+    rows = []
+    for g in bracket["games"]:
+        if g["bracket"] != "playoffs":
+            continue
+        for leg, w in enumerate(g["weeks"]):
+            if w not in weekly_po:
+                continue
+            for me, op, k, o in ((g["a"], g["b"], "a", "b"), (g["b"], g["a"], "b", "a")):
+                info = weekly_po[w].get(me)
+                oinfo = weekly_po[w].get(op)
+                if not info or not oinfo:
+                    continue
+                final_leg = leg == len(g["weeks"]) - 1 and g["complete"]
+                res = ""
+                if final_leg and g["winner"]:
+                    res = "W" if g["winner"] == me else "L"
+                rows.append({
+                    "week": w,
+                    "team_name": teams[me]["team_name"],
+                    "owner": teams[me]["owner"],
+                    "points": info["points"],
+                    "opponent": teams[op]["team_name"],
+                    "opponent_points": oinfo["points"],
+                    "h2h_result": res,
+                    "weekly_median": med.get(w, 0.0),
+                    "median_result": "",
+                    "playoff": True,
+                    "round": g["round"],
+                    "leg": leg + 1,
+                    "legs": len(g["weeks"]),
+                    "seed": g["seed_" + k],
+                    "round_total": g["total_" + k],
+                    "round_opponent_total": g["total_" + o],
+                })
+    return rows
+
+
+def bracket_upcoming(teams, agg, bracket, week):
+    out = []
+    for g in bracket["games"]:
+        if g["bracket"] != "playoffs" or week not in g["weeks"] or g["complete"]:
+            continue
+        leg = g["weeks"].index(week) + 1
+        a, b = g["a"], g["b"]
+        out.append({
+            "week": week,
+            "team_a": teams[a]["team_name"], "owner_a": teams[a]["owner"], "record_a": agg.get(a, {}).get("record", "0-0"),
+            "team_b": teams[b]["team_name"], "owner_b": teams[b]["owner"], "record_b": agg.get(b, {}).get("record", "0-0"),
+            "round": g["round"], "leg": leg, "legs": len(g["weeks"]),
+            "seed_a": g["seed_a"], "seed_b": g["seed_b"],
+        })
+    return out
+
+
+def bracket_json(teams, bracket, last_done):
+    seeds = sorted(bracket["seed"].items(), key=lambda kv: kv[1])
+    def nm(rid):
+        return teams[rid]["owner"] if rid else None
+    games = []
+    for g in bracket["games"]:
+        games.append({
+            "round": g["round"], "bracket": g["bracket"], "weeks": g["weeks"],
+            "team_a": teams[g["a"]]["team_name"], "owner_a": nm(g["a"]), "seed_a": g["seed_a"], "legs_a": g["legs_a"], "total_a": g["total_a"],
+            "team_b": teams[g["b"]]["team_name"], "owner_b": nm(g["b"]), "seed_b": g["seed_b"], "legs_b": g["legs_b"], "total_b": g["total_b"],
+            "complete": g["complete"], "winner": nm(g["winner"]), "advances": nm(g["advances"]),
+        })
+    return {
+        "season": 2026,
+        "note": "Final legs only. Legs still in progress (null) and incomplete rounds are not final. Toilet Bowl: the lower two-week total advances.",
+        "completed_through_week": last_done,
+        "seeds": [{"seed": i, "owner": teams[rid]["owner"], "team_name": teams[rid]["team_name"]} for rid, i in seeds[:7]],
+        "games": games,
+    }
 
 
 def upcoming_pairings(teams, matchup_rows_raw, agg):
@@ -1016,19 +1190,27 @@ def main():
 
     teams = build_teams_universe(users, rosters)
     nfl_week = int(nfl.get("week") or display_week)
-    weekly = compute_weekly(teams, matchups_by_week, nfl_week)
+    global PLAYOFF_START_WEEK
+    PLAYOFF_START_WEEK = int((league.get("settings") or {}).get("playoff_week_start") or 15)
+    weekly_all = compute_weekly(teams, matchups_by_week, nfl_week)
+    # Standings, streaks, flex inputs and career totals are REGULAR SEASON only (weeks < playoff start).
+    weekly = {w: v for w, v in weekly_all.items() if w < PLAYOFF_START_WEEK}
+    weekly_po = {w: v for w, v in weekly_all.items() if w >= PLAYOFF_START_WEEK}
     completed_weeks = sorted(weekly.keys())
     through = completed_weeks[-1] if completed_weeks else 0
-    print(f"  completed weeks: {completed_weeks}  nfl_week={nfl_week}  display_week={display_week}")
+    last_done = max(weekly_all) if weekly_all else 0
+    print(f"  completed weeks: {sorted(weekly_all)}  regular through {through}  nfl_week={nfl_week}  display_week={display_week}")
 
     # meta
     # current_week = week the league is heading into (upcoming slate)
-    site_week = (through + 1) if through else display_week
+    site_week = (last_done + 1) if last_done else display_week
     write_json("meta.json", {
         "season": season,
         "current_week": site_week,
         "last_updated": now_iso(),
         "league_name": "Flex Appeal FFL",
+        "regular_season_weeks": PLAYOFF_START_WEEK - 1,
+        "completed_through_week": last_done,
     })
 
     # teams
@@ -1048,18 +1230,27 @@ def main():
     write_json("standings.json", standings)
 
     # matchups (completed only)
-    write_json("matchups.json", matchup_rows(teams, weekly))
+    agg = cumulative(weekly, through) if through else {}
+    pstart = PLAYOFF_START_WEEK
+    wb_2026 = None
+    lb_2026 = None
+    if site_week >= pstart or any(w >= pstart for w in weekly_all):
+        wb_2026 = fetch_or_cache(f"{BASE}/league/{LEAGUE_ID_2026}/winners_bracket", CACHE_2026 / "winners_bracket.json")
+        lb_2026 = get_json(f"{BASE}/league/{LEAGUE_ID_2026}/losers_bracket") or []
+    bracket = build_bracket(teams, agg, weekly_all, league.get("settings") or {}, wb_2026, lb_2026) if wb_2026 else None
+    mrows = matchup_rows(teams, weekly)
+    if bracket:
+        mrows += playoff_matchup_rows(teams, weekly_po, bracket)
+        mrows.sort(key=lambda r: (r["week"], r["owner"]))
+    write_json("matchups.json", mrows)
+    if bracket:
+        write_json("playoffs.json", bracket_json(teams, bracket, last_done))
 
     # upcoming: first unscored week with matchup_ids
-    agg = cumulative(weekly, through) if through else {}
-    pstart = int((league.get("settings") or {}).get("playoff_week_start") or 15)
-    wb_2026 = None
-    if site_week >= pstart or any(w >= pstart for w in weekly):
-        wb_2026 = fetch_or_cache(f"{BASE}/league/{LEAGUE_ID_2026}/winners_bracket", CACHE_2026 / "winners_bracket.json")
     upcoming = []
-    if site_week >= pstart and wb_2026:
-        # Playoff This Week: use the winners bracket, not leftover regular-season matchups
-        upcoming = upcoming_playoff_pairings(teams, agg, league.get("settings") or {}, wb_2026, site_week)
+    if site_week >= pstart and bracket:
+        # Playoff This Week: bylaws 1.7 bracket (Sleeper's own winners bracket is not resolved correctly)
+        upcoming = bracket_upcoming(teams, agg, bracket, site_week)
     else:
         for w in sorted(matchups_by_week):
             if w in weekly:
@@ -1091,7 +1282,7 @@ def main():
     write_json("upcoming.json", upcoming)
 
     # season records
-    season_recs = season_record_lists(teams, weekly, phase_of=record_phase_fn(league, wb_2026)) if weekly else {
+    season_recs = season_record_lists(teams, weekly_all, phase_of=record_phase_fn(league, wb_2026)) if weekly_all else {
         "high_scores": [], "low_scores": [], "closest_games": [], "blowouts": []
     }
     write_json("season_records.json", season_recs)
