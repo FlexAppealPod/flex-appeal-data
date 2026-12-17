@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-14T06:47:57-07:00",
+    "generated_at": "2026-12-17T06:55:10-07:00",
     "season": 2026,
     "league": {
       "league_id": "1311998258079371264",
@@ -8,9 +8,9 @@
       "waiver_type": "FAAB"
     },
     "faab_budget": 100,
-    "current_week": 14,
+    "current_week": 15,
     "counts": {
-      "transactions": 426
+      "transactions": 434
     },
     "checks": {
       "faab_spent_matches_winning_bids": true,
@@ -28,6 +28,323 @@
     ]
   },
   "transactions": [
+    {
+      "id": "1439182001927110656",
+      "type": "free_agent",
+      "week": 15,
+      "sleeper_leg": 15,
+      "phase": "regular",
+      "created": "2026-12-16T23:50:37-07:00",
+      "processed": "2026-12-16T23:50:37-07:00",
+      "status": "complete",
+      "managers": [
+        {
+          "roster_id": 1,
+          "manager": "Jake",
+          "team_name": "Top Play"
+        }
+      ],
+      "headline": "Jake adds Raheim Sanders / drops Sione Vaki",
+      "sides": [
+        {
+          "roster_id": 1,
+          "manager": "Jake",
+          "team_name": "Top Play",
+          "adds": [
+            {
+              "player_id": "12472",
+              "name": "Raheim Sanders",
+              "position": "RB",
+              "nfl_team": "CLE"
+            }
+          ],
+          "drops": [
+            {
+              "player_id": "11729",
+              "name": "Sione Vaki",
+              "position": "RB",
+              "nfl_team": "DET"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1439165166380924928",
+      "type": "free_agent",
+      "week": 15,
+      "sleeper_leg": 15,
+      "phase": "regular",
+      "created": "2026-12-16T22:43:43-07:00",
+      "processed": "2026-12-16T22:43:43-07:00",
+      "status": "complete",
+      "managers": [
+        {
+          "roster_id": 4,
+          "manager": "Lij",
+          "team_name": "Taylor Swift"
+        }
+      ],
+      "headline": "Lij drops Salvon Ahmed",
+      "sides": [
+        {
+          "roster_id": 4,
+          "manager": "Lij",
+          "team_name": "Taylor Swift",
+          "adds": [],
+          "drops": [
+            {
+              "player_id": "6918",
+              "name": "Salvon Ahmed",
+              "position": "RB",
+              "nfl_team": "CHI"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1438767671633022976",
+      "type": "waiver",
+      "week": 14,
+      "sleeper_leg": 14,
+      "phase": "regular",
+      "created": "2026-12-15T20:24:13-07:00",
+      "processed": "2026-12-16T01:16:13-07:00",
+      "status": "complete",
+      "managers": [
+        {
+          "roster_id": 4,
+          "manager": "Lij",
+          "team_name": "Taylor Swift"
+        }
+      ],
+      "headline": "Lij adds Josh Williams / drops Joe Mixon ($5 FAAB)",
+      "sides": [
+        {
+          "roster_id": 4,
+          "manager": "Lij",
+          "team_name": "Taylor Swift",
+          "adds": [
+            {
+              "player_id": "12787",
+              "name": "Josh Williams",
+              "position": "RB",
+              "nfl_team": "TB"
+            }
+          ],
+          "drops": [
+            {
+              "player_id": "4018",
+              "name": "Joe Mixon",
+              "position": "RB",
+              "nfl_team": "SEA"
+            }
+          ]
+        }
+      ],
+      "faab_bid": 5,
+      "winning_claim": true
+    },
+    {
+      "id": "1438766885070995456",
+      "type": "waiver",
+      "week": 14,
+      "sleeper_leg": 14,
+      "phase": "regular",
+      "created": "2026-12-15T20:21:05-07:00",
+      "processed": "2026-12-16T01:16:13-07:00",
+      "status": "complete",
+      "managers": [
+        {
+          "roster_id": 4,
+          "manager": "Lij",
+          "team_name": "Taylor Swift"
+        }
+      ],
+      "headline": "Lij adds Sean Tucker ($74 FAAB)",
+      "sides": [
+        {
+          "roster_id": 4,
+          "manager": "Lij",
+          "team_name": "Taylor Swift",
+          "adds": [
+            {
+              "player_id": "9506",
+              "name": "Sean Tucker",
+              "position": "RB",
+              "nfl_team": "TB"
+            }
+          ],
+          "drops": []
+        }
+      ],
+      "faab_bid": 74,
+      "winning_claim": true
+    },
+    {
+      "id": "1438671335562682368",
+      "type": "waiver",
+      "week": 14,
+      "sleeper_leg": 14,
+      "phase": "regular",
+      "created": "2026-12-15T14:01:24-07:00",
+      "processed": "2026-12-16T01:16:13-07:00",
+      "status": "complete",
+      "managers": [
+        {
+          "roster_id": 11,
+          "manager": "Brett",
+          "team_name": "Paper Kings"
+        }
+      ],
+      "headline": "Brett adds Antonio Williams / drops Tank Bigsby ($0 FAAB)",
+      "sides": [
+        {
+          "roster_id": 11,
+          "manager": "Brett",
+          "team_name": "Paper Kings",
+          "adds": [
+            {
+              "player_id": "13301",
+              "name": "Antonio Williams",
+              "position": "WR",
+              "nfl_team": "WAS"
+            }
+          ],
+          "drops": [
+            {
+              "player_id": "9225",
+              "name": "Tank Bigsby",
+              "position": "RB",
+              "nfl_team": "PHI"
+            }
+          ]
+        }
+      ],
+      "faab_bid": 0,
+      "winning_claim": true
+    },
+    {
+      "id": "1438671156168126464",
+      "type": "waiver",
+      "week": 14,
+      "sleeper_leg": 14,
+      "phase": "regular",
+      "created": "2026-12-15T14:00:42-07:00",
+      "processed": "2026-12-16T01:16:13-07:00",
+      "status": "complete",
+      "managers": [
+        {
+          "roster_id": 11,
+          "manager": "Brett",
+          "team_name": "Paper Kings"
+        }
+      ],
+      "headline": "Brett adds Harrison Wallace III / drops Audric Estime ($0 FAAB)",
+      "sides": [
+        {
+          "roster_id": 11,
+          "manager": "Brett",
+          "team_name": "Paper Kings",
+          "adds": [
+            {
+              "player_id": "13670",
+              "name": "Harrison Wallace III",
+              "position": "WR",
+              "nfl_team": "ARI"
+            }
+          ],
+          "drops": [
+            {
+              "player_id": "11579",
+              "name": "Audric Estime",
+              "position": "RB",
+              "nfl_team": "NO"
+            }
+          ]
+        }
+      ],
+      "faab_bid": 0,
+      "winning_claim": true
+    },
+    {
+      "id": "1437924306205048832",
+      "type": "waiver",
+      "week": 14,
+      "sleeper_leg": 14,
+      "phase": "regular",
+      "created": "2026-12-13T12:32:59-07:00",
+      "processed": "2026-12-16T01:16:13-07:00",
+      "status": "complete",
+      "managers": [
+        {
+          "roster_id": 1,
+          "manager": "Jake",
+          "team_name": "Top Play"
+        }
+      ],
+      "headline": "Jake adds Tommy Tremble / drops Chris Bell ($0 FAAB)",
+      "sides": [
+        {
+          "roster_id": 1,
+          "manager": "Jake",
+          "team_name": "Top Play",
+          "adds": [
+            {
+              "player_id": "7694",
+              "name": "Tommy Tremble",
+              "position": "TE",
+              "nfl_team": "CAR"
+            }
+          ],
+          "drops": [
+            {
+              "player_id": "13311",
+              "name": "Chris Bell",
+              "position": "WR",
+              "nfl_team": "MIA"
+            }
+          ]
+        }
+      ],
+      "faab_bid": 0,
+      "winning_claim": true
+    },
+    {
+      "id": "1438764988629016576",
+      "type": "free_agent",
+      "week": 14,
+      "sleeper_leg": 14,
+      "phase": "regular",
+      "created": "2026-12-15T20:13:33-07:00",
+      "processed": "2026-12-15T20:13:33-07:00",
+      "status": "complete",
+      "managers": [
+        {
+          "roster_id": 4,
+          "manager": "Lij",
+          "team_name": "Taylor Swift"
+        }
+      ],
+      "headline": "Lij drops Dallas Goedert",
+      "sides": [
+        {
+          "roster_id": 4,
+          "manager": "Lij",
+          "team_name": "Taylor Swift",
+          "adds": [],
+          "drops": [
+            {
+              "player_id": "5022",
+              "name": "Dallas Goedert",
+              "position": "TE",
+              "nfl_team": "PHI"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "1437879501001355264",
       "type": "free_agent",
@@ -17526,21 +17843,6 @@
       }
     },
     {
-      "roster_id": 4,
-      "manager": "Lij",
-      "team_name": "Taylor Swift",
-      "budget": 100,
-      "spent": 10,
-      "remaining": 90,
-      "claims_won": 2,
-      "winning_bids_total": 10,
-      "biggest_bid": {
-        "bid": 5,
-        "player": "Joe Mixon",
-        "week": 13
-      }
-    },
-    {
       "roster_id": 12,
       "manager": "Andrew",
       "team_name": "Carried by RA",
@@ -17601,13 +17903,28 @@
       }
     },
     {
+      "roster_id": 4,
+      "manager": "Lij",
+      "team_name": "Taylor Swift",
+      "budget": 100,
+      "spent": 89,
+      "remaining": 11,
+      "claims_won": 4,
+      "winning_bids_total": 89,
+      "biggest_bid": {
+        "bid": 74,
+        "player": "Sean Tucker",
+        "week": 14
+      }
+    },
+    {
       "roster_id": 11,
       "manager": "Brett",
       "team_name": "Paper Kings",
       "budget": 100,
       "spent": 100,
       "remaining": 0,
-      "claims_won": 23,
+      "claims_won": 25,
       "winning_bids_total": 100,
       "biggest_bid": {
         "bid": 37,
@@ -17622,7 +17939,7 @@
       "budget": 100,
       "spent": 100,
       "remaining": 0,
-      "claims_won": 9,
+      "claims_won": 10,
       "winning_bids_total": 100,
       "biggest_bid": {
         "bid": 84,
@@ -17694,20 +18011,20 @@
   "summary": {
     "totals_by_type": {
       "trade": 24,
-      "waiver": 115,
-      "free_agent": 285,
+      "waiver": 120,
+      "free_agent": 288,
       "commissioner": 2,
-      "total": 426
+      "total": 434
     },
     "regular_season_totals_by_type": {
       "trade": 16,
-      "waiver": 114,
-      "free_agent": 213,
+      "waiver": 119,
+      "free_agent": 216,
       "commissioner": 2,
-      "total": 345
+      "total": 353
     },
     "totals_by_phase": {
-      "regular": 345,
+      "regular": 353,
       "preseason": 31,
       "offseason": 50
     },
@@ -17726,19 +18043,20 @@
       "11": 18,
       "12": 13,
       "13": 22,
-      "14": 8
+      "14": 14,
+      "15": 2
     },
     "most_active_manager": {
       "managers": [
         "Brett"
       ],
-      "count": 56
+      "count": 58
     },
     "most_active_manager_regular_season": {
       "managers": [
         "Brett"
       ],
-      "count": 54
+      "count": 56
     },
     "most_trades": {
       "managers": [
@@ -17762,6 +18080,19 @@
     },
     "most_added_players": [
       {
+        "player_id": "13301",
+        "name": "Antonio Williams",
+        "position": "WR",
+        "nfl_team": "WAS",
+        "adds": 5,
+        "added_by": [
+          "Brett",
+          "Vlad",
+          "Juan",
+          "Matt Z"
+        ]
+      },
+      {
         "player_id": "12718",
         "name": "Konata Mumpfield",
         "position": "WR",
@@ -17784,19 +18115,6 @@
           "Doug",
           "Brett",
           "Vlad",
-          "Matt Z"
-        ]
-      },
-      {
-        "player_id": "13301",
-        "name": "Antonio Williams",
-        "position": "WR",
-        "nfl_team": "WAS",
-        "adds": 4,
-        "added_by": [
-          "Brett",
-          "Vlad",
-          "Juan",
           "Matt Z"
         ]
       },
@@ -17959,25 +18277,25 @@
         "roster_id": 11,
         "manager": "Brett",
         "team_name": "Paper Kings",
-        "transactions": 56,
-        "regular_season_transactions": 54,
+        "transactions": 58,
+        "regular_season_transactions": 56,
         "trades": 3,
-        "waiver_claims": 23,
+        "waiver_claims": 25,
         "free_agent_moves": 28,
-        "players_added": 44,
-        "players_dropped": 45
+        "players_added": 46,
+        "players_dropped": 47
       },
       {
         "roster_id": 1,
         "manager": "Jake",
         "team_name": "Top Play",
-        "transactions": 55,
-        "regular_season_transactions": 43,
+        "transactions": 57,
+        "regular_season_transactions": 45,
         "trades": 6,
-        "waiver_claims": 9,
-        "free_agent_moves": 40,
-        "players_added": 43,
-        "players_dropped": 49
+        "waiver_claims": 10,
+        "free_agent_moves": 41,
+        "players_added": 45,
+        "players_dropped": 51
       },
       {
         "roster_id": 6,
@@ -18064,6 +18382,18 @@
         "players_dropped": 21
       },
       {
+        "roster_id": 4,
+        "manager": "Lij",
+        "team_name": "Taylor Swift",
+        "transactions": 23,
+        "regular_season_transactions": 17,
+        "trades": 4,
+        "waiver_claims": 4,
+        "free_agent_moves": 15,
+        "players_added": 12,
+        "players_dropped": 16
+      },
+      {
         "roster_id": 10,
         "manager": "Marc",
         "team_name": "Walker? Barely know her",
@@ -18074,18 +18404,6 @@
         "free_agent_moves": 12,
         "players_added": 13,
         "players_dropped": 18
-      },
-      {
-        "roster_id": 4,
-        "manager": "Lij",
-        "team_name": "Taylor Swift",
-        "transactions": 19,
-        "regular_season_transactions": 13,
-        "trades": 4,
-        "waiver_claims": 2,
-        "free_agent_moves": 13,
-        "players_added": 10,
-        "players_dropped": 13
       },
       {
         "roster_id": 3,
