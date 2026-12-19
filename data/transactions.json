@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-18T06:52:47-07:00",
+    "generated_at": "2026-12-19T06:54:29-07:00",
     "season": 2026,
     "league": {
       "league_id": "1311998258079371264",
@@ -10,7 +10,7 @@
     "faab_budget": 100,
     "current_week": 15,
     "counts": {
-      "transactions": 434
+      "transactions": 435
     },
     "checks": {
       "faab_spent_matches_winning_bids": true,
@@ -28,6 +28,47 @@
     ]
   },
   "transactions": [
+    {
+      "id": "1439835927940726784",
+      "type": "free_agent",
+      "week": 15,
+      "sleeper_leg": 15,
+      "phase": "regular",
+      "created": "2026-12-18T19:09:05-07:00",
+      "processed": "2026-12-18T19:09:05-07:00",
+      "status": "complete",
+      "managers": [
+        {
+          "roster_id": 11,
+          "manager": "Brett",
+          "team_name": "Paper Kings"
+        }
+      ],
+      "headline": "Brett adds Ted Hurst III / drops Isiah Pacheco",
+      "sides": [
+        {
+          "roster_id": 11,
+          "manager": "Brett",
+          "team_name": "Paper Kings",
+          "adds": [
+            {
+              "player_id": "13317",
+              "name": "Ted Hurst III",
+              "position": "WR",
+              "nfl_team": "TB"
+            }
+          ],
+          "drops": [
+            {
+              "player_id": "8205",
+              "name": "Isiah Pacheco",
+              "position": "RB",
+              "nfl_team": "DET"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "1439182001927110656",
       "type": "free_agent",
@@ -18012,19 +18053,19 @@
     "totals_by_type": {
       "trade": 24,
       "waiver": 120,
-      "free_agent": 288,
+      "free_agent": 289,
       "commissioner": 2,
-      "total": 434
+      "total": 435
     },
     "regular_season_totals_by_type": {
       "trade": 16,
       "waiver": 119,
-      "free_agent": 216,
+      "free_agent": 217,
       "commissioner": 2,
-      "total": 353
+      "total": 354
     },
     "totals_by_phase": {
-      "regular": 353,
+      "regular": 354,
       "preseason": 31,
       "offseason": 50
     },
@@ -18044,19 +18085,19 @@
       "12": 13,
       "13": 22,
       "14": 14,
-      "15": 2
+      "15": 3
     },
     "most_active_manager": {
       "managers": [
         "Brett"
       ],
-      "count": 58
+      "count": 59
     },
     "most_active_manager_regular_season": {
       "managers": [
         "Brett"
       ],
-      "count": 56
+      "count": 57
     },
     "most_trades": {
       "managers": [
@@ -18277,13 +18318,13 @@
         "roster_id": 11,
         "manager": "Brett",
         "team_name": "Paper Kings",
-        "transactions": 58,
-        "regular_season_transactions": 56,
+        "transactions": 59,
+        "regular_season_transactions": 57,
         "trades": 3,
         "waiver_claims": 25,
-        "free_agent_moves": 28,
-        "players_added": 46,
-        "players_dropped": 47
+        "free_agent_moves": 29,
+        "players_added": 47,
+        "players_dropped": 48
       },
       {
         "roster_id": 1,
