@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-21T10:42:07-07:00",
+    "generated_at": "2026-12-21T11:00:18-07:00",
     "seasons_covered": [
       "2022",
       "2023",
@@ -150,9 +150,53 @@
     "field_notes": {
       "career.games_played": "Regular-season head-to-head games played (median results not counted as games). Same value as career.games.",
       "career.playoff_games": "Championship-bracket games played (Wild Card / Quarterfinal, Semifinal, Championship); a two-week round counts once. Equals the playoff_record total.",
-      "career.placement": "3rd-7th place placement games (3rd-place game, 5th-place game, 5th-place semifinal); toilet bowl excluded. games / weeks / record / PF / PA as in playoffs (ppg per week played). third_place_finishes = seasons finished 3rd (third_place_seasons lists them). third_place_record = W-L in 3rd-place games only."
+      "career.placement": "3rd-7th place placement games (3rd-place game, 5th-place game, 5th-place semifinal); toilet bowl excluded. games / weeks / record / PF / PA as in playoffs (ppg per week played). third_place_finishes = seasons finished 3rd (third_place_seasons lists them). third_place_record = W-L in 3rd-place games only.",
+      "career.toilet_bowl": "Completed Toilet Bowl path games only (losers bracket, loser advances; side consolation games such as Sleeper p=3 / p=5 and the 2022 game between the two Round 1 winners are excluded; byes add nothing). games / weeks / record / PF / PA as in placement (a two-week round is one game; ppg / pa_pg per week played). W-L is by points scored. titles = Toilet Bowl championships (losing the Toilet Bowl final on points); title_seasons lists them. game_log: advanced = scored fewer and advanced; won_toilet_bowl = lost the Toilet Bowl final. Never counted in regular, playoffs, placement, career totals or H2H.",
+      "toilet_bowl_champions": "One row per completed season: the Toilet Bowl champion (lost the Toilet Bowl final on points), with the final's opponent, scores and weeks."
     }
   },
+  "toilet_bowl_champions": [
+    {
+      "season": 2022,
+      "manager": "Mike",
+      "manager_id": "michaeldewey99",
+      "opponent": "Jake F",
+      "opponent_id": "jakefitzy",
+      "score": 186.6,
+      "opp_score": 223.6,
+      "weeks": "16-17"
+    },
+    {
+      "season": 2023,
+      "manager": "Jake",
+      "manager_id": "jake",
+      "opponent": "Mike",
+      "opponent_id": "michaeldewey99",
+      "score": 206.82,
+      "opp_score": 273.48,
+      "weeks": "16-17"
+    },
+    {
+      "season": 2024,
+      "manager": "Andrew",
+      "manager_id": "andrew",
+      "opponent": "Lij",
+      "opponent_id": "lij",
+      "score": 215.98,
+      "opp_score": 234.0,
+      "weeks": "16-17"
+    },
+    {
+      "season": 2025,
+      "manager": "Paul",
+      "manager_id": "paul",
+      "opponent": "Marc",
+      "opponent_id": "marc",
+      "score": 149.94,
+      "opp_score": 187.6,
+      "weeks": "16-17"
+    }
+  ],
   "career": [
     {
       "manager": "doug",
@@ -497,6 +541,40 @@
             "margin": -9.74
           }
         ]
+      },
+      "toilet_bowl": {
+        "games": 1,
+        "weeks": 2,
+        "record": {
+          "w": 1,
+          "l": 0,
+          "t": 0
+        },
+        "record_str": "1-0",
+        "record_pct": 1.0,
+        "pf": 193.06,
+        "pa": 186.12,
+        "ppg": 96.53,
+        "pa_pg": 93.06,
+        "titles": 0,
+        "title_seasons": [],
+        "seasons": [
+          "2025"
+        ],
+        "game_log": [
+          {
+            "season": "2025",
+            "round": "Toilet Bowl Round 2",
+            "weeks": "14-15",
+            "opponent": "Marc",
+            "pf": 193.06,
+            "pa": 186.12,
+            "result": "w",
+            "advanced": false,
+            "is_final": false,
+            "won_toilet_bowl": false
+          }
+        ]
       }
     },
     {
@@ -811,6 +889,77 @@
             "opponent_points": 266.36,
             "result": "l",
             "margin": -70.06
+          }
+        ]
+      },
+      "toilet_bowl": {
+        "games": 4,
+        "weeks": 6,
+        "record": {
+          "w": 2,
+          "l": 2,
+          "t": 0
+        },
+        "record_str": "2-2",
+        "record_pct": 0.5,
+        "pf": 660.62,
+        "pa": 667.2,
+        "ppg": 110.1,
+        "pa_pg": 111.2,
+        "titles": 0,
+        "title_seasons": [],
+        "seasons": [
+          "2022",
+          "2024"
+        ],
+        "game_log": [
+          {
+            "season": "2022",
+            "round": "Toilet Bowl Round 1",
+            "weeks": "14-15",
+            "opponent": "Mike",
+            "pf": 213.1,
+            "pa": 203.2,
+            "result": "w",
+            "advanced": false,
+            "is_final": false,
+            "won_toilet_bowl": false
+          },
+          {
+            "season": "2024",
+            "round": "Toilet Bowl Round 1",
+            "weeks": "14",
+            "opponent": "Marc",
+            "pf": 119.12,
+            "pa": 126.04,
+            "result": "l",
+            "advanced": true,
+            "is_final": false,
+            "won_toilet_bowl": false
+          },
+          {
+            "season": "2024",
+            "round": "Toilet Bowl Round 2",
+            "weeks": "15",
+            "opponent": "Aaron",
+            "pf": 94.4,
+            "pa": 121.98,
+            "result": "l",
+            "advanced": true,
+            "is_final": false,
+            "won_toilet_bowl": false
+          },
+          {
+            "season": "2024",
+            "round": "Toilet Bowl Final",
+            "weeks": "16-17",
+            "opponent": "Andrew",
+            "pf": 234.0,
+            "pa": 215.98,
+            "result": "w",
+            "advanced": false,
+            "is_final": true,
+            "won_toilet_bowl": false
           }
         ]
       }
@@ -1146,6 +1295,53 @@
             "margin": -63.9
           }
         ]
+      },
+      "toilet_bowl": {
+        "games": 2,
+        "weeks": 3,
+        "record": {
+          "w": 2,
+          "l": 0,
+          "t": 0
+        },
+        "record_str": "2-0",
+        "record_pct": 1.0,
+        "pf": 295.1,
+        "pa": 251.48,
+        "ppg": 98.37,
+        "pa_pg": 83.83,
+        "titles": 0,
+        "title_seasons": [],
+        "seasons": [
+          "2023",
+          "2026"
+        ],
+        "game_log": [
+          {
+            "season": "2023",
+            "round": "Toilet Bowl Round 2",
+            "weeks": "15",
+            "opponent": "Jake",
+            "pf": 105.92,
+            "pa": 86.86,
+            "result": "w",
+            "advanced": false,
+            "is_final": false,
+            "won_toilet_bowl": false
+          },
+          {
+            "season": "2026",
+            "round": "Toilet Bowl Round 1",
+            "weeks": "12-13",
+            "opponent": "Derek",
+            "pf": 189.18,
+            "pa": 164.62,
+            "result": "w",
+            "advanced": false,
+            "is_final": false,
+            "won_toilet_bowl": false
+          }
+        ]
       }
     },
     {
@@ -1364,6 +1560,105 @@
         },
         "third_place_record_str": null,
         "game_log": []
+      },
+      "toilet_bowl": {
+        "games": 6,
+        "weeks": 9,
+        "record": {
+          "w": 3,
+          "l": 3,
+          "t": 0
+        },
+        "record_str": "3-3",
+        "record_pct": 0.5,
+        "pf": 953.22,
+        "pa": 950.36,
+        "ppg": 105.91,
+        "pa_pg": 105.6,
+        "titles": 1,
+        "title_seasons": [
+          2023
+        ],
+        "seasons": [
+          "2022",
+          "2023",
+          "2024",
+          "2025"
+        ],
+        "game_log": [
+          {
+            "season": "2022",
+            "round": "Toilet Bowl Round 1",
+            "weeks": "14-15",
+            "opponent": "Jake F",
+            "pf": 222.02,
+            "pa": 181.76,
+            "result": "w",
+            "advanced": false,
+            "is_final": false,
+            "won_toilet_bowl": false
+          },
+          {
+            "season": "2023",
+            "round": "Toilet Bowl Round 1",
+            "weeks": "14",
+            "opponent": "Matt Z",
+            "pf": 71.1,
+            "pa": 96.74,
+            "result": "l",
+            "advanced": true,
+            "is_final": false,
+            "won_toilet_bowl": false
+          },
+          {
+            "season": "2023",
+            "round": "Toilet Bowl Round 2",
+            "weeks": "15",
+            "opponent": "Vlad",
+            "pf": 86.86,
+            "pa": 105.92,
+            "result": "l",
+            "advanced": true,
+            "is_final": false,
+            "won_toilet_bowl": false
+          },
+          {
+            "season": "2023",
+            "round": "Toilet Bowl Final",
+            "weeks": "16-17",
+            "opponent": "Mike",
+            "pf": 206.82,
+            "pa": 273.48,
+            "result": "l",
+            "advanced": true,
+            "is_final": true,
+            "won_toilet_bowl": true
+          },
+          {
+            "season": "2024",
+            "round": "Toilet Bowl Round 1",
+            "weeks": "14",
+            "opponent": "Matt F",
+            "pf": 162.3,
+            "pa": 100.12,
+            "result": "w",
+            "advanced": false,
+            "is_final": false,
+            "won_toilet_bowl": false
+          },
+          {
+            "season": "2025",
+            "round": "Toilet Bowl Round 1",
+            "weeks": "12-13",
+            "opponent": "Brett",
+            "pf": 204.12,
+            "pa": 192.34,
+            "result": "w",
+            "advanced": false,
+            "is_final": false,
+            "won_toilet_bowl": false
+          }
+        ]
       }
     },
     {
@@ -1667,6 +1962,25 @@
             "margin": 70.06
           }
         ]
+      },
+      "toilet_bowl": {
+        "games": 0,
+        "weeks": 0,
+        "record": {
+          "w": 0,
+          "l": 0,
+          "t": 0
+        },
+        "record_str": null,
+        "record_pct": null,
+        "pf": null,
+        "pa": null,
+        "ppg": null,
+        "pa_pg": null,
+        "titles": 0,
+        "title_seasons": [],
+        "seasons": [],
+        "game_log": []
       }
     },
     {
@@ -1940,6 +2254,65 @@
             "opponent_points": 160.02,
             "result": "l",
             "margin": -25.76
+          }
+        ]
+      },
+      "toilet_bowl": {
+        "games": 3,
+        "weeks": 5,
+        "record": {
+          "w": 2,
+          "l": 1,
+          "t": 0
+        },
+        "record_str": "2-1",
+        "record_pct": 0.6667,
+        "pf": 499.76,
+        "pa": 462.12,
+        "ppg": 99.95,
+        "pa_pg": 92.42,
+        "titles": 0,
+        "title_seasons": [],
+        "seasons": [
+          "2024",
+          "2025"
+        ],
+        "game_log": [
+          {
+            "season": "2024",
+            "round": "Toilet Bowl Round 1",
+            "weeks": "14",
+            "opponent": "Lij",
+            "pf": 126.04,
+            "pa": 119.12,
+            "result": "w",
+            "advanced": false,
+            "is_final": false,
+            "won_toilet_bowl": false
+          },
+          {
+            "season": "2025",
+            "round": "Toilet Bowl Round 2",
+            "weeks": "14-15",
+            "opponent": "Doug",
+            "pf": 186.12,
+            "pa": 193.06,
+            "result": "l",
+            "advanced": true,
+            "is_final": false,
+            "won_toilet_bowl": false
+          },
+          {
+            "season": "2025",
+            "round": "Toilet Bowl Final",
+            "weeks": "16-17",
+            "opponent": "Paul",
+            "pf": 187.6,
+            "pa": 149.94,
+            "result": "w",
+            "advanced": false,
+            "is_final": true,
+            "won_toilet_bowl": false
           }
         ]
       }
@@ -2252,6 +2625,40 @@
             "margin": 35.94
           }
         ]
+      },
+      "toilet_bowl": {
+        "games": 1,
+        "weeks": 1,
+        "record": {
+          "w": 1,
+          "l": 0,
+          "t": 0
+        },
+        "record_str": "1-0",
+        "record_pct": 1.0,
+        "pf": 96.74,
+        "pa": 71.1,
+        "ppg": 96.74,
+        "pa_pg": 71.1,
+        "titles": 0,
+        "title_seasons": [],
+        "seasons": [
+          "2023"
+        ],
+        "game_log": [
+          {
+            "season": "2023",
+            "round": "Toilet Bowl Round 1",
+            "weeks": "14",
+            "opponent": "Jake",
+            "pf": 96.74,
+            "pa": 71.1,
+            "result": "w",
+            "advanced": false,
+            "is_final": false,
+            "won_toilet_bowl": false
+          }
+        ]
       }
     },
     {
@@ -2530,6 +2937,54 @@
         },
         "third_place_record_str": null,
         "game_log": []
+      },
+      "toilet_bowl": {
+        "games": 2,
+        "weeks": 4,
+        "record": {
+          "w": 0,
+          "l": 2,
+          "t": 0
+        },
+        "record_str": "0-2",
+        "record_pct": 0.0,
+        "pf": 320.54,
+        "pa": 388.66,
+        "ppg": 80.14,
+        "pa_pg": 97.17,
+        "titles": 1,
+        "title_seasons": [
+          2025
+        ],
+        "seasons": [
+          "2025"
+        ],
+        "game_log": [
+          {
+            "season": "2025",
+            "round": "Toilet Bowl Round 2",
+            "weeks": "14-15",
+            "opponent": "Brett",
+            "pf": 170.6,
+            "pa": 201.06,
+            "result": "l",
+            "advanced": true,
+            "is_final": false,
+            "won_toilet_bowl": false
+          },
+          {
+            "season": "2025",
+            "round": "Toilet Bowl Final",
+            "weeks": "16-17",
+            "opponent": "Marc",
+            "pf": 149.94,
+            "pa": 187.6,
+            "result": "l",
+            "advanced": true,
+            "is_final": true,
+            "won_toilet_bowl": true
+          }
+        ]
       }
     },
     {
@@ -2799,6 +3254,40 @@
             "margin": 55.64
           }
         ]
+      },
+      "toilet_bowl": {
+        "games": 1,
+        "weeks": 2,
+        "record": {
+          "w": 0,
+          "l": 1,
+          "t": 0
+        },
+        "record_str": "0-1",
+        "record_pct": 0.0,
+        "pf": 164.62,
+        "pa": 189.18,
+        "ppg": 82.31,
+        "pa_pg": 94.59,
+        "titles": 0,
+        "title_seasons": [],
+        "seasons": [
+          "2026"
+        ],
+        "game_log": [
+          {
+            "season": "2026",
+            "round": "Toilet Bowl Round 1",
+            "weeks": "12-13",
+            "opponent": "Vlad",
+            "pf": 164.62,
+            "pa": 189.18,
+            "result": "l",
+            "advanced": true,
+            "is_final": false,
+            "won_toilet_bowl": false
+          }
+        ]
       }
     },
     {
@@ -3056,6 +3545,54 @@
             "margin": -55.64
           }
         ]
+      },
+      "toilet_bowl": {
+        "games": 2,
+        "weeks": 3,
+        "record": {
+          "w": 0,
+          "l": 2,
+          "t": 0
+        },
+        "record_str": "0-2",
+        "record_pct": 0.0,
+        "pf": 299.72,
+        "pa": 353.2,
+        "ppg": 99.91,
+        "pa_pg": 117.73,
+        "titles": 1,
+        "title_seasons": [
+          2024
+        ],
+        "seasons": [
+          "2024"
+        ],
+        "game_log": [
+          {
+            "season": "2024",
+            "round": "Toilet Bowl Round 2",
+            "weeks": "15",
+            "opponent": "Matt F",
+            "pf": 83.74,
+            "pa": 119.2,
+            "result": "l",
+            "advanced": true,
+            "is_final": false,
+            "won_toilet_bowl": false
+          },
+          {
+            "season": "2024",
+            "round": "Toilet Bowl Final",
+            "weeks": "16-17",
+            "opponent": "Lij",
+            "pf": 215.98,
+            "pa": 234.0,
+            "result": "l",
+            "advanced": true,
+            "is_final": true,
+            "won_toilet_bowl": true
+          }
+        ]
       }
     },
     {
@@ -3307,6 +3844,25 @@
             "margin": -81.9
           }
         ]
+      },
+      "toilet_bowl": {
+        "games": 0,
+        "weeks": 0,
+        "record": {
+          "w": 0,
+          "l": 0,
+          "t": 0
+        },
+        "record_str": null,
+        "record_pct": null,
+        "pf": null,
+        "pa": null,
+        "ppg": null,
+        "pa_pg": null,
+        "titles": 0,
+        "title_seasons": [],
+        "seasons": [],
+        "game_log": []
       }
     },
     {
@@ -3535,6 +4091,52 @@
         },
         "third_place_record_str": null,
         "game_log": []
+      },
+      "toilet_bowl": {
+        "games": 2,
+        "weeks": 4,
+        "record": {
+          "w": 1,
+          "l": 1,
+          "t": 0
+        },
+        "record_str": "1-1",
+        "record_pct": 0.5,
+        "pf": 393.4,
+        "pa": 374.72,
+        "ppg": 98.35,
+        "pa_pg": 93.68,
+        "titles": 0,
+        "title_seasons": [],
+        "seasons": [
+          "2025"
+        ],
+        "game_log": [
+          {
+            "season": "2025",
+            "round": "Toilet Bowl Round 1",
+            "weeks": "12-13",
+            "opponent": "Jake",
+            "pf": 192.34,
+            "pa": 204.12,
+            "result": "l",
+            "advanced": true,
+            "is_final": false,
+            "won_toilet_bowl": false
+          },
+          {
+            "season": "2025",
+            "round": "Toilet Bowl Round 2",
+            "weeks": "14-15",
+            "opponent": "Paul",
+            "pf": 201.06,
+            "pa": 170.6,
+            "result": "w",
+            "advanced": false,
+            "is_final": false,
+            "won_toilet_bowl": false
+          }
+        ]
       }
     },
     {
@@ -3737,6 +4339,91 @@
         },
         "third_place_record_str": null,
         "game_log": []
+      },
+      "toilet_bowl": {
+        "games": 5,
+        "weeks": 8,
+        "record": {
+          "w": 1,
+          "l": 4,
+          "t": 0
+        },
+        "record_str": "1-4",
+        "record_pct": 0.2,
+        "pf": 853.28,
+        "pa": 862.18,
+        "ppg": 106.66,
+        "pa_pg": 107.77,
+        "titles": 1,
+        "title_seasons": [
+          2022
+        ],
+        "seasons": [
+          "2022",
+          "2023"
+        ],
+        "game_log": [
+          {
+            "season": "2022",
+            "round": "Toilet Bowl Round 1",
+            "weeks": "14-15",
+            "opponent": "Lij",
+            "pf": 203.2,
+            "pa": 213.1,
+            "result": "l",
+            "advanced": true,
+            "is_final": false,
+            "won_toilet_bowl": false
+          },
+          {
+            "season": "2022",
+            "round": "Toilet Bowl Final",
+            "weeks": "16-17",
+            "opponent": "Jake F",
+            "pf": 186.6,
+            "pa": 223.6,
+            "result": "l",
+            "advanced": true,
+            "is_final": true,
+            "won_toilet_bowl": true
+          },
+          {
+            "season": "2023",
+            "round": "Toilet Bowl Round 1",
+            "weeks": "14",
+            "opponent": "Jared",
+            "pf": 101.22,
+            "pa": 102.62,
+            "result": "l",
+            "advanced": true,
+            "is_final": false,
+            "won_toilet_bowl": false
+          },
+          {
+            "season": "2023",
+            "round": "Toilet Bowl Round 2",
+            "weeks": "15",
+            "opponent": "Anup",
+            "pf": 88.78,
+            "pa": 116.04,
+            "result": "l",
+            "advanced": true,
+            "is_final": false,
+            "won_toilet_bowl": false
+          },
+          {
+            "season": "2023",
+            "round": "Toilet Bowl Final",
+            "weeks": "16-17",
+            "opponent": "Jake",
+            "pf": 273.48,
+            "pa": 206.82,
+            "result": "w",
+            "advanced": false,
+            "is_final": true,
+            "won_toilet_bowl": false
+          }
+        ]
       }
     },
     {
@@ -4005,6 +4692,25 @@
         },
         "third_place_record_str": null,
         "game_log": []
+      },
+      "toilet_bowl": {
+        "games": 0,
+        "weeks": 0,
+        "record": {
+          "w": 0,
+          "l": 0,
+          "t": 0
+        },
+        "record_str": null,
+        "record_pct": null,
+        "pf": null,
+        "pa": null,
+        "ppg": null,
+        "pa_pg": null,
+        "titles": 0,
+        "title_seasons": [],
+        "seasons": [],
+        "game_log": []
       }
     },
     {
@@ -4257,6 +4963,52 @@
             "margin": -22.34
           }
         ]
+      },
+      "toilet_bowl": {
+        "games": 2,
+        "weeks": 4,
+        "record": {
+          "w": 1,
+          "l": 1,
+          "t": 0
+        },
+        "record_str": "1-1",
+        "record_pct": 0.5,
+        "pf": 405.36,
+        "pa": 408.62,
+        "ppg": 101.34,
+        "pa_pg": 102.16,
+        "titles": 0,
+        "title_seasons": [],
+        "seasons": [
+          "2022"
+        ],
+        "game_log": [
+          {
+            "season": "2022",
+            "round": "Toilet Bowl Round 1",
+            "weeks": "14-15",
+            "opponent": "Jake",
+            "pf": 181.76,
+            "pa": 222.02,
+            "result": "l",
+            "advanced": true,
+            "is_final": false,
+            "won_toilet_bowl": false
+          },
+          {
+            "season": "2022",
+            "round": "Toilet Bowl Final",
+            "weeks": "16-17",
+            "opponent": "Mike",
+            "pf": 223.6,
+            "pa": 186.6,
+            "result": "w",
+            "advanced": false,
+            "is_final": true,
+            "won_toilet_bowl": false
+          }
+        ]
       }
     },
     {
@@ -4502,6 +5254,40 @@
         },
         "third_place_record_str": null,
         "game_log": []
+      },
+      "toilet_bowl": {
+        "games": 1,
+        "weeks": 1,
+        "record": {
+          "w": 1,
+          "l": 0,
+          "t": 0
+        },
+        "record_str": "1-0",
+        "record_pct": 1.0,
+        "pf": 102.62,
+        "pa": 101.22,
+        "ppg": 102.62,
+        "pa_pg": 101.22,
+        "titles": 0,
+        "title_seasons": [],
+        "seasons": [
+          "2023"
+        ],
+        "game_log": [
+          {
+            "season": "2023",
+            "round": "Toilet Bowl Round 1",
+            "weeks": "14",
+            "opponent": "Mike",
+            "pf": 102.62,
+            "pa": 101.22,
+            "result": "w",
+            "advanced": false,
+            "is_final": false,
+            "won_toilet_bowl": false
+          }
+        ]
       }
     },
     {
@@ -4682,6 +5468,40 @@
         },
         "third_place_record_str": null,
         "game_log": []
+      },
+      "toilet_bowl": {
+        "games": 1,
+        "weeks": 1,
+        "record": {
+          "w": 1,
+          "l": 0,
+          "t": 0
+        },
+        "record_str": "1-0",
+        "record_pct": 1.0,
+        "pf": 116.04,
+        "pa": 88.78,
+        "ppg": 116.04,
+        "pa_pg": 88.78,
+        "titles": 0,
+        "title_seasons": [],
+        "seasons": [
+          "2023"
+        ],
+        "game_log": [
+          {
+            "season": "2023",
+            "round": "Toilet Bowl Round 2",
+            "weeks": "15",
+            "opponent": "Mike",
+            "pf": 116.04,
+            "pa": 88.78,
+            "result": "w",
+            "advanced": false,
+            "is_final": false,
+            "won_toilet_bowl": false
+          }
+        ]
       }
     },
     {
@@ -4866,6 +5686,40 @@
         },
         "third_place_record_str": null,
         "game_log": []
+      },
+      "toilet_bowl": {
+        "games": 1,
+        "weeks": 1,
+        "record": {
+          "w": 1,
+          "l": 0,
+          "t": 0
+        },
+        "record_str": "1-0",
+        "record_pct": 1.0,
+        "pf": 121.98,
+        "pa": 94.4,
+        "ppg": 121.98,
+        "pa_pg": 94.4,
+        "titles": 0,
+        "title_seasons": [],
+        "seasons": [
+          "2024"
+        ],
+        "game_log": [
+          {
+            "season": "2024",
+            "round": "Toilet Bowl Round 2",
+            "weeks": "15",
+            "opponent": "Lij",
+            "pf": 121.98,
+            "pa": 94.4,
+            "result": "w",
+            "advanced": false,
+            "is_final": false,
+            "won_toilet_bowl": false
+          }
+        ]
       }
     },
     {
@@ -5050,6 +5904,52 @@
         },
         "third_place_record_str": null,
         "game_log": []
+      },
+      "toilet_bowl": {
+        "games": 2,
+        "weeks": 2,
+        "record": {
+          "w": 1,
+          "l": 1,
+          "t": 0
+        },
+        "record_str": "1-1",
+        "record_pct": 0.5,
+        "pf": 219.32,
+        "pa": 246.04,
+        "ppg": 109.66,
+        "pa_pg": 123.02,
+        "titles": 0,
+        "title_seasons": [],
+        "seasons": [
+          "2024"
+        ],
+        "game_log": [
+          {
+            "season": "2024",
+            "round": "Toilet Bowl Round 1",
+            "weeks": "14",
+            "opponent": "Jake",
+            "pf": 100.12,
+            "pa": 162.3,
+            "result": "l",
+            "advanced": true,
+            "is_final": false,
+            "won_toilet_bowl": false
+          },
+          {
+            "season": "2024",
+            "round": "Toilet Bowl Round 2",
+            "weeks": "15",
+            "opponent": "Andrew",
+            "pf": 119.2,
+            "pa": 83.74,
+            "result": "w",
+            "advanced": false,
+            "is_final": false,
+            "won_toilet_bowl": false
+          }
+        ]
       }
     }
   ],

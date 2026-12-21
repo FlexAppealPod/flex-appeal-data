@@ -61,6 +61,7 @@ from pathlib import Path
 
 import build_h2h as H
 import record_phases as RP
+import toilet_bowl as TB
 from build_team_stats import td_breakdown, yard_breakdown
 
 ROOT = Path(__file__).resolve().parent
@@ -469,6 +470,65 @@ def main() -> None:
     season_rows.sort(key=lambda r: (r["season"], r["name"].lower()))
 
     # ---------------- career ----------------
+    # Toilet Bowl (losers bracket, loser advances): completed Toilet Bowl path games only, kept in
+    # their own career[].toilet_bowl block and toilet_bowl_champions. Never added to regular,
+    # playoffs, placement, career totals or H2H. See toilet_bowl.py.
+    tb_games = TB.espn_2022_toilet_bowl_games()
+    for season, lid in leagues.items():
+        lg = fetch(f"league/{lid}", False)
+        complete = lg.get("status") == "complete"
+        s = lg["settings"]
+        lb = fetch(f"league/{lid}/losers_bracket", complete) or []
+        if not lb:
+            continue
+        rosters = H.apply_season_owners(season, fetch(f"league/{lid}/rosters", complete) or [],
+                                        fetch(f"league/{lid}/users", complete) or [])
+        rid2uid = {r["roster_id"]: r.get("owner_id") for r in rosters}
+        last_leg = int(s.get("last_scored_leg") or 0)
+        if not complete and str(state.get("season")) == season:
+            last_leg = min(last_leg, max(int(state.get("week") or 1) - 1, 0))
+        n_rounds = max([g["r"] for g in lb] or [0])
+        rounds = H.playoff_rounds(s, n_rounds)
+        tb_weeks = sorted({w for g in TB.sleeper_path_games(lb) for w in rounds.get(g["r"], []) if w <= last_leg})
+        mw = {}
+        for w in tb_weeks:
+            ms_ = json.loads(json.dumps(fetch(f"league/{lid}/matchups/{w}", complete and w < 18) or []))
+            H.apply_score_overrides(season, w, ms_, [], score_overrides)
+            mw[w] = ms_
+
+        def tb_mgr(rid, week, season=season, rid2uid=rid2uid):
+            for o in overrides:
+                if o["season"] == season and o["roster_id"] == rid and o["weeks"][0] <= week <= o["weeks"][1]:
+                    return o["manager"]
+            uid = rid2uid.get(rid)
+            if uid in uid2id:
+                return uid2id[uid]
+            return H.slug(H.UNOWNED_LABELS.get((season, rid), f"roster {season}-{rid}"))
+
+        tb_games += TB.sleeper_toilet_bowl_games(season, lb, s, rounds, mw, last_leg, tb_mgr)
+    tb_games.sort(key=lambda g: (g["season"], g["round_no"]))
+    tb_by = defaultdict(list)
+    tb_champions = []
+    for g in tb_games:
+        loser = g["a"] if g["a_pts"] < g["b_pts"] else g["b"]  # loser advances; final loser = Toilet Bowl champ
+        for me, op in (("a", "b"), ("b", "a")):
+            tb_by[g[me]].append({
+                "season": g["season"], "round": g["round"], "weeks": g["weeks"], "n_weeks": g["n_weeks"],
+                "opponent": name(g[op]), "opponent_id": g[op],
+                "pf": r2(g[me + "_pts"]), "pa": r2(g[op + "_pts"]),
+                "result": res_of(g[me + "_pts"], g[op + "_pts"]),
+                "advanced": g[me] == loser, "is_final": g["is_final"],
+                "won_toilet_bowl": bool(g["is_final"] and g[me] == loser),
+            })
+        if g["is_final"]:
+            champ, other = (("a", "b") if g["a_pts"] < g["b_pts"] else ("b", "a"))
+            tb_champions.append({
+                "season": int(g["season"]), "manager": name(loser), "manager_id": loser,
+                "opponent": name(g[other]), "opponent_id": g[other],
+                "score": r2(g[champ + "_pts"]), "opp_score": r2(g[other + "_pts"]), "weeks": g["weeks"],
+            })
+    tb_champions.sort(key=lambda x: x["season"])
+
     career = []
     # postseason games per manager, split by h2h type: "playoff" = championship bracket (Wild Card /
     # Quarterfinal, Semifinal, Championship); "placement" = 3rd-7th place games. Consolation / toilet
@@ -597,6 +657,26 @@ def main() -> None:
             "third_place_record": tprec,
             "third_place_record_str": fmt(tprec) if sum(tprec.values()) else None,
             "game_log": [{k: g[k] for k in ("season", "weeks", "round", "points", "opponent", "opponent_points", "result", "margin")} for g in lg_],
+        }
+        # ---- Toilet Bowl (loser-advances losers bracket; path games only; separate from every other stat)
+        tb_ = tb_by.get(mid, [])
+        tbw = sum(g["n_weeks"] for g in tb_)
+        tbpf, tbpa = r2(sum(g["pf"] for g in tb_)), r2(sum(g["pa"] for g in tb_))
+        tbrec = rec()
+        for g in tb_:
+            add(tbrec, g["result"])
+        tb_titles = [x["season"] for x in tb_champions if x["manager_id"] == mid]
+        tb_n = tbrec["w"] + tbrec["l"] + tbrec["t"]
+        c["toilet_bowl"] = {
+            "games": len(tb_), "weeks": tbw,
+            "record": tbrec, "record_str": fmt(tbrec) if tb_ else None,
+            "record_pct": round((tbrec["w"] + 0.5 * tbrec["t"]) / tb_n, 4) if tb_n else None,
+            "pf": tbpf if tb_ else None, "pa": tbpa if tb_ else None,
+            "ppg": r2(tbpf / tbw) if tbw else None, "pa_pg": r2(tbpa / tbw) if tbw else None,
+            "titles": len(tb_titles), "title_seasons": tb_titles,
+            "seasons": sorted({g["season"] for g in tb_}),
+            "game_log": [{k: g[k] for k in ("season", "round", "weeks", "opponent", "pf", "pa", "result",
+                                            "advanced", "is_final", "won_toilet_bowl")} for g in tb_],
         }
         career.append(c)
         full = [r for r in rs if r["eligible_for_records"]]
@@ -789,8 +869,11 @@ def main() -> None:
                 "career.games_played": "Regular-season head-to-head games played (median results not counted as games). Same value as career.games.",
                 "career.playoff_games": "Championship-bracket games played (Wild Card / Quarterfinal, Semifinal, Championship); a two-week round counts once. Equals the playoff_record total.",
                 "career.placement": "3rd-7th place placement games (3rd-place game, 5th-place game, 5th-place semifinal); toilet bowl excluded. games / weeks / record / PF / PA as in playoffs (ppg per week played). third_place_finishes = seasons finished 3rd (third_place_seasons lists them). third_place_record = W-L in 3rd-place games only.",
+                "career.toilet_bowl": "Completed Toilet Bowl path games only (losers bracket, loser advances; side consolation games such as Sleeper p=3 / p=5 and the 2022 game between the two Round 1 winners are excluded; byes add nothing). games / weeks / record / PF / PA as in placement (a two-week round is one game; ppg / pa_pg per week played). W-L is by points scored. titles = Toilet Bowl championships (losing the Toilet Bowl final on points); title_seasons lists them. game_log: advanced = scored fewer and advanced; won_toilet_bowl = lost the Toilet Bowl final. Never counted in regular, playoffs, placement, career totals or H2H.",
+                "toilet_bowl_champions": "One row per completed season: the Toilet Bowl champion (lost the Toilet Bowl final on points), with the final's opponent, scores and weeks.",
             },
         },
+        "toilet_bowl_champions": tb_champions,
         "career": career,
         "season_records": season_records,
         "week_records": week_records,
