@@ -1,6 +1,6 @@
 {
   "note": "Manual weekly score overrides. Sleeper's current matchup data for these weeks under-counts some teams; the official season standings (roster settings fpts) credit the full points. Builds (build_h2h.py, build_all_time_stats.py, apply_history_overrides.py) replace the matchup score with official_points for the listed roster/week, and give the zeroed starters their real points. An override only applies while Sleeper's matchup score still equals matchup_points, so if Sleeper ever fixes its data the override switches itself off (with a warning).",
-  "decision": "League ruling (Jake Prosser, commissioner, Sep 2026): use Sleeper's official standings totals for 2024 Week 7. No scores were edited by hand in Sleeper.",
+  "decision": "League ruling (Jake Prosser, commissioner, Sep 2026): use Sleeper's official standings totals for 2024 Week 7. No scores were edited by hand in Sleeper. 2025 Week 5 (Jake Prosser, commissioner, Dec 21 2026): use Sleeper's official standings total for Brett, which credits starter Zay Flowers' 9.70.",
   "overrides": [
     {
       "season": "2024", "week": 7, "roster_id": 6, "team": "Juan", "matchup_id": 6,
@@ -30,12 +30,18 @@
       "season": "2024", "week": 7, "roster_id": 4, "team": "Lij", "matchup_id": 3,
       "matchup_points": 97.04, "official_points": 97.44, "add_points": 0.40,
       "zeroed_starters": {"8230": {"player": "Ty Chandler", "points": 0.40}}
+    },
+    {
+      "season": "2025", "week": 5, "roster_id": 11, "team": "Brett", "matchup_id": 1,
+      "matchup_points": 97.88, "official_points": 107.58, "add_points": 9.70,
+      "zeroed_starters": {"9997": {"player": "Zay Flowers", "points": 9.70}}
     }
   ],
   "evidence": [
     "Each gap equals, to the cent, the points of starters that Sleeper's Week 7 matchup record lists at 0.0 (their real points now sit on the other team's bench in that same record). Every other starter matches the Week 7 stats, so this is not a stat correction.",
     "Sat 2024-10-19 (MST): roster 2 traded Drake Maye, Calvin Ridley, Rico Dowdle and Tank Dell to Matt F (roster 8) for Malik Nabers and Jalen Hurts; Juan (roster 6) traded Jayden Daniels, Kareem Hunt, Drake London and Bijan Robinson to Doug (roster 5) for Kimani Vidal, Zay Jones and Clyde Edwards-Helaire; Lij (roster 4) traded Ty Chandler to Juan for Tony Pollard.",
     "Sun 2024-10-20, 4:44-4:52 PM MST (after the Sunday games): the commissioner reversed all three trades with commissioner transactions. The players went back into their original lineups after their games had been played, so the rebuilt matchup record shows them as starters with 0 points, while the official standings credit their full points to the original teams.",
-    "Doug's (roster 5) standings PF has no gap: the traded players' points were never counted for him."
+    "Doug's (roster 5) standings PF has no gap: the traded players' points were never counted for him.",
+    "2025 Week 5: a commissioner move added Zay Flowers (player 9997) to Brett's (roster 11) starting lineup against Vlad (roster 9) after kickoff. Sleeper's matchup data lists him at 0.0, but his Week 5 stats are 5 catches for 72 yards, 9.70 in half-PPR, with no touchdown. The official 2025 standings credit those 9.70: Brett PF 1148.20 (matchup sum 1138.50) and Vlad PA 1179.16 (matchup sum 1169.46). Brett won 107.58-93.50 either way, and every 2025 record, including the median game, is unchanged."
   ]
 }

@@ -12,7 +12,7 @@ Rules
   Mike Weeks 1-6, Matt Z from Week 7) and its whole-season "season_owners" fixes
   (2024 roster 11: Aaron, not Matt A), applied via build_h2h.apply_season_owners.
 - Weekly scores are Sleeper matchup points, except the official standings totals listed in
-  data/sources/score_overrides.json (2024 Week 7 trade reversals), applied via
+  data/sources/score_overrides.json (2024 Week 7 trade reversals, 2025 Week 5 Zay Flowers), applied via
   build_h2h.apply_score_overrides so every build reconciles with the standings.
 - 2022 comes from data/sources/espn_2022_games.json (processed ESPN data; raw dumps are
   never committed). ESPN 2022 had no median game. 2022 starter TDs / yards / player
@@ -768,7 +768,7 @@ def main() -> None:
                 "Mike's 2024 (Weeks 1-6) and Matt Z's 2024 (Weeks 7-17) are partial seasons.",
                 "2024 Week 7 uses Sleeper's official standings totals (data/sources/score_overrides.json): Juan 118.34 (matchup data 43.20), roster 2 98.94 (78.10), Matt F 96.66 (67.80) and Lij 97.44 (97.04). Three trades made on Sat Oct 19 were reversed by the commissioner after the Sunday games, and Sleeper's matchup data shows the returned starters with 0 points. With the official totals every 2024 record and PF matches the standings, and Matt F beats Doug 96.66-89.80 that week.",
                 "Season PF and PA match Sleeper's official standings (roster fpts). Where the weekly matchup scores add up to one cent more than the standings (Sleeper rounding: 2024 Paul PF, 2025 Paul PF and PA, 2025 Marc PA), the official figure is used; see meta.official_cent_alignments.",
-                "Known gap, not adjusted: 2025 Week 5, Brett's starter Zay Flowers shows 0 in Sleeper's matchup data, but the official standings credit his 9.70 (Brett PF +9.70, Vlad PA +9.70). Brett won that game either way and no record changes; PF here uses the matchup data (97.88 that week).",
+                "2025 Week 5 uses Sleeper's official standings total (data/sources/score_overrides.json): Brett 107.58 (matchup data 97.88). A commissioner move added starter Zay Flowers to Brett's lineup after kickoff, and Sleeper's matchup data shows him at 0, while the official standings credit his 9.70 (Brett PF +9.70, Vlad PA +9.70). Brett won that game either way, and with the official total every 2025 record, PF and PA matches the standings.",
             ],
             "scoring_by_season": sorted(scoring_by_season, key=lambda x: x["season"]),
             "checks": {"passed": len(checks), "discrepancies": problems, "history_json": hist_checks},

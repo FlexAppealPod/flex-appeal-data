@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-20T21:14:06-07:00",
+    "generated_at": "2026-12-21T10:42:07-07:00",
     "seasons_covered": [
       "2022",
       "2023",
@@ -37,7 +37,7 @@
       "Mike's 2024 (Weeks 1-6) and Matt Z's 2024 (Weeks 7-17) are partial seasons.",
       "2024 Week 7 uses Sleeper's official standings totals (data/sources/score_overrides.json): Juan 118.34 (matchup data 43.20), roster 2 98.94 (78.10), Matt F 96.66 (67.80) and Lij 97.44 (97.04). Three trades made on Sat Oct 19 were reversed by the commissioner after the Sunday games, and Sleeper's matchup data shows the returned starters with 0 points. With the official totals every 2024 record and PF matches the standings, and Matt F beats Doug 96.66-89.80 that week.",
       "Season PF and PA match Sleeper's official standings (roster fpts). Where the weekly matchup scores add up to one cent more than the standings (Sleeper rounding: 2024 Paul PF, 2025 Paul PF and PA, 2025 Marc PA), the official figure is used; see meta.official_cent_alignments.",
-      "Known gap, not adjusted: 2025 Week 5, Brett's starter Zay Flowers shows 0 in Sleeper's matchup data, but the official standings credit his 9.70 (Brett PF +9.70, Vlad PA +9.70). Brett won that game either way and no record changes; PF here uses the matchup data (97.88 that week)."
+      "2025 Week 5 uses Sleeper's official standings total (data/sources/score_overrides.json): Brett 107.58 (matchup data 97.88). A commissioner move added starter Zay Flowers to Brett's lineup after kickoff, and Sleeper's matchup data shows him at 0, while the official standings credit his 9.70 (Brett PF +9.70, Vlad PA +9.70). Brett won that game either way, and with the official total every 2025 record, PF and PA matches the standings."
     ],
     "scoring_by_season": [
       {
@@ -101,11 +101,8 @@
       }
     ],
     "checks": {
-      "passed": 55,
-      "discrepancies": [
-        "2025 roster 9 (Vlad): computed 13-9, PF 1213.24, PA 1169.46 | Sleeper standings 13-9, PF 1213.24, PA 1179.16",
-        "2025 roster 11 (Brett): computed 9-13, PF 1138.5, PA 1141.9 | Sleeper standings 9-13, PF 1148.2, PA 1141.9"
-      ],
+      "passed": 57,
+      "discrepancies": [],
       "history_json": [
         "ok Juan Rodriguez: history.json 28-20 vs Sleeper H2H 28-20",
         "ok Douglas Sullivan: history.json 26-22 vs Sleeper H2H 26-22",
@@ -136,7 +133,8 @@
       "2024 wk7 roster 6: 43.2 -> 118.34",
       "2024 wk7 roster 2: 78.1 -> 98.94",
       "2024 wk7 roster 8: 67.8 -> 96.66",
-      "2024 wk7 roster 4: 97.04 -> 97.44"
+      "2024 wk7 roster 4: 97.04 -> 97.44",
+      "2025 wk5 roster 11: 97.88 -> 107.58"
     ],
     "official_cent_alignments": [
       "2024 Paul PF 1619.00 -> 1618.99",
@@ -846,7 +844,7 @@
         "t": 0
       },
       "pf": 6780.3,
-      "pa": 6706.16,
+      "pa": 6715.86,
       "all_play": {
         "w": 324,
         "l": 295,
@@ -868,7 +866,7 @@
       "games_played": 61,
       "playoff_games": 5,
       "ppg": 111.15,
-      "pa_pg": 109.94,
+      "pa_pg": 110.1,
       "record_str": "54-42",
       "record_pct": 0.562,
       "h2h_str": "31-30",
@@ -927,9 +925,9 @@
         "median_str": "23-12",
         "median_pct": 0.657,
         "pf": 6780.3,
-        "pa": 6706.16,
+        "pa": 6715.86,
         "ppg": 111.15,
-        "pa_pg": 109.94,
+        "pa_pg": 110.1,
         "all_play": {
           "w": 324,
           "l": 295,
@@ -1181,8 +1179,8 @@
       "pf": 6222.62,
       "pa": 6925.5,
       "all_play": {
-        "w": 252,
-        "l": 367,
+        "w": 251,
+        "l": 368,
         "t": 0
       },
       "playoff_record": {
@@ -1205,8 +1203,8 @@
       "h2h_str": "21-40",
       "h2h_pct": 0.344,
       "median_str": "11-24",
-      "all_play_str": "252-367",
-      "all_play_pct": 0.407,
+      "all_play_str": "251-368",
+      "all_play_pct": 0.405,
       "playoff_record_str": null,
       "tds_per_game": 4.75,
       "career_high": {
@@ -1262,12 +1260,12 @@
         "ppg": 102.01,
         "pa_pg": 113.53,
         "all_play": {
-          "w": 252,
-          "l": 367,
+          "w": 251,
+          "l": 368,
           "t": 0
         },
-        "all_play_str": "252-367",
-        "all_play_pct": 0.407,
+        "all_play_str": "251-368",
+        "all_play_pct": 0.405,
         "high_week": {
           "season": "2023",
           "week": 4,
@@ -3336,11 +3334,11 @@
         "l": 23,
         "t": 0
       },
-      "pf": 2364.1,
+      "pf": 2373.8,
       "pa": 2250.64,
       "all_play": {
-        "w": 110,
-        "l": 132,
+        "w": 111,
+        "l": 131,
         "t": 0
       },
       "playoff_record": {
@@ -3356,15 +3354,15 @@
       "starter_yards": 16781,
       "games_played": 22,
       "playoff_games": 1,
-      "ppg": 107.46,
+      "ppg": 107.9,
       "pa_pg": 102.3,
       "record_str": "21-23",
       "record_pct": 0.477,
       "h2h_str": "11-11",
       "h2h_pct": 0.5,
       "median_str": "10-12",
-      "all_play_str": "110-132",
-      "all_play_pct": 0.455,
+      "all_play_str": "111-131",
+      "all_play_pct": 0.459,
       "playoff_record_str": "1-0",
       "tds_per_game": 5.09,
       "career_high": {
@@ -3412,17 +3410,17 @@
         },
         "median_str": "10-12",
         "median_pct": 0.455,
-        "pf": 2364.1,
+        "pf": 2373.8,
         "pa": 2250.64,
-        "ppg": 107.46,
+        "ppg": 107.9,
         "pa_pg": 102.3,
         "all_play": {
-          "w": 110,
-          "l": 132,
+          "w": 111,
+          "l": 131,
           "t": 0
         },
-        "all_play_str": "110-132",
-        "all_play_pct": 0.455,
+        "all_play_str": "111-131",
+        "all_play_pct": 0.459,
         "high_week": {
           "season": "2026",
           "week": 1,
@@ -9020,11 +9018,11 @@
         "l": 13,
         "t": 0
       },
-      "pf": 1138.5,
+      "pf": 1148.2,
       "pa": 1141.9,
       "all_play": {
-        "w": 53,
-        "l": 68,
+        "w": 54,
+        "l": 67,
         "t": 0
       },
       "high_week": {
@@ -9061,15 +9059,15 @@
         "pa": 1141.9
       },
       "record_note": null,
-      "ppg": 103.5,
+      "ppg": 104.38,
       "pa_pg": 103.81,
       "record_str": "9-13",
       "h2h_str": "5-6",
       "median_str": "4-7",
       "record_pct": 0.409,
       "h2h_pct": 0.455,
-      "all_play_pct": 0.438,
-      "all_play_str": "53-68",
+      "all_play_pct": 0.446,
+      "all_play_str": "54-67",
       "playoff_record_str": null,
       "tds_per_game": 4.82,
       "eligible_for_records": true,
@@ -9260,8 +9258,8 @@
       "pf": 1121.16,
       "pa": 1237.94,
       "all_play": {
-        "w": 55,
-        "l": 66,
+        "w": 54,
+        "l": 67,
         "t": 0
       },
       "high_week": {
@@ -9305,8 +9303,8 @@
       "median_str": "4-7",
       "record_pct": 0.364,
       "h2h_pct": 0.364,
-      "all_play_pct": 0.455,
-      "all_play_str": "55-66",
+      "all_play_pct": 0.446,
+      "all_play_str": "54-67",
       "playoff_record_str": null,
       "tds_per_game": 4.91,
       "eligible_for_records": true,
@@ -9818,7 +9816,7 @@
         "t": 0
       },
       "pf": 1213.24,
-      "pa": 1169.46,
+      "pa": 1179.16,
       "all_play": {
         "w": 63,
         "l": 58,
@@ -9859,7 +9857,7 @@
       },
       "record_note": null,
       "ppg": 110.29,
-      "pa_pg": 106.31,
+      "pa_pg": 107.2,
       "record_str": "13-9",
       "h2h_str": "7-4",
       "median_str": "6-5",
@@ -10895,7 +10893,7 @@
         "median_str": "4-7",
         "pf": 1121.16,
         "ppg": 101.92,
-        "all_play_str": "55-66",
+        "all_play_str": "54-67",
         "finish": "Missed playoffs"
       },
       "only_one_full_season": false
@@ -11272,9 +11270,9 @@
         "record_pct": 0.409,
         "h2h_str": "5-6",
         "median_str": "4-7",
-        "pf": 1138.5,
-        "ppg": 103.5,
-        "all_play_str": "53-68",
+        "pf": 1148.2,
+        "ppg": 104.38,
+        "all_play_str": "54-67",
         "finish": "Missed playoffs"
       },
       "worst": {
@@ -11283,9 +11281,9 @@
         "record_pct": 0.409,
         "h2h_str": "5-6",
         "median_str": "4-7",
-        "pf": 1138.5,
-        "ppg": 103.5,
-        "all_play_str": "53-68",
+        "pf": 1148.2,
+        "ppg": 104.38,
+        "all_play_str": "54-67",
         "finish": "Missed playoffs"
       },
       "only_one_full_season": true
