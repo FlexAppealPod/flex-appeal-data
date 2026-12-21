@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-12-20T13:29:43-07:00",
+  "generated_at": "2026-12-20T21:14:02-07:00",
   "seasons_covered": [
    "2022",
    "2023",
@@ -13,12 +13,19 @@
    "week": 14
   },
   "total_games": 370,
-  "rules": "Real head-to-head games only (same Sleeper matchup_id); weekly median games are not counted. Regular season plus every winners-bracket game, including 3rd/5th-place games (type 'placement'). A two-week playoff round counts as one meeting decided by combined score. Losers-bracket (toilet bowl) games, Week 18 and unplayed weeks are excluded. Managers are keyed by Sleeper account, so team-name and roster changes don't split records. 2022 was played on ESPN (8 teams); 2023 onward on Sleeper. Mid-season owner changes come from data/sources/owner_overrides.json (2024 roster 2: Mike Weeks 1-6, Matt Z from Week 7). Whole-season owner fixes come from its season_owners list (2024 roster 11: Aaron all season; Sleeper now lists Matt A, who took the roster over after the season). Scores are Sleeper matchup points, except where data/sources/score_overrides.json swaps in the official standings total (2024 Week 7: Juan, roster 2, Matt F and Lij, whose trade-reversal players show 0 in the matchup data). Deion's 2023 Sleeper roster had no linked Sleeper account; it is mapped to him by league records.",
+  "rules": "Real head-to-head games only (same Sleeper matchup_id); weekly median games are not counted. Regular season plus every winners-bracket game, including 3rd/5th-place games (type 'placement'). Official playoff records count championship-bracket games only (type 'playoff'); placement games are kept separate (see meta.game_types, matrix_by_type and totals[].by_type). A two-week playoff round counts as one meeting decided by combined score. Losers-bracket (toilet bowl) games, Week 18 and unplayed weeks are excluded. Managers are keyed by Sleeper account, so team-name and roster changes don't split records. 2022 was played on ESPN (8 teams); 2023 onward on Sleeper. Mid-season owner changes come from data/sources/owner_overrides.json (2024 roster 2: Mike Weeks 1-6, Matt Z from Week 7). Whole-season owner fixes come from its season_owners list (2024 roster 11: Aaron all season; Sleeper now lists Matt A, who took the roster over after the season). Scores are Sleeper matchup points, except where data/sources/score_overrides.json swaps in the official standings total (2024 Week 7: Juan, roster 2, Matt F and Lij, whose trade-reversal players show 0 in the matchup data). Deion's 2023 Sleeper roster had no linked Sleeper account; it is mapped to him by league records.",
   "labels": {
    "current": "Current Managers",
    "former": "Legacy Managers"
   },
   "matrix_note": "matrix[row][col] = row manager's record vs col manager; pairs that never met are omitted.",
+  "game_types": {
+   "regular": "Regular-season head-to-head games.",
+   "playoff": "Championship-bracket games only: Wild Card / Quarterfinal, Semifinal, Championship.",
+   "placement": "3rd-7th place games inside the winners bracket: 3rd-place game, 5th-place game, 5th-place semifinal.",
+   "consolation": "Losers-bracket / toilet bowl games are not in this file at all.",
+   "splits": "matrix and totals count every listed game (regular + championship playoff + placement), unchanged. matrix_by_type[type] and totals[manager].by_type[type] split them by games[].type. totals[manager].playoff_games counts championship-bracket + placement games; championship_playoff_games and placement_games split it."
+  },
   "warnings": [],
   "score_overrides_applied": [
    "2024 wk7 roster 6: 43.2 -> 118.34",
@@ -359,10 +366,32 @@
     "t": 0,
     "pct": 0.344
    },
-   "regular_games": 61,
+   "regular_games": 122,
    "playoff_games": 0,
+   "championship_playoff_games": 0,
+   "placement_games": 0,
+   "by_type": {
+    "regular": {
+     "w": 21,
+     "l": 40,
+     "t": 0,
+     "pct": 0.344
+    },
+    "playoff": {
+     "w": 0,
+     "l": 0,
+     "t": 0,
+     "pct": 0.0
+    },
+    "placement": {
+     "w": 0,
+     "l": 0,
+     "t": 0,
+     "pct": 0.0
+    }
+   },
    "games_vs_former": 15,
-   "total_games": 61
+   "total_games": 122
   },
   "matt-z": {
    "vs_current": {
@@ -383,10 +412,32 @@
     "t": 0,
     "pct": 0.542
    },
-   "regular_games": 42,
+   "regular_games": 84,
    "playoff_games": 6,
+   "championship_playoff_games": 5,
+   "placement_games": 1,
+   "by_type": {
+    "regular": {
+     "w": 23,
+     "l": 19,
+     "t": 0,
+     "pct": 0.548
+    },
+    "playoff": {
+     "w": 2,
+     "l": 3,
+     "t": 0,
+     "pct": 0.4
+    },
+    "placement": {
+     "w": 1,
+     "l": 0,
+     "t": 0,
+     "pct": 1.0
+    }
+   },
    "games_vs_former": 8,
-   "total_games": 48
+   "total_games": 90
   },
   "paul": {
    "vs_current": {
@@ -407,10 +458,32 @@
     "t": 0,
     "pct": 0.462
    },
-   "regular_games": 35,
+   "regular_games": 70,
    "playoff_games": 4,
+   "championship_playoff_games": 4,
+   "placement_games": 0,
+   "by_type": {
+    "regular": {
+     "w": 16,
+     "l": 19,
+     "t": 0,
+     "pct": 0.457
+    },
+    "playoff": {
+     "w": 2,
+     "l": 2,
+     "t": 0,
+     "pct": 0.5
+    },
+    "placement": {
+     "w": 0,
+     "l": 0,
+     "t": 0,
+     "pct": 0.0
+    }
+   },
    "games_vs_former": 3,
-   "total_games": 39
+   "total_games": 74
   },
   "lij": {
    "vs_current": {
@@ -431,10 +504,32 @@
     "t": 0,
     "pct": 0.537
    },
-   "regular_games": 61,
+   "regular_games": 122,
    "playoff_games": 6,
+   "championship_playoff_games": 4,
+   "placement_games": 2,
+   "by_type": {
+    "regular": {
+     "w": 33,
+     "l": 28,
+     "t": 0,
+     "pct": 0.541
+    },
+    "playoff": {
+     "w": 2,
+     "l": 2,
+     "t": 0,
+     "pct": 0.5
+    },
+    "placement": {
+     "w": 1,
+     "l": 1,
+     "t": 0,
+     "pct": 0.5
+    }
+   },
    "games_vs_former": 20,
-   "total_games": 67
+   "total_games": 128
   },
   "doug": {
    "vs_current": {
@@ -455,10 +550,32 @@
     "t": 0,
     "pct": 0.58
    },
-   "regular_games": 61,
+   "regular_games": 122,
    "playoff_games": 8,
+   "championship_playoff_games": 7,
+   "placement_games": 1,
+   "by_type": {
+    "regular": {
+     "w": 34,
+     "l": 27,
+     "t": 0,
+     "pct": 0.557
+    },
+    "playoff": {
+     "w": 6,
+     "l": 1,
+     "t": 0,
+     "pct": 0.857
+    },
+    "placement": {
+     "w": 0,
+     "l": 1,
+     "t": 0,
+     "pct": 0.0
+    }
+   },
    "games_vs_former": 19,
-   "total_games": 69
+   "total_games": 130
   },
   "juan": {
    "vs_current": {
@@ -479,10 +596,32 @@
     "t": 0,
     "pct": 0.574
    },
-   "regular_games": 48,
+   "regular_games": 96,
    "playoff_games": 6,
+   "championship_playoff_games": 3,
+   "placement_games": 3,
+   "by_type": {
+    "regular": {
+     "w": 28,
+     "l": 20,
+     "t": 0,
+     "pct": 0.583
+    },
+    "playoff": {
+     "w": 0,
+     "l": 3,
+     "t": 0,
+     "pct": 0.0
+    },
+    "placement": {
+     "w": 3,
+     "l": 0,
+     "t": 0,
+     "pct": 1.0
+    }
+   },
    "games_vs_former": 10,
-   "total_games": 54
+   "total_games": 102
   },
   "derek": {
    "vs_current": {
@@ -503,10 +642,32 @@
     "t": 0,
     "pct": 0.462
    },
-   "regular_games": 35,
+   "regular_games": 70,
    "playoff_games": 4,
+   "championship_playoff_games": 2,
+   "placement_games": 2,
+   "by_type": {
+    "regular": {
+     "w": 17,
+     "l": 18,
+     "t": 0,
+     "pct": 0.486
+    },
+    "playoff": {
+     "w": 0,
+     "l": 2,
+     "t": 0,
+     "pct": 0.0
+    },
+    "placement": {
+     "w": 1,
+     "l": 1,
+     "t": 0,
+     "pct": 0.5
+    }
+   },
    "games_vs_former": 2,
-   "total_games": 39
+   "total_games": 74
   },
   "matt-a": {
    "vs_current": {
@@ -527,10 +688,32 @@
     "t": 0,
     "pct": 0.68
    },
-   "regular_games": 22,
+   "regular_games": 44,
    "playoff_games": 3,
+   "championship_playoff_games": 2,
+   "placement_games": 1,
+   "by_type": {
+    "regular": {
+     "w": 17,
+     "l": 5,
+     "t": 0,
+     "pct": 0.773
+    },
+    "playoff": {
+     "w": 0,
+     "l": 2,
+     "t": 0,
+     "pct": 0.0
+    },
+    "placement": {
+     "w": 0,
+     "l": 1,
+     "t": 0,
+     "pct": 0.0
+    }
+   },
    "games_vs_former": 0,
-   "total_games": 25
+   "total_games": 47
   },
   "vlad": {
    "vs_current": {
@@ -551,10 +734,32 @@
     "t": 0,
     "pct": 0.515
    },
-   "regular_games": 61,
+   "regular_games": 122,
    "playoff_games": 7,
+   "championship_playoff_games": 5,
+   "placement_games": 2,
+   "by_type": {
+    "regular": {
+     "w": 31,
+     "l": 30,
+     "t": 0,
+     "pct": 0.508
+    },
+    "playoff": {
+     "w": 3,
+     "l": 2,
+     "t": 0,
+     "pct": 0.6
+    },
+    "placement": {
+     "w": 1,
+     "l": 1,
+     "t": 0,
+     "pct": 0.5
+    }
+   },
    "games_vs_former": 18,
-   "total_games": 68
+   "total_games": 129
   },
   "marc": {
    "vs_current": {
@@ -575,10 +780,32 @@
     "t": 0,
     "pct": 0.471
    },
-   "regular_games": 48,
+   "regular_games": 96,
    "playoff_games": 3,
+   "championship_playoff_games": 2,
+   "placement_games": 1,
+   "by_type": {
+    "regular": {
+     "w": 23,
+     "l": 25,
+     "t": 0,
+     "pct": 0.479
+    },
+    "playoff": {
+     "w": 1,
+     "l": 1,
+     "t": 0,
+     "pct": 0.5
+    },
+    "placement": {
+     "w": 0,
+     "l": 1,
+     "t": 0,
+     "pct": 0.0
+    }
+   },
    "games_vs_former": 8,
-   "total_games": 51
+   "total_games": 99
   },
   "brett": {
    "vs_current": {
@@ -599,10 +826,32 @@
     "t": 0,
     "pct": 0.522
    },
-   "regular_games": 22,
+   "regular_games": 44,
    "playoff_games": 1,
+   "championship_playoff_games": 1,
+   "placement_games": 0,
+   "by_type": {
+    "regular": {
+     "w": 11,
+     "l": 11,
+     "t": 0,
+     "pct": 0.5
+    },
+    "playoff": {
+     "w": 1,
+     "l": 0,
+     "t": 0,
+     "pct": 1.0
+    },
+    "placement": {
+     "w": 0,
+     "l": 0,
+     "t": 0,
+     "pct": 0.0
+    }
+   },
    "games_vs_former": 0,
-   "total_games": 23
+   "total_games": 45
   },
   "andrew": {
    "vs_current": {
@@ -623,10 +872,32 @@
     "t": 0,
     "pct": 0.421
    },
-   "regular_games": 35,
+   "regular_games": 70,
    "playoff_games": 3,
+   "championship_playoff_games": 1,
+   "placement_games": 2,
+   "by_type": {
+    "regular": {
+     "w": 15,
+     "l": 20,
+     "t": 0,
+     "pct": 0.429
+    },
+    "playoff": {
+     "w": 0,
+     "l": 1,
+     "t": 0,
+     "pct": 0.0
+    },
+    "placement": {
+     "w": 1,
+     "l": 1,
+     "t": 0,
+     "pct": 0.5
+    }
+   },
    "games_vs_former": 3,
-   "total_games": 38
+   "total_games": 73
   },
   "deion": {
    "vs_current": {
@@ -647,10 +918,32 @@
     "t": 0,
     "pct": 0.7
    },
-   "regular_games": 26,
+   "regular_games": 52,
    "playoff_games": 4,
+   "championship_playoff_games": 4,
+   "placement_games": 0,
+   "by_type": {
+    "regular": {
+     "w": 18,
+     "l": 8,
+     "t": 0,
+     "pct": 0.692
+    },
+    "playoff": {
+     "w": 3,
+     "l": 1,
+     "t": 0,
+     "pct": 0.75
+    },
+    "placement": {
+     "w": 0,
+     "l": 0,
+     "t": 0,
+     "pct": 0.0
+    }
+   },
    "games_vs_former": 13,
-   "total_games": 30
+   "total_games": 56
   },
   "jakefitzy": {
    "vs_current": {
@@ -671,10 +964,32 @@
     "t": 0,
     "pct": 0.483
    },
-   "regular_games": 26,
+   "regular_games": 52,
    "playoff_games": 3,
+   "championship_playoff_games": 2,
+   "placement_games": 1,
+   "by_type": {
+    "regular": {
+     "w": 13,
+     "l": 13,
+     "t": 0,
+     "pct": 0.5
+    },
+    "playoff": {
+     "w": 1,
+     "l": 1,
+     "t": 0,
+     "pct": 0.5
+    },
+    "placement": {
+     "w": 0,
+     "l": 1,
+     "t": 0,
+     "pct": 0.0
+    }
+   },
    "games_vs_former": 11,
-   "total_games": 29
+   "total_games": 55
   },
   "jmoneymess": {
    "vs_current": {
@@ -695,10 +1010,32 @@
     "t": 0,
     "pct": 0.5
    },
-   "regular_games": 26,
+   "regular_games": 52,
    "playoff_games": 2,
+   "championship_playoff_games": 2,
+   "placement_games": 0,
+   "by_type": {
+    "regular": {
+     "w": 13,
+     "l": 13,
+     "t": 0,
+     "pct": 0.5
+    },
+    "playoff": {
+     "w": 1,
+     "l": 1,
+     "t": 0,
+     "pct": 0.5
+    },
+    "placement": {
+     "w": 0,
+     "l": 0,
+     "t": 0,
+     "pct": 0.0
+    }
+   },
    "games_vs_former": 11,
-   "total_games": 28
+   "total_games": 54
   },
   "michaeldewey99": {
    "vs_current": {
@@ -719,10 +1056,32 @@
     "t": 0,
     "pct": 0.438
    },
-   "regular_games": 32,
+   "regular_games": 64,
    "playoff_games": 0,
+   "championship_playoff_games": 0,
+   "placement_games": 0,
+   "by_type": {
+    "regular": {
+     "w": 14,
+     "l": 18,
+     "t": 0,
+     "pct": 0.438
+    },
+    "playoff": {
+     "w": 0,
+     "l": 0,
+     "t": 0,
+     "pct": 0.0
+    },
+    "placement": {
+     "w": 0,
+     "l": 0,
+     "t": 0,
+     "pct": 0.0
+    }
+   },
    "games_vs_former": 10,
-   "total_games": 32
+   "total_games": 64
   },
   "anupds23": {
    "vs_current": {
@@ -743,10 +1102,32 @@
     "t": 0,
     "pct": 0.308
    },
-   "regular_games": 13,
+   "regular_games": 26,
    "playoff_games": 0,
+   "championship_playoff_games": 0,
+   "placement_games": 0,
+   "by_type": {
+    "regular": {
+     "w": 4,
+     "l": 9,
+     "t": 0,
+     "pct": 0.308
+    },
+    "playoff": {
+     "w": 0,
+     "l": 0,
+     "t": 0,
+     "pct": 0.0
+    },
+    "placement": {
+     "w": 0,
+     "l": 0,
+     "t": 0,
+     "pct": 0.0
+    }
+   },
    "games_vs_former": 4,
-   "total_games": 13
+   "total_games": 26
   },
   "amartinez528": {
    "vs_current": {
@@ -767,10 +1148,32 @@
     "t": 0,
     "pct": 0.308
    },
-   "regular_games": 13,
+   "regular_games": 26,
    "playoff_games": 0,
+   "championship_playoff_games": 0,
+   "placement_games": 0,
+   "by_type": {
+    "regular": {
+     "w": 4,
+     "l": 9,
+     "t": 0,
+     "pct": 0.308
+    },
+    "playoff": {
+     "w": 0,
+     "l": 0,
+     "t": 0,
+     "pct": 0.0
+    },
+    "placement": {
+     "w": 0,
+     "l": 0,
+     "t": 0,
+     "pct": 0.0
+    }
+   },
    "games_vs_former": 1,
-   "total_games": 13
+   "total_games": 26
   },
   "mrpfizer": {
    "vs_current": {
@@ -791,10 +1194,32 @@
     "t": 0,
     "pct": 0.385
    },
-   "regular_games": 13,
+   "regular_games": 26,
    "playoff_games": 0,
+   "championship_playoff_games": 0,
+   "placement_games": 0,
+   "by_type": {
+    "regular": {
+     "w": 5,
+     "l": 8,
+     "t": 0,
+     "pct": 0.385
+    },
+    "playoff": {
+     "w": 0,
+     "l": 0,
+     "t": 0,
+     "pct": 0.0
+    },
+    "placement": {
+     "w": 0,
+     "l": 0,
+     "t": 0,
+     "pct": 0.0
+    }
+   },
    "games_vs_former": 2,
-   "total_games": 13
+   "total_games": 26
   }
  },
  "matrix": {
@@ -2443,6 +2868,2058 @@
     "t": 0,
     "games": 1
    }
+  }
+ },
+ "matrix_by_type": {
+  "regular": {
+   "jake": {
+    "matt-z": {
+     "w": 1,
+     "l": 3,
+     "t": 0,
+     "games": 4
+    },
+    "paul": {
+     "w": 0,
+     "l": 3,
+     "t": 0,
+     "games": 3
+    },
+    "lij": {
+     "w": 3,
+     "l": 2,
+     "t": 0,
+     "games": 5
+    },
+    "doug": {
+     "w": 1,
+     "l": 6,
+     "t": 0,
+     "games": 7
+    },
+    "juan": {
+     "w": 0,
+     "l": 4,
+     "t": 0,
+     "games": 4
+    },
+    "derek": {
+     "w": 3,
+     "l": 1,
+     "t": 0,
+     "games": 4
+    },
+    "matt-a": {
+     "w": 0,
+     "l": 2,
+     "t": 0,
+     "games": 2
+    },
+    "vlad": {
+     "w": 2,
+     "l": 6,
+     "t": 0,
+     "games": 8
+    },
+    "marc": {
+     "w": 1,
+     "l": 3,
+     "t": 0,
+     "games": 4
+    },
+    "brett": {
+     "w": 1,
+     "l": 1,
+     "t": 0,
+     "games": 2
+    },
+    "andrew": {
+     "w": 2,
+     "l": 1,
+     "t": 0,
+     "games": 3
+    },
+    "deion": {
+     "w": 0,
+     "l": 3,
+     "t": 0,
+     "games": 3
+    },
+    "jakefitzy": {
+     "w": 1,
+     "l": 2,
+     "t": 0,
+     "games": 3
+    },
+    "jmoneymess": {
+     "w": 2,
+     "l": 1,
+     "t": 0,
+     "games": 3
+    },
+    "michaeldewey99": {
+     "w": 2,
+     "l": 1,
+     "t": 0,
+     "games": 3
+    },
+    "anupds23": {
+     "w": 0,
+     "l": 1,
+     "t": 0,
+     "games": 1
+    },
+    "amartinez528": {
+     "w": 1,
+     "l": 0,
+     "t": 0,
+     "games": 1
+    },
+    "mrpfizer": {
+     "w": 1,
+     "l": 0,
+     "t": 0,
+     "games": 1
+    }
+   },
+   "matt-z": {
+    "jake": {
+     "w": 3,
+     "l": 1,
+     "t": 0,
+     "games": 4
+    },
+    "paul": {
+     "w": 2,
+     "l": 1,
+     "t": 0,
+     "games": 3
+    },
+    "lij": {
+     "w": 0,
+     "l": 3,
+     "t": 0,
+     "games": 3
+    },
+    "doug": {
+     "w": 2,
+     "l": 1,
+     "t": 0,
+     "games": 3
+    },
+    "juan": {
+     "w": 2,
+     "l": 1,
+     "t": 0,
+     "games": 3
+    },
+    "derek": {
+     "w": 2,
+     "l": 1,
+     "t": 0,
+     "games": 3
+    },
+    "matt-a": {
+     "w": 0,
+     "l": 2,
+     "t": 0,
+     "games": 2
+    },
+    "vlad": {
+     "w": 2,
+     "l": 2,
+     "t": 0,
+     "games": 4
+    },
+    "marc": {
+     "w": 3,
+     "l": 1,
+     "t": 0,
+     "games": 4
+    },
+    "brett": {
+     "w": 2,
+     "l": 0,
+     "t": 0,
+     "games": 2
+    },
+    "andrew": {
+     "w": 2,
+     "l": 1,
+     "t": 0,
+     "games": 3
+    },
+    "deion": {
+     "w": 0,
+     "l": 1,
+     "t": 0,
+     "games": 1
+    },
+    "jakefitzy": {
+     "w": 0,
+     "l": 1,
+     "t": 0,
+     "games": 1
+    },
+    "jmoneymess": {
+     "w": 0,
+     "l": 1,
+     "t": 0,
+     "games": 1
+    },
+    "michaeldewey99": {
+     "w": 1,
+     "l": 1,
+     "t": 0,
+     "games": 2
+    },
+    "anupds23": {
+     "w": 1,
+     "l": 0,
+     "t": 0,
+     "games": 1
+    },
+    "amartinez528": {
+     "w": 0,
+     "l": 1,
+     "t": 0,
+     "games": 1
+    },
+    "mrpfizer": {
+     "w": 1,
+     "l": 0,
+     "t": 0,
+     "games": 1
+    }
+   },
+   "paul": {
+    "jake": {
+     "w": 3,
+     "l": 0,
+     "t": 0,
+     "games": 3
+    },
+    "matt-z": {
+     "w": 1,
+     "l": 2,
+     "t": 0,
+     "games": 3
+    },
+    "lij": {
+     "w": 1,
+     "l": 2,
+     "t": 0,
+     "games": 3
+    },
+    "doug": {
+     "w": 2,
+     "l": 2,
+     "t": 0,
+     "games": 4
+    },
+    "juan": {
+     "w": 1,
+     "l": 2,
+     "t": 0,
+     "games": 3
+    },
+    "derek": {
+     "w": 1,
+     "l": 2,
+     "t": 0,
+     "games": 3
+    },
+    "matt-a": {
+     "w": 1,
+     "l": 1,
+     "t": 0,
+     "games": 2
+    },
+    "vlad": {
+     "w": 0,
+     "l": 3,
+     "t": 0,
+     "games": 3
+    },
+    "marc": {
+     "w": 1,
+     "l": 2,
+     "t": 0,
+     "games": 3
+    },
+    "brett": {
+     "w": 0,
+     "l": 2,
+     "t": 0,
+     "games": 2
+    },
+    "andrew": {
+     "w": 2,
+     "l": 1,
+     "t": 0,
+     "games": 3
+    },
+    "amartinez528": {
+     "w": 2,
+     "l": 0,
+     "t": 0,
+     "games": 2
+    },
+    "mrpfizer": {
+     "w": 1,
+     "l": 0,
+     "t": 0,
+     "games": 1
+    }
+   },
+   "lij": {
+    "jake": {
+     "w": 2,
+     "l": 3,
+     "t": 0,
+     "games": 5
+    },
+    "matt-z": {
+     "w": 3,
+     "l": 0,
+     "t": 0,
+     "games": 3
+    },
+    "paul": {
+     "w": 2,
+     "l": 1,
+     "t": 0,
+     "games": 3
+    },
+    "doug": {
+     "w": 2,
+     "l": 4,
+     "t": 0,
+     "games": 6
+    },
+    "juan": {
+     "w": 3,
+     "l": 1,
+     "t": 0,
+     "games": 4
+    },
+    "derek": {
+     "w": 2,
+     "l": 1,
+     "t": 0,
+     "games": 3
+    },
+    "matt-a": {
+     "w": 0,
+     "l": 2,
+     "t": 0,
+     "games": 2
+    },
+    "vlad": {
+     "w": 2,
+     "l": 4,
+     "t": 0,
+     "games": 6
+    },
+    "marc": {
+     "w": 3,
+     "l": 2,
+     "t": 0,
+     "games": 5
+    },
+    "brett": {
+     "w": 2,
+     "l": 0,
+     "t": 0,
+     "games": 2
+    },
+    "andrew": {
+     "w": 2,
+     "l": 1,
+     "t": 0,
+     "games": 3
+    },
+    "deion": {
+     "w": 1,
+     "l": 2,
+     "t": 0,
+     "games": 3
+    },
+    "jakefitzy": {
+     "w": 2,
+     "l": 1,
+     "t": 0,
+     "games": 3
+    },
+    "jmoneymess": {
+     "w": 2,
+     "l": 1,
+     "t": 0,
+     "games": 3
+    },
+    "michaeldewey99": {
+     "w": 3,
+     "l": 2,
+     "t": 0,
+     "games": 5
+    },
+    "anupds23": {
+     "w": 1,
+     "l": 1,
+     "t": 0,
+     "games": 2
+    },
+    "amartinez528": {
+     "w": 0,
+     "l": 1,
+     "t": 0,
+     "games": 1
+    },
+    "mrpfizer": {
+     "w": 1,
+     "l": 1,
+     "t": 0,
+     "games": 2
+    }
+   },
+   "doug": {
+    "jake": {
+     "w": 6,
+     "l": 1,
+     "t": 0,
+     "games": 7
+    },
+    "matt-z": {
+     "w": 1,
+     "l": 2,
+     "t": 0,
+     "games": 3
+    },
+    "paul": {
+     "w": 2,
+     "l": 2,
+     "t": 0,
+     "games": 4
+    },
+    "lij": {
+     "w": 4,
+     "l": 2,
+     "t": 0,
+     "games": 6
+    },
+    "juan": {
+     "w": 2,
+     "l": 2,
+     "t": 0,
+     "games": 4
+    },
+    "derek": {
+     "w": 2,
+     "l": 2,
+     "t": 0,
+     "games": 4
+    },
+    "matt-a": {
+     "w": 0,
+     "l": 2,
+     "t": 0,
+     "games": 2
+    },
+    "vlad": {
+     "w": 3,
+     "l": 2,
+     "t": 0,
+     "games": 5
+    },
+    "marc": {
+     "w": 1,
+     "l": 3,
+     "t": 0,
+     "games": 4
+    },
+    "brett": {
+     "w": 2,
+     "l": 0,
+     "t": 0,
+     "games": 2
+    },
+    "andrew": {
+     "w": 2,
+     "l": 1,
+     "t": 0,
+     "games": 3
+    },
+    "deion": {
+     "w": 1,
+     "l": 2,
+     "t": 0,
+     "games": 3
+    },
+    "jakefitzy": {
+     "w": 2,
+     "l": 2,
+     "t": 0,
+     "games": 4
+    },
+    "jmoneymess": {
+     "w": 2,
+     "l": 1,
+     "t": 0,
+     "games": 3
+    },
+    "michaeldewey99": {
+     "w": 2,
+     "l": 2,
+     "t": 0,
+     "games": 4
+    },
+    "anupds23": {
+     "w": 1,
+     "l": 0,
+     "t": 0,
+     "games": 1
+    },
+    "amartinez528": {
+     "w": 1,
+     "l": 0,
+     "t": 0,
+     "games": 1
+    },
+    "mrpfizer": {
+     "w": 0,
+     "l": 1,
+     "t": 0,
+     "games": 1
+    }
+   },
+   "juan": {
+    "jake": {
+     "w": 4,
+     "l": 0,
+     "t": 0,
+     "games": 4
+    },
+    "matt-z": {
+     "w": 1,
+     "l": 2,
+     "t": 0,
+     "games": 3
+    },
+    "paul": {
+     "w": 2,
+     "l": 1,
+     "t": 0,
+     "games": 3
+    },
+    "lij": {
+     "w": 1,
+     "l": 3,
+     "t": 0,
+     "games": 4
+    },
+    "doug": {
+     "w": 2,
+     "l": 2,
+     "t": 0,
+     "games": 4
+    },
+    "derek": {
+     "w": 0,
+     "l": 3,
+     "t": 0,
+     "games": 3
+    },
+    "matt-a": {
+     "w": 1,
+     "l": 1,
+     "t": 0,
+     "games": 2
+    },
+    "vlad": {
+     "w": 3,
+     "l": 1,
+     "t": 0,
+     "games": 4
+    },
+    "marc": {
+     "w": 5,
+     "l": 1,
+     "t": 0,
+     "games": 6
+    },
+    "brett": {
+     "w": 0,
+     "l": 2,
+     "t": 0,
+     "games": 2
+    },
+    "andrew": {
+     "w": 2,
+     "l": 2,
+     "t": 0,
+     "games": 4
+    },
+    "deion": {
+     "w": 1,
+     "l": 0,
+     "t": 0,
+     "games": 1
+    },
+    "jakefitzy": {
+     "w": 0,
+     "l": 1,
+     "t": 0,
+     "games": 1
+    },
+    "jmoneymess": {
+     "w": 1,
+     "l": 0,
+     "t": 0,
+     "games": 1
+    },
+    "michaeldewey99": {
+     "w": 1,
+     "l": 1,
+     "t": 0,
+     "games": 2
+    },
+    "anupds23": {
+     "w": 2,
+     "l": 0,
+     "t": 0,
+     "games": 2
+    },
+    "amartinez528": {
+     "w": 1,
+     "l": 0,
+     "t": 0,
+     "games": 1
+    },
+    "mrpfizer": {
+     "w": 1,
+     "l": 0,
+     "t": 0,
+     "games": 1
+    }
+   },
+   "derek": {
+    "jake": {
+     "w": 1,
+     "l": 3,
+     "t": 0,
+     "games": 4
+    },
+    "matt-z": {
+     "w": 1,
+     "l": 2,
+     "t": 0,
+     "games": 3
+    },
+    "paul": {
+     "w": 2,
+     "l": 1,
+     "t": 0,
+     "games": 3
+    },
+    "lij": {
+     "w": 1,
+     "l": 2,
+     "t": 0,
+     "games": 3
+    },
+    "doug": {
+     "w": 2,
+     "l": 2,
+     "t": 0,
+     "games": 4
+    },
+    "juan": {
+     "w": 3,
+     "l": 0,
+     "t": 0,
+     "games": 3
+    },
+    "matt-a": {
+     "w": 1,
+     "l": 1,
+     "t": 0,
+     "games": 2
+    },
+    "vlad": {
+     "w": 1,
+     "l": 2,
+     "t": 0,
+     "games": 3
+    },
+    "marc": {
+     "w": 2,
+     "l": 1,
+     "t": 0,
+     "games": 3
+    },
+    "brett": {
+     "w": 1,
+     "l": 1,
+     "t": 0,
+     "games": 2
+    },
+    "andrew": {
+     "w": 1,
+     "l": 2,
+     "t": 0,
+     "games": 3
+    },
+    "amartinez528": {
+     "w": 1,
+     "l": 0,
+     "t": 0,
+     "games": 1
+    },
+    "mrpfizer": {
+     "w": 0,
+     "l": 1,
+     "t": 0,
+     "games": 1
+    }
+   },
+   "matt-a": {
+    "jake": {
+     "w": 2,
+     "l": 0,
+     "t": 0,
+     "games": 2
+    },
+    "matt-z": {
+     "w": 2,
+     "l": 0,
+     "t": 0,
+     "games": 2
+    },
+    "paul": {
+     "w": 1,
+     "l": 1,
+     "t": 0,
+     "games": 2
+    },
+    "lij": {
+     "w": 2,
+     "l": 0,
+     "t": 0,
+     "games": 2
+    },
+    "doug": {
+     "w": 2,
+     "l": 0,
+     "t": 0,
+     "games": 2
+    },
+    "juan": {
+     "w": 1,
+     "l": 1,
+     "t": 0,
+     "games": 2
+    },
+    "derek": {
+     "w": 1,
+     "l": 1,
+     "t": 0,
+     "games": 2
+    },
+    "vlad": {
+     "w": 1,
+     "l": 1,
+     "t": 0,
+     "games": 2
+    },
+    "marc": {
+     "w": 2,
+     "l": 0,
+     "t": 0,
+     "games": 2
+    },
+    "brett": {
+     "w": 1,
+     "l": 1,
+     "t": 0,
+     "games": 2
+    },
+    "andrew": {
+     "w": 2,
+     "l": 0,
+     "t": 0,
+     "games": 2
+    }
+   },
+   "vlad": {
+    "jake": {
+     "w": 6,
+     "l": 2,
+     "t": 0,
+     "games": 8
+    },
+    "matt-z": {
+     "w": 2,
+     "l": 2,
+     "t": 0,
+     "games": 4
+    },
+    "paul": {
+     "w": 3,
+     "l": 0,
+     "t": 0,
+     "games": 3
+    },
+    "lij": {
+     "w": 4,
+     "l": 2,
+     "t": 0,
+     "games": 6
+    },
+    "doug": {
+     "w": 2,
+     "l": 3,
+     "t": 0,
+     "games": 5
+    },
+    "juan": {
+     "w": 1,
+     "l": 3,
+     "t": 0,
+     "games": 4
+    },
+    "derek": {
+     "w": 2,
+     "l": 1,
+     "t": 0,
+     "games": 3
+    },
+    "matt-a": {
+     "w": 1,
+     "l": 1,
+     "t": 0,
+     "games": 2
+    },
+    "marc": {
+     "w": 1,
+     "l": 3,
+     "t": 0,
+     "games": 4
+    },
+    "brett": {
+     "w": 0,
+     "l": 2,
+     "t": 0,
+     "games": 2
+    },
+    "andrew": {
+     "w": 1,
+     "l": 2,
+     "t": 0,
+     "games": 3
+    },
+    "deion": {
+     "w": 0,
+     "l": 3,
+     "t": 0,
+     "games": 3
+    },
+    "jakefitzy": {
+     "w": 2,
+     "l": 1,
+     "t": 0,
+     "games": 3
+    },
+    "jmoneymess": {
+     "w": 2,
+     "l": 2,
+     "t": 0,
+     "games": 4
+    },
+    "michaeldewey99": {
+     "w": 2,
+     "l": 1,
+     "t": 0,
+     "games": 3
+    },
+    "anupds23": {
+     "w": 0,
+     "l": 1,
+     "t": 0,
+     "games": 1
+    },
+    "amartinez528": {
+     "w": 1,
+     "l": 1,
+     "t": 0,
+     "games": 2
+    },
+    "mrpfizer": {
+     "w": 1,
+     "l": 0,
+     "t": 0,
+     "games": 1
+    }
+   },
+   "marc": {
+    "jake": {
+     "w": 3,
+     "l": 1,
+     "t": 0,
+     "games": 4
+    },
+    "matt-z": {
+     "w": 1,
+     "l": 3,
+     "t": 0,
+     "games": 4
+    },
+    "paul": {
+     "w": 2,
+     "l": 1,
+     "t": 0,
+     "games": 3
+    },
+    "lij": {
+     "w": 2,
+     "l": 3,
+     "t": 0,
+     "games": 5
+    },
+    "doug": {
+     "w": 3,
+     "l": 1,
+     "t": 0,
+     "games": 4
+    },
+    "juan": {
+     "w": 1,
+     "l": 5,
+     "t": 0,
+     "games": 6
+    },
+    "derek": {
+     "w": 1,
+     "l": 2,
+     "t": 0,
+     "games": 3
+    },
+    "matt-a": {
+     "w": 0,
+     "l": 2,
+     "t": 0,
+     "games": 2
+    },
+    "vlad": {
+     "w": 3,
+     "l": 1,
+     "t": 0,
+     "games": 4
+    },
+    "brett": {
+     "w": 1,
+     "l": 1,
+     "t": 0,
+     "games": 2
+    },
+    "andrew": {
+     "w": 1,
+     "l": 2,
+     "t": 0,
+     "games": 3
+    },
+    "deion": {
+     "w": 1,
+     "l": 0,
+     "t": 0,
+     "games": 1
+    },
+    "jakefitzy": {
+     "w": 1,
+     "l": 0,
+     "t": 0,
+     "games": 1
+    },
+    "jmoneymess": {
+     "w": 0,
+     "l": 1,
+     "t": 0,
+     "games": 1
+    },
+    "michaeldewey99": {
+     "w": 1,
+     "l": 1,
+     "t": 0,
+     "games": 2
+    },
+    "anupds23": {
+     "w": 1,
+     "l": 0,
+     "t": 0,
+     "games": 1
+    },
+    "amartinez528": {
+     "w": 1,
+     "l": 0,
+     "t": 0,
+     "games": 1
+    },
+    "mrpfizer": {
+     "w": 0,
+     "l": 1,
+     "t": 0,
+     "games": 1
+    }
+   },
+   "brett": {
+    "jake": {
+     "w": 1,
+     "l": 1,
+     "t": 0,
+     "games": 2
+    },
+    "matt-z": {
+     "w": 0,
+     "l": 2,
+     "t": 0,
+     "games": 2
+    },
+    "paul": {
+     "w": 2,
+     "l": 0,
+     "t": 0,
+     "games": 2
+    },
+    "lij": {
+     "w": 0,
+     "l": 2,
+     "t": 0,
+     "games": 2
+    },
+    "doug": {
+     "w": 0,
+     "l": 2,
+     "t": 0,
+     "games": 2
+    },
+    "juan": {
+     "w": 2,
+     "l": 0,
+     "t": 0,
+     "games": 2
+    },
+    "derek": {
+     "w": 1,
+     "l": 1,
+     "t": 0,
+     "games": 2
+    },
+    "matt-a": {
+     "w": 1,
+     "l": 1,
+     "t": 0,
+     "games": 2
+    },
+    "vlad": {
+     "w": 2,
+     "l": 0,
+     "t": 0,
+     "games": 2
+    },
+    "marc": {
+     "w": 1,
+     "l": 1,
+     "t": 0,
+     "games": 2
+    },
+    "andrew": {
+     "w": 1,
+     "l": 1,
+     "t": 0,
+     "games": 2
+    }
+   },
+   "andrew": {
+    "jake": {
+     "w": 1,
+     "l": 2,
+     "t": 0,
+     "games": 3
+    },
+    "matt-z": {
+     "w": 1,
+     "l": 2,
+     "t": 0,
+     "games": 3
+    },
+    "paul": {
+     "w": 1,
+     "l": 2,
+     "t": 0,
+     "games": 3
+    },
+    "lij": {
+     "w": 1,
+     "l": 2,
+     "t": 0,
+     "games": 3
+    },
+    "doug": {
+     "w": 1,
+     "l": 2,
+     "t": 0,
+     "games": 3
+    },
+    "juan": {
+     "w": 2,
+     "l": 2,
+     "t": 0,
+     "games": 4
+    },
+    "derek": {
+     "w": 2,
+     "l": 1,
+     "t": 0,
+     "games": 3
+    },
+    "matt-a": {
+     "w": 0,
+     "l": 2,
+     "t": 0,
+     "games": 2
+    },
+    "vlad": {
+     "w": 2,
+     "l": 1,
+     "t": 0,
+     "games": 3
+    },
+    "marc": {
+     "w": 2,
+     "l": 1,
+     "t": 0,
+     "games": 3
+    },
+    "brett": {
+     "w": 1,
+     "l": 1,
+     "t": 0,
+     "games": 2
+    },
+    "michaeldewey99": {
+     "w": 0,
+     "l": 1,
+     "t": 0,
+     "games": 1
+    },
+    "amartinez528": {
+     "w": 0,
+     "l": 1,
+     "t": 0,
+     "games": 1
+    },
+    "mrpfizer": {
+     "w": 1,
+     "l": 0,
+     "t": 0,
+     "games": 1
+    }
+   },
+   "deion": {
+    "jake": {
+     "w": 3,
+     "l": 0,
+     "t": 0,
+     "games": 3
+    },
+    "matt-z": {
+     "w": 1,
+     "l": 0,
+     "t": 0,
+     "games": 1
+    },
+    "lij": {
+     "w": 2,
+     "l": 1,
+     "t": 0,
+     "games": 3
+    },
+    "doug": {
+     "w": 2,
+     "l": 1,
+     "t": 0,
+     "games": 3
+    },
+    "juan": {
+     "w": 0,
+     "l": 1,
+     "t": 0,
+     "games": 1
+    },
+    "vlad": {
+     "w": 3,
+     "l": 0,
+     "t": 0,
+     "games": 3
+    },
+    "marc": {
+     "w": 0,
+     "l": 1,
+     "t": 0,
+     "games": 1
+    },
+    "jakefitzy": {
+     "w": 2,
+     "l": 1,
+     "t": 0,
+     "games": 3
+    },
+    "jmoneymess": {
+     "w": 2,
+     "l": 2,
+     "t": 0,
+     "games": 4
+    },
+    "michaeldewey99": {
+     "w": 2,
+     "l": 1,
+     "t": 0,
+     "games": 3
+    },
+    "anupds23": {
+     "w": 1,
+     "l": 0,
+     "t": 0,
+     "games": 1
+    }
+   },
+   "jakefitzy": {
+    "jake": {
+     "w": 2,
+     "l": 1,
+     "t": 0,
+     "games": 3
+    },
+    "matt-z": {
+     "w": 1,
+     "l": 0,
+     "t": 0,
+     "games": 1
+    },
+    "lij": {
+     "w": 1,
+     "l": 2,
+     "t": 0,
+     "games": 3
+    },
+    "doug": {
+     "w": 2,
+     "l": 2,
+     "t": 0,
+     "games": 4
+    },
+    "juan": {
+     "w": 1,
+     "l": 0,
+     "t": 0,
+     "games": 1
+    },
+    "vlad": {
+     "w": 1,
+     "l": 2,
+     "t": 0,
+     "games": 3
+    },
+    "marc": {
+     "w": 0,
+     "l": 1,
+     "t": 0,
+     "games": 1
+    },
+    "deion": {
+     "w": 1,
+     "l": 2,
+     "t": 0,
+     "games": 3
+    },
+    "jmoneymess": {
+     "w": 1,
+     "l": 2,
+     "t": 0,
+     "games": 3
+    },
+    "michaeldewey99": {
+     "w": 2,
+     "l": 1,
+     "t": 0,
+     "games": 3
+    },
+    "anupds23": {
+     "w": 1,
+     "l": 0,
+     "t": 0,
+     "games": 1
+    }
+   },
+   "jmoneymess": {
+    "jake": {
+     "w": 1,
+     "l": 2,
+     "t": 0,
+     "games": 3
+    },
+    "matt-z": {
+     "w": 1,
+     "l": 0,
+     "t": 0,
+     "games": 1
+    },
+    "lij": {
+     "w": 1,
+     "l": 2,
+     "t": 0,
+     "games": 3
+    },
+    "doug": {
+     "w": 1,
+     "l": 2,
+     "t": 0,
+     "games": 3
+    },
+    "juan": {
+     "w": 0,
+     "l": 1,
+     "t": 0,
+     "games": 1
+    },
+    "vlad": {
+     "w": 2,
+     "l": 2,
+     "t": 0,
+     "games": 4
+    },
+    "marc": {
+     "w": 1,
+     "l": 0,
+     "t": 0,
+     "games": 1
+    },
+    "deion": {
+     "w": 2,
+     "l": 2,
+     "t": 0,
+     "games": 4
+    },
+    "jakefitzy": {
+     "w": 2,
+     "l": 1,
+     "t": 0,
+     "games": 3
+    },
+    "michaeldewey99": {
+     "w": 1,
+     "l": 1,
+     "t": 0,
+     "games": 2
+    },
+    "anupds23": {
+     "w": 1,
+     "l": 0,
+     "t": 0,
+     "games": 1
+    }
+   },
+   "michaeldewey99": {
+    "jake": {
+     "w": 1,
+     "l": 2,
+     "t": 0,
+     "games": 3
+    },
+    "matt-z": {
+     "w": 1,
+     "l": 1,
+     "t": 0,
+     "games": 2
+    },
+    "lij": {
+     "w": 2,
+     "l": 3,
+     "t": 0,
+     "games": 5
+    },
+    "doug": {
+     "w": 2,
+     "l": 2,
+     "t": 0,
+     "games": 4
+    },
+    "juan": {
+     "w": 1,
+     "l": 1,
+     "t": 0,
+     "games": 2
+    },
+    "vlad": {
+     "w": 1,
+     "l": 2,
+     "t": 0,
+     "games": 3
+    },
+    "marc": {
+     "w": 1,
+     "l": 1,
+     "t": 0,
+     "games": 2
+    },
+    "andrew": {
+     "w": 1,
+     "l": 0,
+     "t": 0,
+     "games": 1
+    },
+    "deion": {
+     "w": 1,
+     "l": 2,
+     "t": 0,
+     "games": 3
+    },
+    "jakefitzy": {
+     "w": 1,
+     "l": 2,
+     "t": 0,
+     "games": 3
+    },
+    "jmoneymess": {
+     "w": 1,
+     "l": 1,
+     "t": 0,
+     "games": 2
+    },
+    "anupds23": {
+     "w": 0,
+     "l": 1,
+     "t": 0,
+     "games": 1
+    },
+    "mrpfizer": {
+     "w": 1,
+     "l": 0,
+     "t": 0,
+     "games": 1
+    }
+   },
+   "anupds23": {
+    "jake": {
+     "w": 1,
+     "l": 0,
+     "t": 0,
+     "games": 1
+    },
+    "matt-z": {
+     "w": 0,
+     "l": 1,
+     "t": 0,
+     "games": 1
+    },
+    "lij": {
+     "w": 1,
+     "l": 1,
+     "t": 0,
+     "games": 2
+    },
+    "doug": {
+     "w": 0,
+     "l": 1,
+     "t": 0,
+     "games": 1
+    },
+    "juan": {
+     "w": 0,
+     "l": 2,
+     "t": 0,
+     "games": 2
+    },
+    "vlad": {
+     "w": 1,
+     "l": 0,
+     "t": 0,
+     "games": 1
+    },
+    "marc": {
+     "w": 0,
+     "l": 1,
+     "t": 0,
+     "games": 1
+    },
+    "deion": {
+     "w": 0,
+     "l": 1,
+     "t": 0,
+     "games": 1
+    },
+    "jakefitzy": {
+     "w": 0,
+     "l": 1,
+     "t": 0,
+     "games": 1
+    },
+    "jmoneymess": {
+     "w": 0,
+     "l": 1,
+     "t": 0,
+     "games": 1
+    },
+    "michaeldewey99": {
+     "w": 1,
+     "l": 0,
+     "t": 0,
+     "games": 1
+    }
+   },
+   "amartinez528": {
+    "jake": {
+     "w": 0,
+     "l": 1,
+     "t": 0,
+     "games": 1
+    },
+    "matt-z": {
+     "w": 1,
+     "l": 0,
+     "t": 0,
+     "games": 1
+    },
+    "paul": {
+     "w": 0,
+     "l": 2,
+     "t": 0,
+     "games": 2
+    },
+    "lij": {
+     "w": 1,
+     "l": 0,
+     "t": 0,
+     "games": 1
+    },
+    "doug": {
+     "w": 0,
+     "l": 1,
+     "t": 0,
+     "games": 1
+    },
+    "juan": {
+     "w": 0,
+     "l": 1,
+     "t": 0,
+     "games": 1
+    },
+    "derek": {
+     "w": 0,
+     "l": 1,
+     "t": 0,
+     "games": 1
+    },
+    "vlad": {
+     "w": 1,
+     "l": 1,
+     "t": 0,
+     "games": 2
+    },
+    "marc": {
+     "w": 0,
+     "l": 1,
+     "t": 0,
+     "games": 1
+    },
+    "andrew": {
+     "w": 1,
+     "l": 0,
+     "t": 0,
+     "games": 1
+    },
+    "mrpfizer": {
+     "w": 0,
+     "l": 1,
+     "t": 0,
+     "games": 1
+    }
+   },
+   "mrpfizer": {
+    "jake": {
+     "w": 0,
+     "l": 1,
+     "t": 0,
+     "games": 1
+    },
+    "matt-z": {
+     "w": 0,
+     "l": 1,
+     "t": 0,
+     "games": 1
+    },
+    "paul": {
+     "w": 0,
+     "l": 1,
+     "t": 0,
+     "games": 1
+    },
+    "lij": {
+     "w": 1,
+     "l": 1,
+     "t": 0,
+     "games": 2
+    },
+    "doug": {
+     "w": 1,
+     "l": 0,
+     "t": 0,
+     "games": 1
+    },
+    "juan": {
+     "w": 0,
+     "l": 1,
+     "t": 0,
+     "games": 1
+    },
+    "derek": {
+     "w": 1,
+     "l": 0,
+     "t": 0,
+     "games": 1
+    },
+    "vlad": {
+     "w": 0,
+     "l": 1,
+     "t": 0,
+     "games": 1
+    },
+    "marc": {
+     "w": 1,
+     "l": 0,
+     "t": 0,
+     "games": 1
+    },
+    "andrew": {
+     "w": 0,
+     "l": 1,
+     "t": 0,
+     "games": 1
+    },
+    "michaeldewey99": {
+     "w": 0,
+     "l": 1,
+     "t": 0,
+     "games": 1
+    },
+    "amartinez528": {
+     "w": 1,
+     "l": 0,
+     "t": 0,
+     "games": 1
+    }
+   }
+  },
+  "playoff": {
+   "jake": {},
+   "matt-z": {
+    "lij": {
+     "w": 1,
+     "l": 0,
+     "t": 0,
+     "games": 1
+    },
+    "doug": {
+     "w": 0,
+     "l": 1,
+     "t": 0,
+     "games": 1
+    },
+    "vlad": {
+     "w": 0,
+     "l": 1,
+     "t": 0,
+     "games": 1
+    },
+    "marc": {
+     "w": 0,
+     "l": 1,
+     "t": 0,
+     "games": 1
+    },
+    "andrew": {
+     "w": 1,
+     "l": 0,
+     "t": 0,
+     "games": 1
+    }
+   },
+   "paul": {
+    "lij": {
+     "w": 0,
+     "l": 1,
+     "t": 0,
+     "games": 1
+    },
+    "doug": {
+     "w": 0,
+     "l": 1,
+     "t": 0,
+     "games": 1
+    },
+    "derek": {
+     "w": 1,
+     "l": 0,
+     "t": 0,
+     "games": 1
+    },
+    "vlad": {
+     "w": 1,
+     "l": 0,
+     "t": 0,
+     "games": 1
+    }
+   },
+   "lij": {
+    "matt-z": {
+     "w": 0,
+     "l": 1,
+     "t": 0,
+     "games": 1
+    },
+    "paul": {
+     "w": 1,
+     "l": 0,
+     "t": 0,
+     "games": 1
+    },
+    "matt-a": {
+     "w": 1,
+     "l": 0,
+     "t": 0,
+     "games": 1
+    },
+    "jakefitzy": {
+     "w": 0,
+     "l": 1,
+     "t": 0,
+     "games": 1
+    }
+   },
+   "doug": {
+    "matt-z": {
+     "w": 1,
+     "l": 0,
+     "t": 0,
+     "games": 1
+    },
+    "paul": {
+     "w": 1,
+     "l": 0,
+     "t": 0,
+     "games": 1
+    },
+    "juan": {
+     "w": 2,
+     "l": 0,
+     "t": 0,
+     "games": 2
+    },
+    "marc": {
+     "w": 1,
+     "l": 0,
+     "t": 0,
+     "games": 1
+    },
+    "deion": {
+     "w": 1,
+     "l": 1,
+     "t": 0,
+     "games": 2
+    }
+   },
+   "juan": {
+    "doug": {
+     "w": 0,
+     "l": 2,
+     "t": 0,
+     "games": 2
+    },
+    "vlad": {
+     "w": 0,
+     "l": 1,
+     "t": 0,
+     "games": 1
+    }
+   },
+   "derek": {
+    "paul": {
+     "w": 0,
+     "l": 1,
+     "t": 0,
+     "games": 1
+    },
+    "vlad": {
+     "w": 0,
+     "l": 1,
+     "t": 0,
+     "games": 1
+    }
+   },
+   "matt-a": {
+    "lij": {
+     "w": 0,
+     "l": 1,
+     "t": 0,
+     "games": 1
+    },
+    "brett": {
+     "w": 0,
+     "l": 1,
+     "t": 0,
+     "games": 1
+    }
+   },
+   "vlad": {
+    "matt-z": {
+     "w": 1,
+     "l": 0,
+     "t": 0,
+     "games": 1
+    },
+    "paul": {
+     "w": 0,
+     "l": 1,
+     "t": 0,
+     "games": 1
+    },
+    "juan": {
+     "w": 1,
+     "l": 0,
+     "t": 0,
+     "games": 1
+    },
+    "derek": {
+     "w": 1,
+     "l": 0,
+     "t": 0,
+     "games": 1
+    },
+    "jmoneymess": {
+     "w": 0,
+     "l": 1,
+     "t": 0,
+     "games": 1
+    }
+   },
+   "marc": {
+    "matt-z": {
+     "w": 1,
+     "l": 0,
+     "t": 0,
+     "games": 1
+    },
+    "doug": {
+     "w": 0,
+     "l": 1,
+     "t": 0,
+     "games": 1
+    }
+   },
+   "brett": {
+    "matt-a": {
+     "w": 1,
+     "l": 0,
+     "t": 0,
+     "games": 1
+    }
+   },
+   "andrew": {
+    "matt-z": {
+     "w": 0,
+     "l": 1,
+     "t": 0,
+     "games": 1
+    }
+   },
+   "deion": {
+    "doug": {
+     "w": 1,
+     "l": 1,
+     "t": 0,
+     "games": 2
+    },
+    "jakefitzy": {
+     "w": 1,
+     "l": 0,
+     "t": 0,
+     "games": 1
+    },
+    "jmoneymess": {
+     "w": 1,
+     "l": 0,
+     "t": 0,
+     "games": 1
+    }
+   },
+   "jakefitzy": {
+    "lij": {
+     "w": 1,
+     "l": 0,
+     "t": 0,
+     "games": 1
+    },
+    "deion": {
+     "w": 0,
+     "l": 1,
+     "t": 0,
+     "games": 1
+    }
+   },
+   "jmoneymess": {
+    "vlad": {
+     "w": 1,
+     "l": 0,
+     "t": 0,
+     "games": 1
+    },
+    "deion": {
+     "w": 0,
+     "l": 1,
+     "t": 0,
+     "games": 1
+    }
+   },
+   "michaeldewey99": {},
+   "anupds23": {},
+   "amartinez528": {},
+   "mrpfizer": {}
+  },
+  "placement": {
+   "jake": {},
+   "matt-z": {
+    "derek": {
+     "w": 1,
+     "l": 0,
+     "t": 0,
+     "games": 1
+    }
+   },
+   "paul": {},
+   "lij": {
+    "juan": {
+     "w": 0,
+     "l": 1,
+     "t": 0,
+     "games": 1
+    },
+    "marc": {
+     "w": 1,
+     "l": 0,
+     "t": 0,
+     "games": 1
+    }
+   },
+   "doug": {
+    "vlad": {
+     "w": 0,
+     "l": 1,
+     "t": 0,
+     "games": 1
+    }
+   },
+   "juan": {
+    "lij": {
+     "w": 1,
+     "l": 0,
+     "t": 0,
+     "games": 1
+    },
+    "vlad": {
+     "w": 1,
+     "l": 0,
+     "t": 0,
+     "games": 1
+    },
+    "jakefitzy": {
+     "w": 1,
+     "l": 0,
+     "t": 0,
+     "games": 1
+    }
+   },
+   "derek": {
+    "matt-z": {
+     "w": 0,
+     "l": 1,
+     "t": 0,
+     "games": 1
+    },
+    "andrew": {
+     "w": 1,
+     "l": 0,
+     "t": 0,
+     "games": 1
+    }
+   },
+   "matt-a": {
+    "andrew": {
+     "w": 0,
+     "l": 1,
+     "t": 0,
+     "games": 1
+    }
+   },
+   "vlad": {
+    "doug": {
+     "w": 1,
+     "l": 0,
+     "t": 0,
+     "games": 1
+    },
+    "juan": {
+     "w": 0,
+     "l": 1,
+     "t": 0,
+     "games": 1
+    }
+   },
+   "marc": {
+    "lij": {
+     "w": 0,
+     "l": 1,
+     "t": 0,
+     "games": 1
+    }
+   },
+   "brett": {},
+   "andrew": {
+    "derek": {
+     "w": 0,
+     "l": 1,
+     "t": 0,
+     "games": 1
+    },
+    "matt-a": {
+     "w": 1,
+     "l": 0,
+     "t": 0,
+     "games": 1
+    }
+   },
+   "deion": {},
+   "jakefitzy": {
+    "juan": {
+     "w": 0,
+     "l": 1,
+     "t": 0,
+     "games": 1
+    }
+   },
+   "jmoneymess": {},
+   "michaeldewey99": {},
+   "anupds23": {},
+   "amartinez528": {},
+   "mrpfizer": {}
   }
  },
  "former_manager_rows": [

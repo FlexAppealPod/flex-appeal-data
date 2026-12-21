@@ -424,13 +424,20 @@ def main() -> None:
 
     # ---- tallies
     matrix: dict[str, dict[str, dict]] = defaultdict(lambda: defaultdict(lambda: {"w": 0, "l": 0, "t": 0, "games": 0}))
-    gp = defaultdict(lambda: {"regular_games": 0, "playoff_games": 0})
+    gp = defaultdict(lambda: {"regular_games": 0, "playoff_games": 0, "championship_playoff_games": 0, "placement_games": 0})
+    # Per-type splits: regular / playoff (championship bracket only) / placement (3rd-7th place games).
+    TYPES = ("regular", "playoff", "placement")
+    split_matrix = {t: defaultdict(lambda: defaultdict(lambda: {"w": 0, "l": 0, "t": 0, "games": 0})) for t in TYPES}
     for g in games:
         for x, y in ((g["a"], g["b"]), (g["b"], g["a"])):
             c = matrix[x][y]
             c["games"] += 1
             c["t" if g["winner"] == "tie" else ("w" if g["winner"] == x else "l")] += 1
             gp[x]["regular_games" if g["type"] == "regular" else "playoff_games"] += 1
+            gp[x][{"regular": "regular_games", "playoff": "championship_playoff_games", "placement": "placement_games"}[g["type"]]] += 1
+            sc = split_matrix[g["type"]][x][y]
+            sc["games"] += 1
+            sc["t" if g["winner"] == "tie" else ("w" if g["winner"] == x else "l")] += 1
 
     for mid_, dn_ in DISPLAY_NAMES.items():
         if mid_ in managers:
@@ -456,12 +463,23 @@ def main() -> None:
                     r[k] += c[k]
         return r
 
+    def sum_vs_type(t, x):
+        r = rec()
+        for y, c in split_matrix[t][x].items():
+            if y != x:
+                for k in "wlt":
+                    r[k] += c[k]
+        return r
+
     totals = {}
     for mid in list(cur_ids) + former_ids:
         vc, vf = sum_vs(mid, cur_ids), sum_vs(mid, former_ids)
         al = {k: vc[k] + vf[k] for k in "wlt"}
         totals[mid] = {"vs_current": {**vc, "pct": pct(vc)}, "vs_former": {**vf, "pct": pct(vf)}, "all_games": {**al, "pct": pct(al)},
                        "regular_games": gp[mid]["regular_games"], "playoff_games": gp[mid]["playoff_games"],
+                       "championship_playoff_games": gp[mid]["championship_playoff_games"],
+                       "placement_games": gp[mid]["placement_games"],
+                       "by_type": {t: {**sum_vs_type(t, mid), "pct": pct(sum_vs_type(t, mid))} for t in TYPES},
                        "games_vs_former": vf["w"] + vf["l"] + vf["t"],
                        "total_games": gp[mid]["regular_games"] + gp[mid]["playoff_games"]}
 
@@ -521,6 +539,8 @@ def main() -> None:
             "total_games": len(games),
             "rules": ("Real head-to-head games only (same Sleeper matchup_id); weekly median games are not counted. "
                       "Regular season plus every winners-bracket game, including 3rd/5th-place games (type 'placement'). "
+                      "Official playoff records count championship-bracket games only (type 'playoff'); placement games are "
+                      "kept separate (see meta.game_types, matrix_by_type and totals[].by_type). "
                       "A two-week playoff round counts as one meeting decided by combined score. "
                       "Losers-bracket (toilet bowl) games, Week 18 and unplayed weeks are excluded. "
                       "Managers are keyed by Sleeper account, so team-name and roster changes don't split records. "
@@ -532,6 +552,16 @@ def main() -> None:
                       "Deion's 2023 Sleeper roster had no linked Sleeper account; it is mapped to him by league records."),
             "labels": LABELS,
             "matrix_note": "matrix[row][col] = row manager's record vs col manager; pairs that never met are omitted.",
+            "game_types": {
+                "regular": "Regular-season head-to-head games.",
+                "playoff": "Championship-bracket games only: Wild Card / Quarterfinal, Semifinal, Championship.",
+                "placement": "3rd-7th place games inside the winners bracket: 3rd-place game, 5th-place game, 5th-place semifinal.",
+                "consolation": "Losers-bracket / toilet bowl games are not in this file at all.",
+                "splits": ("matrix and totals count every listed game (regular + championship playoff + placement), unchanged. "
+                            "matrix_by_type[type] and totals[manager].by_type[type] split them by games[].type. "
+                            "totals[manager].playoff_games counts championship-bracket + placement games; "
+                            "championship_playoff_games and placement_games split it."),
+            },
             "warnings": warnings,
             "score_overrides_applied": score_fixes,
             "season_owner_fixes_applied": owner_fixes,
@@ -541,6 +571,8 @@ def main() -> None:
         "managers": [managers[m] for m in cur_ids + former_ids],
         "totals": totals,
         "matrix": {x: {y: matrix[x][y] for y in cur_ids + former_ids if y in matrix[x]} for x in cur_ids + former_ids},
+        "matrix_by_type": {t: {x: {y: split_matrix[t][x][y] for y in cur_ids + former_ids if y in split_matrix[t][x]}
+                              for x in cur_ids + former_ids} for t in TYPES},
         "former_manager_rows": [{"id": m, "name": nm(m), "seasons": managers[m]["seasons"],
                                  "vs_current": totals[m]["vs_current"], "vs_former": totals[m]["vs_former"], "all_games": totals[m]["all_games"]}
                                 for m in former_ids],

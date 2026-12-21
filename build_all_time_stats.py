@@ -31,8 +31,14 @@ Rules
   games (losers bracket / toilet bowl, non-bracket playoff-week pairings) are excluded
   (record_phases.py, shared with build_site_data.py / apply_history_overrides.py).
 - career[].games_played = regular-season head-to-head games played (the weekly median
-  result is not a game); career[].playoff_games = winners-bracket games (a two-week round
-  is one game). career[].games is kept as an alias of games_played.
+  result is not a game); career[].playoff_games = championship-bracket games (Wild Card /
+  Quarterfinal, Semifinal, Championship; a two-week round is one game). 3rd-7th place
+  placement games are NOT in official playoff records; they live in career[].placement.
+- Official playoff records (playoffs, playoff_record, playoff_games, playoff_record_str,
+  playoffs.high_week / low_week / best_game / worst_game, manager_seasons[].playoff_record)
+  count championship-bracket games only. career[].placement covers 3rd-7th place placement
+  games (3rd-place, 5th-place, 5th-place semifinal; never toilet bowl) plus 3rd-place finishes.
+  career[].games is kept as an alias of games_played.
 - career[].regular / career[].playoffs: structured regular-season vs playoff split (top-level
   career fields kept for backward compatibility). Playoff W-L / games count a two-week round
   once; playoff PF/PA are the round totals and playoffs.ppg / pa_pg are per playoff WEEK played
@@ -126,6 +132,7 @@ def main() -> None:
     week_games: list[dict] = []       # every real weekly pairing
     player_starts: list[dict] = []
     excluded = Counter()              # consolation entries kept out of the record lists
+    placement_weeks: set[tuple[str, int, str]] = set()  # (season, week, manager) played a 3rd-7th place placement game
     starter_checks = 0
     scoring_by_season: list[dict] = []
     checks: list[str] = []
@@ -168,6 +175,9 @@ def main() -> None:
                                   "scoring": sd["season_format"].get("scoring")})
         reg_last = int(sd["season_format"]["regular_weeks"].split("-")[1])
         tier_phase = RP.ESPN_TIER_PHASE
+        for p in sd["weekly_pairs"]:  # ESPN WINNERS_CONSOLATION_LADDER = the 3rd-place game
+            if p["tier"] == "WINNERS_CONSOLATION_LADDER":
+                placement_weeks |= {(str(season), int(p["week"]), p["a"]), (str(season), int(p["week"]), p["b"])}
         by_week = defaultdict(list)
         for p in sd["weekly_pairs"]:
             phase = tier_phase.get(p["tier"], "consolation")
@@ -273,6 +283,19 @@ def main() -> None:
             if uid in uid2id:
                 return uid2id[uid]
             return H.slug(H.UNOWNED_LABELS.get((season, rid), f"roster {season}-{rid}"))
+
+        # Placement games inside the winners bracket (3rd/5th-place games, 5th-place semifinal), same
+        # labels as build_h2h. Their weeks are kept out of playoffs.high_week / low_week.
+        for g in wb:
+            prior_losers = {x.get("l") for x in wb if x["r"] < g["r"] and x.get("l")}
+            is_placement = g.get("p") in (3, 5) or (
+                g.get("p") is None and g.get("t1") in prior_losers and g.get("t2") in prior_losers)
+            if is_placement:
+                for w in rounds.get(g["r"], []):
+                    for rid in (g.get("t1"), g.get("t2")):
+                        if rid:
+                            placement_weeks.add((str(season), w, mgr(rid, w)))
+
 
         roster_pf = defaultdict(float)
         roster_pa = defaultdict(float)
@@ -401,7 +424,8 @@ def main() -> None:
             if (g["season"], mid) in rows:
                 rows[(g["season"], mid)]["playoffs"] = True
         win, lose = (g["a"], g["b"]) if g["a_pts"] > g["b_pts"] else (g["b"], g["a"])
-        add(rows[(g["season"], win)]["playoff_record"], "w"); add(rows[(g["season"], lose)]["playoff_record"], "l")
+        if g["type"] == "playoff":  # official playoff W-L: championship-bracket games only (no placement games)
+            add(rows[(g["season"], win)]["playoff_record"], "w"); add(rows[(g["season"], lose)]["playoff_record"], "l")
         fin = {"Championship": ("Champion", "Runner-up"), "3rd-place game": ("3rd", "4th"), "5th-place game": ("5th", "6th")}.get(g["label"])
         if fin:
             rows[(g["season"], win)]["finish"], rows[(g["season"], lose)]["finish"] = fin
@@ -446,15 +470,20 @@ def main() -> None:
 
     # ---------------- career ----------------
     career = []
-    # playoff games per manager (winners bracket incl. placement games; consolation never in h2h games)
+    # postseason games per manager, split by h2h type: "playoff" = championship bracket (Wild Card /
+    # Quarterfinal, Semifinal, Championship); "placement" = 3rd-7th place games. Consolation / toilet
+    # bowl games are never in the h2h game list.
     po_games = defaultdict(list)
+    pl_games = defaultdict(list)
     for g in h2h["games"]:
         if g["type"] == "regular":
             continue
+        assert g["type"] in ("playoff", "placement"), g
+        bucket = po_games if g["type"] == "playoff" else pl_games
         wk_a, wk_b = (int(x) for x in (g["weeks"].split("-") * 2)[:2])
         n_weeks = wk_b - wk_a + 1
         for me, op in (("a", "b"), ("b", "a")):
-            po_games[g[me]].append({"season": g["season"], "weeks": g["weeks"], "n_weeks": n_weeks, "round": g["label"],
+            bucket[g[me]].append({"season": g["season"], "weeks": g["weeks"], "n_weeks": n_weeks, "round": g["label"],
                                     "type": g["type"], "points": r2(g[me + "_pts"]), "opponent": name(g[op]),
                                     "opponent_id": g[op], "opponent_points": r2(g[op + "_pts"]),
                                     "result": res_of(g[me + "_pts"], g[op + "_pts"]),
@@ -525,7 +554,7 @@ def main() -> None:
             "starter_tds": c["starter_tds"], "starter_yards": c["starter_yards"], "tds_per_game": c["tds_per_game"],
         }
         pg = sorted(po_games.get(mid, []), key=lambda g: (g["season"], int(g["weeks"].split("-")[0])))
-        po_s = scores_by[(mid, "playoff")]
+        po_s = [e for e in scores_by[(mid, "playoff")] if (str(e["season"]), e["week"], e["manager"]) not in placement_weeks]
         pw = sum(g["n_weeks"] for g in pg)
         ppf, ppa = r2(sum(g["points"] for g in pg)), r2(sum(g["opponent_points"] for g in pg))
         prec = rec()
@@ -549,6 +578,26 @@ def main() -> None:
             "game_log": [{k: g[k] for k in ("season", "weeks", "round", "type", "points", "opponent", "opponent_points", "result", "margin")} for g in pg],
         }
         assert prec == c["playoff_record"], (mid, prec, c["playoff_record"])
+        # ---- placement games (3rd-7th place games inside the winners bracket; no toilet bowl)
+        lg_ = sorted(pl_games.get(mid, []), key=lambda g: (g["season"], int(g["weeks"].split("-")[0])))
+        lw = sum(g["n_weeks"] for g in lg_)
+        lpf, lpa = r2(sum(g["points"] for g in lg_)), r2(sum(g["opponent_points"] for g in lg_))
+        lrec, tprec = rec(), rec()
+        for g in lg_:
+            add(lrec, g["result"])
+            if g["round"] == "3rd-place game":
+                add(tprec, g["result"])
+        third = [r["season"] for r in rs if r["finish"] == "3rd"]
+        c["placement"] = {
+            "games": len(lg_), "weeks": lw,
+            "record": lrec, "record_str": fmt(lrec) if lg_ else None, "record_pct": pct(lrec),
+            "pf": lpf if lg_ else None, "pa": lpa if lg_ else None,
+            "ppg": r2(lpf / lw) if lw else None, "pa_pg": r2(lpa / lw) if lw else None,
+            "third_place_finishes": len(third), "third_place_seasons": third,
+            "third_place_record": tprec,
+            "third_place_record_str": fmt(tprec) if sum(tprec.values()) else None,
+            "game_log": [{k: g[k] for k in ("season", "weeks", "round", "points", "opponent", "opponent_points", "result", "margin")} for g in lg_],
+        }
         career.append(c)
         full = [r for r in rs if r["eligible_for_records"]]
         if full:
@@ -703,10 +752,10 @@ def main() -> None:
                 "2024 roster 11 is Aaron's (Legacy Manager) for the whole season: Sleeper now lists Matt A as its owner because he took the roster over after the 2024 season (data/sources/owner_overrides.json season_owners). Matt A's first season is 2025.",
                 "Regular-season record = H2H + weekly median where the league used a median game (Sleeper 2024+). 2022 (ESPN) and 2023 (Sleeper standings) had no median game, so their records are H2H only.",
                 "PF, PA, points per game and all-play are regular season only. All-play = record if you played every team every week.",
-                "Playoff appearances / finals / titles and playoff records come from winners-bracket games; a two-week round is one game on combined score.",
+                "Playoff appearances / finals / titles come from winners-bracket games. Official playoff records (playoff W-L) count championship-bracket games only (Wild Card / Quarterfinal, Semifinal, Championship); 3rd-7th place placement games are listed separately in career[].placement; a two-week round is one game on combined score.",
                 "2022 titles: Deion and Jared are co-champions (counted as a title for both). 2023 and 2024 Doug, 2025 Vlad.",
                 "Records count regular-season and playoff-bracket games only: single-week highs/lows, blowouts, closest games, best individual starts, manager-season high/low weeks and career highs/lows include every winners-bracket game (quarterfinals, semifinals, championship and the 3rd-place / 5th-place placement games inside the bracket; each leg of a two-week round is its own week). Consolation games (losers bracket / toilet bowl and other non-bracket playoff-week games) are excluded. Streaks use H2H games (no consolation games).",
-                "Games played (career[].games_played, alias games) = regular-season head-to-head games; the weekly median result is not a game, so 2024+ records have about twice as many results as games. career[].playoff_games = winners-bracket games (a two-week round is one game).",
+                "Games played (career[].games_played, alias games) = regular-season head-to-head games; the weekly median result is not a game, so 2024+ records have about twice as many results as games. career[].playoff_games = championship-bracket games (a two-week round is one game).",
                 "Starter TDs = passing + rushing + receiving + IDP defensive + return TDs by starters, regular season only (same logic as team_stats.json). Yards = passing + rushing + receiving.",
                 "Season records and best/worst seasons use full seasons only; partial seasons (the in-progress season, or a mid-season owner change) are listed in manager_seasons but not ranked.",
             ],
@@ -727,8 +776,8 @@ def main() -> None:
             "official_cent_alignments": cent_fixes,
             "consolation_excluded_from_records": {"games": excluded["games"], "team_scores": excluded["team_scores"]},
             "career_split": ("career[].regular = regular season only (games = H2H games; record = H2H + median where used; PF/PA/PPG/all-play; "
-                             "high/low week from regular-season weeks). career[].playoffs = winners-bracket games incl. placement games "
-                             "(3rd-place, 5th-place, 5th-place semifinal); consolation games excluded. A two-week playoff round is ONE game "
+                             "high/low week from regular-season weeks). career[].playoffs = championship-bracket games only (Wild Card / Quarterfinal, Semifinal, Championship); "
+                             "3rd-7th place placement games (3rd-place, 5th-place, 5th-place semifinal) are in career[].placement; consolation / toilet bowl games excluded. A two-week playoff round is ONE game "
                              "decided on combined score (games, W-L, pct, best/worst game), but its PF/PA are the two-week totals. "
                              "playoffs.ppg / pa_pg are per WEEK played (PF / playoffs.weeks), so two-week rounds compare fairly with one-week rounds; "
                              "playoffs.weeks = playoff weeks played. high_week / low_week are single playoff weeks (each leg of a two-week round). "
@@ -738,7 +787,8 @@ def main() -> None:
                              "(203.96-194.58) as a win, as in h2h_all_time.json. Top-level career fields are unchanged for backward compatibility."),
             "field_notes": {
                 "career.games_played": "Regular-season head-to-head games played (median results not counted as games). Same value as career.games.",
-                "career.playoff_games": "Winners-bracket games played incl. 3rd/5th-place games; a two-week round counts once. Equals the playoff_record total.",
+                "career.playoff_games": "Championship-bracket games played (Wild Card / Quarterfinal, Semifinal, Championship); a two-week round counts once. Equals the playoff_record total.",
+                "career.placement": "3rd-7th place placement games (3rd-place game, 5th-place game, 5th-place semifinal); toilet bowl excluded. games / weeks / record / PF / PA as in playoffs (ppg per week played). third_place_finishes = seasons finished 3rd (third_place_seasons lists them). third_place_record = W-L in 3rd-place games only.",
             },
         },
         "career": career,

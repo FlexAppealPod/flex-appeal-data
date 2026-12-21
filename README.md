@@ -80,6 +80,10 @@ python3 build_h2h.py   # writes data/h2h_all_time.json (stdlib only)
 Real H2H games only (same `matchup_id`, no median games); regular season plus all
 winners-bracket games (3rd/5th-place games typed `placement`); two-week playoff
 rounds count once on combined score; toilet bowl excluded; completed weeks only.
+Each game keeps its `type` (`regular`, `playoff` = championship bracket only, `placement` =
+3rd-7th place games). `matrix` and `totals` count all listed games, unchanged; the splits live in
+`matrix_by_type[type]`, `totals[manager].by_type[type]`, and `totals[manager].championship_playoff_games`
+/ `placement_games` (see `meta.game_types`).
 Keyed by person (Sleeper user / ESPN owner), so team renames don't split records.
 2022 (ESPN) comes from the processed file `data/sources/espn_2022_games.json`
 (raw ESPN dumps are not committed). Past managers are labeled **Legacy Managers**
@@ -120,13 +124,16 @@ overrides from `h2h_all_time.json`, so run it after `build_h2h.py`. Top-level ke
 PF/PA/PPG/all-play; record = H2H + median where Sleeper's standings count it (2024+).
 `career[].games_played` (alias `games`) = regular-season head-to-head games played; the weekly
 median result is not a game (Doug: 53 games, record 45-35 = 29-24 H2H + 16-11 median).
-`career[].playoff_games` = winners-bracket games (a two-week round is one game).
+`career[].playoff_games` = championship-bracket games (a two-week round is one game).
 Each career row also has a structured split (top-level fields stay for backward compatibility):
 `career[].regular` (seasons, games, record / h2h / median with _str and _pct, pf, pa, ppg, pa_pg,
 all_play, high_week / low_week from regular-season weeks, starter TDs/yards) and `career[].playoffs`
 (appearances, seasons, games, weeks, record_str / record_pct, pf, pa, ppg / pa_pg **per playoff week
 played**, finals, titles, title_seasons, high_week / low_week, best_game / worst_game by margin,
-finishes by season, game_log). Playoffs = winners bracket incl. 3rd/5th-place games, no consolation;
+finishes by season, game_log). Official playoff records = championship-bracket games only
+(Wild Card / Quarterfinal, Semifinal, Championship); 3rd-7th place placement games are separate in
+`career[].placement` (games, weeks, record, pf, pa, ppg, pa_pg, third_place_finishes,
+third_place_seasons, third_place_record, game_log), and toilet bowl games are excluded everywhere;
 a two-week round is one game but its PF/PA are two-week totals (see `meta.career_split`).
 2022 starter TDs / yards / player starts come from `data/sources/espn_2022_starters.json`
 (processed ESPN box scores; starter points reconcile with every 2022 weekly score; raw
