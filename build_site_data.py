@@ -108,7 +108,7 @@ except ImportError:  # pragma: no cover
     _flex = None
 
 # Rankings ON HOLD: never publish a board week above this (None = no hold).
-FLEX_PUBLISH_MAX_BOARD = 15
+FLEX_PUBLISH_MAX_BOARD = 16
 
 # Week 3 Flex board is LOCKED (posted board). Movement vs last posted board
 # (not necessarily week_2_flex.csv). Record/PF/PD/streak come from results
@@ -173,6 +173,10 @@ POSTED_FLEX = {
     15: ["Douglas Sullivan", "Brett Trana", "Elijah Bruette", "Marc Caballero",
          "Matt Atkinson", "Paul Bacon", "Matt Zacharias", "Vlad Barber",
          "Andrew Reed", "Derek Bock", "Juan Rodriguez", "Jake Prosser"],
+    # Week 16 board (heading into Championship Leg 1); movement vs Week 15
+    16: ["Douglas Sullivan", "Marc Caballero", "Elijah Bruette", "Matt Atkinson",
+         "Brett Trana", "Paul Bacon", "Matt Zacharias", "Vlad Barber",
+         "Andrew Reed", "Derek Bock", "Juan Rodriguez", "Jake Prosser"],
 }
 
 # Display records for posted playoff boards (owner -> record). Playoff rule:
@@ -185,6 +189,20 @@ POSTED_FLEX_RECORDS = {
         "Elijah Bruette": "16-7",
         "Marc Caballero": "16-7",
         "Matt Atkinson": "15-8",
+        "Paul Bacon": "14-9",
+        "Matt Zacharias": "15-8",
+        "Vlad Barber": "11-11",
+        "Andrew Reed": "7-15",
+        "Derek Bock": "7-15",
+        "Juan Rodriguez": "3-19",
+        "Jake Prosser": "1-21",
+    },
+    16: {
+        "Douglas Sullivan": "18-5",
+        "Marc Caballero": "17-7",
+        "Elijah Bruette": "16-8",
+        "Matt Atkinson": "15-8",
+        "Brett Trana": "13-11",
         "Paul Bacon": "14-9",
         "Matt Zacharias": "15-8",
         "Vlad Barber": "11-11",
@@ -684,6 +702,16 @@ def build_bracket(teams, agg, weekly_all, settings, winners_bracket, losers_brac
         a, b = g.get("t1"), g.get("t2")
         if a and b and {a, b}.isdisjoint({x for gm in sf for x in (gm["a"], gm["b"])}):
             games.append(_mk_game(weekly_all, "5th Place Semifinal", "placement", rw[2], a, b, seed.get(a), seed.get(b)))
+    # 5th Place game (Weeks 16-17): winner of the 5th Place Semifinal vs the Wild Card loser who sat
+    # out that semifinal (Sleeper's p=5 game). Placement, not part of the title bracket.
+    fifth_semi = [g for g in games if g["round"] == "5th Place Semifinal"]
+    if len(fifth_semi) == 1 and fifth_semi[0]["complete"] and fifth_semi[0]["winner"]:
+        fs = fifth_semi[0]
+        wc_losers = [(g["b"] if g["winner"] == g["a"] else g["a"]) for g in wc if g["complete"] and g["winner"]]
+        waiting = [rid for rid in wc_losers if rid not in (fs["a"], fs["b"])]
+        if len(wc_losers) == 3 and len(waiting) == 1:
+            a, b = waiting[0], fs["winner"]
+            games.append(_mk_game(weekly_all, "5th Place", "placement", rw[3], a, b, seed.get(a), seed.get(b)))
     # Toilet Bowl from Sleeper's losers bracket (lower total advances)
     lr = {}
     for g in losers_bracket or []:
@@ -694,6 +722,24 @@ def build_bracket(teams, agg, weekly_all, settings, winners_bracket, losers_brac
             a, b = g.get("t1"), g.get("t2")
             if a and b and r_ in (1, 2):
                 games.append(_mk_game(weekly_all, names[r_], "toilet_bowl", rw[r_], a, b, seed.get(a), seed.get(b), low_advances=True))
+    # Toilet Bowl Final (Weeks 16-17, Sleeper p=1): the two Toilet Bowl Semifinal advancers (lower
+    # totals). The lower scorer of the final is the Toilet Bowl champ.
+    tb_semis = [g for g in games if g["round"] == "Toilet Bowl Semifinals"]
+    final_entries = [g for g in lr.get(3, []) if g.get("p") == 1]
+    if len(tb_semis) == 2 and len(final_entries) == 1 and all(g["complete"] and g["advances"] for g in tb_semis):
+        adv = []
+        for src in (final_entries[0].get("t1_from") or {}, final_entries[0].get("t2_from") or {}):
+            m = src.get("w")
+            g = next((x for x in lr.get(2, []) if x.get("m") == m), None)
+            if g is not None:
+                hit = [s for s in tb_semis if {s["a"], s["b"]} == {g.get("t1"), g.get("t2")}]
+                if len(hit) == 1:
+                    adv.append(hit[0]["advances"])
+        if len(adv) != 2:
+            adv = [s["advances"] for s in tb_semis]
+        if len(set(adv)) == 2:
+            a, b = adv
+            games.append(_mk_game(weekly_all, "Toilet Bowl Final", "toilet_bowl", rw[3], a, b, seed.get(a), seed.get(b), low_advances=True))
     return {"seed": seed, "games": games, "round_weeks": rw}
 
 
