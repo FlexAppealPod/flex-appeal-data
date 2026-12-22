@@ -89,7 +89,13 @@ Keyed by person (Sleeper user / ESPN owner), so team renames don't split records
 (raw ESPN dumps are not committed). Past managers are labeled **Legacy Managers**
 (`meta.labels.former`; JSON keys stay `former_*`): Deion, Jake F,
 Jared, Mike, Anup, Matt F and Aaron (`managers[].name`; ids
-stay stable). Everyone shows by first name; shared first names get a last initial (Matt Z, Matt A,
+stay stable).
+Managers who played this season but have left are listed by id in `display_names.json`
+`departed_managers.ids` (Derek, since 2026-12-21). `build_h2h.py` moves them out of
+`current_managers` into the Legacy Managers even though Sleeper still lists them on the
+current-season roster, and `all_time_stats.json` follows. The rankings history builder
+(`/workspace/flex-rankings-history/scripts_v2/publish_v3.py`) reads the same list. Keep them out of
+`legacy_owners`, which is also used for name mapping. Everyone shows by first name; shared first names get a last initial (Matt Z, Matt A,
 Matt F, Jake F; current Jake is just "Jake"). All display names live in `data/sources/display_names.json` (its `site_short_names` also sets the `short_name` in teams.json / team_stats.json via `build_site_data.py` and `build_team_stats.py`; `owner` stays the full name)
 (also applied to history.json by `apply_history_overrides.py`; current managers keep full
 names there because the site's team pages match history.json to teams.json owners). Deion's 2023 roster had no linked Sleeper account and is mapped

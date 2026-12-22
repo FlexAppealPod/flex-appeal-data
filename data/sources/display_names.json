@@ -9,6 +9,12 @@
     "mrpfizer": "Matt F",
     "amartinez528": "Aaron"
   },
+  "departed_managers": {
+    "note": "Managers who played in the current season but have left the league. Stable manager ids (same as h2h_all_time.json managers[].id). Sleeper still lists them on the current-season roster, so build_h2h.py removes them from current_managers and groups them as Legacy Managers (all_time_stats.json follows). Names, ids and 2026 team data are not changed. Do not add them to legacy_owners, which is also used for name mapping.",
+    "ids": [
+      "derek"
+    ]
+  },
   "current_overrides": {},
   "history_json_aliases": {
     "note": "history.json owner/opponent/champion names written by build_site_data.py -> display name. Current managers keep their full names in history.json because the site's team pages match history.json career rows to teams.json owners by exact full name.",

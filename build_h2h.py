@@ -449,6 +449,16 @@ def main() -> None:
     for mid, m in managers.items():
         if current_season in m["seasons"] and mid not in cur_ids:
             cur_ids.append(mid)
+    # Managers who played this season but have left (display_names.json departed_managers).
+    # Sleeper still lists them on the current-season roster, so drop them here: they are
+    # grouped as Legacy Managers. Names and ids are untouched.
+    departed = set()
+    if DISPLAY_NAMES_FILE.exists():
+        departed = set(json.loads(DISPLAY_NAMES_FILE.read_text()).get("departed_managers", {}).get("ids", []))
+    unknown = departed - set(managers)
+    if unknown:
+        warnings.append("departed_managers ids not found: " + ", ".join(sorted(unknown)))
+    cur_ids = [m for m in cur_ids if m not in departed]
     cur = set(cur_ids)
     former_ids = sorted((m for m in managers if m not in cur), key=lambda m: (managers[m]["seasons"][0], managers[m]["name"].lower()))
     for mid, m in managers.items():
