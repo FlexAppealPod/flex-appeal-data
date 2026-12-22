@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-21T11:00:18-07:00",
+    "generated_at": "2026-12-21T23:28:03-07:00",
     "seasons_covered": [
       "2022",
       "2023",
@@ -10,7 +10,7 @@
     ],
     "through": {
       "season": "2026",
-      "week": 14
+      "week": 15
     },
     "labels": {
       "current": "Current Managers",
@@ -97,7 +97,7 @@
         "teams": 12,
         "regular_weeks": "1-11",
         "status": "post_season",
-        "completed_through_week": 14
+        "completed_through_week": 15
       }
     ],
     "checks": {
@@ -143,8 +143,8 @@
       "2025 Marc PA 1190.00 -> 1189.99"
     ],
     "consolation_excluded_from_records": {
-      "games": 40,
-      "team_scores": 80
+      "games": 42,
+      "team_scores": 84
     },
     "career_split": "career[].regular = regular season only (games = H2H games; record = H2H + median where used; PF/PA/PPG/all-play; high/low week from regular-season weeks). career[].playoffs = championship-bracket games only (Wild Card / Quarterfinal, Semifinal, Championship); 3rd-7th place placement games (3rd-place, 5th-place, 5th-place semifinal) are in career[].placement; consolation / toilet bowl games excluded. A two-week playoff round is ONE game decided on combined score (games, W-L, pct, best/worst game), but its PF/PA are the two-week totals. playoffs.ppg / pa_pg are per WEEK played (PF / playoffs.weeks), so two-week rounds compare fairly with one-week rounds; playoffs.weeks = playoff weeks played. high_week / low_week are single playoff weeks (each leg of a two-week round). best_game = biggest winning margin, worst_game = biggest losing margin (game level). appearances = seasons in the winners bracket (a first-round bye counts). finishes lists every season. 2022 final: Deion and Jared are co-champions (a title for both), but the W-L counts Deion's combined-score lead (203.96-194.58) as a win, as in h2h_all_time.json. Top-level career fields are unchanged for backward compatibility.",
     "field_notes": {
@@ -234,11 +234,11 @@
         "t": 0
       },
       "playoff_record": {
-        "w": 6,
+        "w": 7,
         "l": 1,
         "t": 0
       },
-      "playoff_appearances": 3,
+      "playoff_appearances": 4,
       "finals": 2,
       "titles": 2,
       "title_seasons": [
@@ -248,7 +248,7 @@
       "starter_tds": 332,
       "starter_yards": 46264,
       "games_played": 61,
-      "playoff_games": 7,
+      "playoff_games": 8,
       "ppg": 117.66,
       "pa_pg": 109.11,
       "record_str": "57-39",
@@ -258,7 +258,7 @@
       "median_str": "23-12",
       "all_play_str": "353-266",
       "all_play_pct": 0.57,
-      "playoff_record_str": "6-1",
+      "playoff_record_str": "7-1",
       "tds_per_game": 5.44,
       "career_high": {
         "season": "2024",
@@ -338,25 +338,26 @@
         "tds_per_game": 5.44
       },
       "playoffs": {
-        "appearances": 3,
+        "appearances": 4,
         "seasons": [
           "2022",
           "2023",
-          "2024"
+          "2024",
+          "2026"
         ],
-        "games": 7,
-        "weeks": 10,
+        "games": 8,
+        "weeks": 12,
         "record": {
-          "w": 6,
+          "w": 7,
           "l": 1,
           "t": 0
         },
-        "record_str": "6-1",
-        "record_pct": 0.857,
-        "pf": 1258.44,
-        "pa": 1165.94,
-        "ppg": 125.84,
-        "pa_pg": 116.59,
+        "record_str": "7-1",
+        "record_pct": 0.875,
+        "pf": 1455.66,
+        "pa": 1360.2,
+        "ppg": 121.31,
+        "pa_pg": 113.35,
         "finals": 2,
         "titles": 2,
         "title_seasons": [
@@ -423,8 +424,8 @@
           {
             "season": "2026",
             "finish": "In progress",
-            "made_playoffs": false,
-            "playoff_record": null
+            "made_playoffs": true,
+            "playoff_record": "1-0"
           }
         ],
         "game_log": [
@@ -504,6 +505,17 @@
             "opponent_points": 236.8,
             "result": "w",
             "margin": 12.66
+          },
+          {
+            "season": "2026",
+            "weeks": "14-15",
+            "round": "Semifinal",
+            "type": "playoff",
+            "points": 197.22,
+            "opponent": "Brett",
+            "opponent_points": 194.26,
+            "result": "w",
+            "margin": 2.96
           }
         ]
       },
@@ -614,7 +626,7 @@
       },
       "playoff_record": {
         "w": 2,
-        "l": 2,
+        "l": 3,
         "t": 0
       },
       "playoff_appearances": 3,
@@ -624,7 +636,7 @@
       "starter_tds": 318,
       "starter_yards": 44551,
       "games_played": 61,
-      "playoff_games": 4,
+      "playoff_games": 5,
       "ppg": 113.96,
       "pa_pg": 112.78,
       "record_str": "52-44",
@@ -634,7 +646,7 @@
       "median_str": "19-16",
       "all_play_str": "330-289",
       "all_play_pct": 0.533,
-      "playoff_record_str": "2-2",
+      "playoff_record_str": "2-3",
       "tds_per_game": 5.21,
       "career_high": {
         "season": "2022",
@@ -720,19 +732,19 @@
           "2025",
           "2026"
         ],
-        "games": 4,
-        "weeks": 7,
+        "games": 5,
+        "weeks": 9,
         "record": {
           "w": 2,
-          "l": 2,
+          "l": 3,
           "t": 0
         },
-        "record_str": "2-2",
-        "record_pct": 0.5,
-        "pf": 753.18,
-        "pa": 753.66,
-        "ppg": 107.6,
-        "pa_pg": 107.67,
+        "record_str": "2-3",
+        "record_pct": 0.4,
+        "pf": 1013.5,
+        "pa": 1023.18,
+        "ppg": 112.61,
+        "pa_pg": 113.69,
         "finals": 0,
         "titles": 0,
         "title_seasons": [],
@@ -797,7 +809,7 @@
             "season": "2026",
             "finish": "In progress",
             "made_playoffs": true,
-            "playoff_record": "1-0"
+            "playoff_record": "1-1"
           }
         ],
         "game_log": [
@@ -844,6 +856,17 @@
             "opponent_points": 188.42,
             "result": "w",
             "margin": 29.52
+          },
+          {
+            "season": "2026",
+            "weeks": "14-15",
+            "round": "Semifinal",
+            "type": "playoff",
+            "points": 260.32,
+            "opponent": "Marc",
+            "opponent_points": 269.52,
+            "result": "l",
+            "margin": -9.2
           }
         ]
       },
@@ -1562,19 +1585,19 @@
         "game_log": []
       },
       "toilet_bowl": {
-        "games": 6,
-        "weeks": 9,
+        "games": 7,
+        "weeks": 11,
         "record": {
           "w": 3,
-          "l": 3,
+          "l": 4,
           "t": 0
         },
-        "record_str": "3-3",
-        "record_pct": 0.5,
-        "pf": 953.22,
-        "pa": 950.36,
-        "ppg": 105.91,
-        "pa_pg": 105.6,
+        "record_str": "3-4",
+        "record_pct": 0.4286,
+        "pf": 1127.78,
+        "pa": 1175.76,
+        "ppg": 102.53,
+        "pa_pg": 106.89,
         "titles": 1,
         "title_seasons": [
           2023
@@ -1583,7 +1606,8 @@
           "2022",
           "2023",
           "2024",
-          "2025"
+          "2025",
+          "2026"
         ],
         "game_log": [
           {
@@ -1655,6 +1679,18 @@
             "pa": 192.34,
             "result": "w",
             "advanced": false,
+            "is_final": false,
+            "won_toilet_bowl": false
+          },
+          {
+            "season": "2026",
+            "round": "Toilet Bowl Round 2",
+            "weeks": "14-15",
+            "opponent": "Derek",
+            "pf": 174.56,
+            "pa": 225.4,
+            "result": "l",
+            "advanced": true,
             "is_final": false,
             "won_toilet_bowl": false
           }
@@ -1964,23 +2000,38 @@
         ]
       },
       "toilet_bowl": {
-        "games": 0,
-        "weeks": 0,
+        "games": 1,
+        "weeks": 2,
         "record": {
-          "w": 0,
+          "w": 1,
           "l": 0,
           "t": 0
         },
-        "record_str": null,
-        "record_pct": null,
-        "pf": null,
-        "pa": null,
-        "ppg": null,
-        "pa_pg": null,
+        "record_str": "1-0",
+        "record_pct": 1.0,
+        "pf": 193.5,
+        "pa": 180.86,
+        "ppg": 96.75,
+        "pa_pg": 90.43,
         "titles": 0,
         "title_seasons": [],
-        "seasons": [],
-        "game_log": []
+        "seasons": [
+          "2026"
+        ],
+        "game_log": [
+          {
+            "season": "2026",
+            "round": "Toilet Bowl Round 2",
+            "weeks": "14-15",
+            "opponent": "Andrew",
+            "pf": 193.5,
+            "pa": 180.86,
+            "result": "w",
+            "advanced": false,
+            "is_final": false,
+            "won_toilet_bowl": false
+          }
+        ]
       }
     },
     {
@@ -2018,7 +2069,7 @@
         "t": 0
       },
       "playoff_record": {
-        "w": 1,
+        "w": 2,
         "l": 1,
         "t": 0
       },
@@ -2029,7 +2080,7 @@
       "starter_tds": 238,
       "starter_yards": 34692,
       "games_played": 48,
-      "playoff_games": 2,
+      "playoff_games": 3,
       "ppg": 110.27,
       "pa_pg": 109.16,
       "record_str": "39-44",
@@ -2039,7 +2090,7 @@
       "median_str": "16-19",
       "all_play_str": "266-262",
       "all_play_pct": 0.504,
-      "playoff_record_str": "1-1",
+      "playoff_record_str": "2-1",
       "tds_per_game": 4.96,
       "career_high": {
         "season": "2023",
@@ -2123,19 +2174,19 @@
           "2023",
           "2026"
         ],
-        "games": 2,
-        "weeks": 3,
+        "games": 3,
+        "weeks": 5,
         "record": {
-          "w": 1,
+          "w": 2,
           "l": 1,
           "t": 0
         },
-        "record_str": "1-1",
-        "record_pct": 0.5,
-        "pf": 318.9,
-        "pa": 346.14,
-        "ppg": 106.3,
-        "pa_pg": 115.38,
+        "record_str": "2-1",
+        "record_pct": 0.667,
+        "pf": 588.42,
+        "pa": 606.46,
+        "ppg": 117.68,
+        "pa_pg": 121.29,
         "finals": 0,
         "titles": 0,
         "title_seasons": [],
@@ -2194,7 +2245,7 @@
             "season": "2026",
             "finish": "In progress",
             "made_playoffs": true,
-            "playoff_record": "1-0"
+            "playoff_record": "2-0"
           }
         ],
         "game_log": [
@@ -2219,6 +2270,17 @@
             "opponent_points": 204.2,
             "result": "w",
             "margin": 10.56
+          },
+          {
+            "season": "2026",
+            "weeks": "14-15",
+            "round": "Semifinal",
+            "type": "playoff",
+            "points": 269.52,
+            "opponent": "Lij",
+            "opponent_points": 260.32,
+            "result": "w",
+            "margin": 9.2
           }
         ]
       },
@@ -2592,19 +2654,19 @@
         ]
       },
       "placement": {
-        "games": 1,
-        "weeks": 1,
+        "games": 2,
+        "weeks": 3,
         "record": {
-          "w": 1,
+          "w": 2,
           "l": 0,
           "t": 0
         },
-        "record_str": "1-0",
+        "record_str": "2-0",
         "record_pct": 1.0,
-        "pf": 129.4,
-        "pa": 93.46,
-        "ppg": 129.4,
-        "pa_pg": 93.46,
+        "pf": 328.18,
+        "pa": 252.44,
+        "ppg": 109.39,
+        "pa_pg": 84.15,
         "third_place_finishes": 0,
         "third_place_seasons": [],
         "third_place_record": {
@@ -2623,6 +2685,16 @@
             "opponent_points": 93.46,
             "result": "w",
             "margin": 35.94
+          },
+          {
+            "season": "2026",
+            "weeks": "14-15",
+            "round": "5th-place semifinal",
+            "points": 198.78,
+            "opponent": "Paul",
+            "opponent_points": 158.98,
+            "result": "w",
+            "margin": 39.8
           }
         ]
       },
@@ -2862,7 +2934,7 @@
           },
           {
             "season": "2026",
-            "finish": "In progress",
+            "finish": "7th",
             "made_playoffs": true,
             "playoff_record": "0-1"
           }
@@ -2915,19 +2987,19 @@
         ]
       },
       "placement": {
-        "games": 0,
-        "weeks": 0,
+        "games": 1,
+        "weeks": 2,
         "record": {
           "w": 0,
-          "l": 0,
+          "l": 1,
           "t": 0
         },
-        "record_str": null,
-        "record_pct": null,
-        "pf": null,
-        "pa": null,
-        "ppg": null,
-        "pa_pg": null,
+        "record_str": "0-1",
+        "record_pct": 0.0,
+        "pf": 158.98,
+        "pa": 198.78,
+        "ppg": 79.49,
+        "pa_pg": 99.39,
         "third_place_finishes": 0,
         "third_place_seasons": [],
         "third_place_record": {
@@ -2936,7 +3008,18 @@
           "t": 0
         },
         "third_place_record_str": null,
-        "game_log": []
+        "game_log": [
+          {
+            "season": "2026",
+            "weeks": "14-15",
+            "round": "5th-place semifinal",
+            "points": 158.98,
+            "opponent": "Matt Z",
+            "opponent_points": 198.78,
+            "result": "l",
+            "margin": -39.8
+          }
+        ]
       },
       "toilet_bowl": {
         "games": 2,
@@ -3256,19 +3339,19 @@
         ]
       },
       "toilet_bowl": {
-        "games": 1,
-        "weeks": 2,
+        "games": 2,
+        "weeks": 4,
         "record": {
-          "w": 0,
+          "w": 1,
           "l": 1,
           "t": 0
         },
-        "record_str": "0-1",
-        "record_pct": 0.0,
-        "pf": 164.62,
-        "pa": 189.18,
-        "ppg": 82.31,
-        "pa_pg": 94.59,
+        "record_str": "1-1",
+        "record_pct": 0.5,
+        "pf": 390.02,
+        "pa": 363.74,
+        "ppg": 97.5,
+        "pa_pg": 90.94,
         "titles": 0,
         "title_seasons": [],
         "seasons": [
@@ -3284,6 +3367,18 @@
             "pa": 189.18,
             "result": "l",
             "advanced": true,
+            "is_final": false,
+            "won_toilet_bowl": false
+          },
+          {
+            "season": "2026",
+            "round": "Toilet Bowl Round 2",
+            "weeks": "14-15",
+            "opponent": "Jake",
+            "pf": 225.4,
+            "pa": 174.56,
+            "result": "w",
+            "advanced": false,
             "is_final": false,
             "won_toilet_bowl": false
           }
@@ -3547,25 +3642,26 @@
         ]
       },
       "toilet_bowl": {
-        "games": 2,
-        "weeks": 3,
+        "games": 3,
+        "weeks": 5,
         "record": {
           "w": 0,
-          "l": 2,
+          "l": 3,
           "t": 0
         },
-        "record_str": "0-2",
+        "record_str": "0-3",
         "record_pct": 0.0,
-        "pf": 299.72,
-        "pa": 353.2,
-        "ppg": 99.91,
-        "pa_pg": 117.73,
+        "pf": 480.58,
+        "pa": 546.7,
+        "ppg": 96.12,
+        "pa_pg": 109.34,
         "titles": 1,
         "title_seasons": [
           2024
         ],
         "seasons": [
-          "2024"
+          "2024",
+          "2026"
         ],
         "game_log": [
           {
@@ -3591,6 +3687,18 @@
             "advanced": true,
             "is_final": true,
             "won_toilet_bowl": true
+          },
+          {
+            "season": "2026",
+            "round": "Toilet Bowl Round 2",
+            "weeks": "14-15",
+            "opponent": "Juan",
+            "pf": 180.86,
+            "pa": 193.5,
+            "result": "l",
+            "advanced": true,
+            "is_final": false,
+            "won_toilet_bowl": false
           }
         ]
       }
@@ -3899,7 +4007,7 @@
       },
       "playoff_record": {
         "w": 1,
-        "l": 0,
+        "l": 1,
         "t": 0
       },
       "playoff_appearances": 1,
@@ -3909,7 +4017,7 @@
       "starter_tds": 112,
       "starter_yards": 16781,
       "games_played": 22,
-      "playoff_games": 1,
+      "playoff_games": 2,
       "ppg": 107.9,
       "pa_pg": 102.3,
       "record_str": "21-23",
@@ -3919,7 +4027,7 @@
       "median_str": "10-12",
       "all_play_str": "111-131",
       "all_play_pct": 0.459,
-      "playoff_record_str": "1-0",
+      "playoff_record_str": "1-1",
       "tds_per_game": 5.09,
       "career_high": {
         "season": "2026",
@@ -4000,19 +4108,19 @@
         "seasons": [
           "2026"
         ],
-        "games": 1,
-        "weeks": 2,
+        "games": 2,
+        "weeks": 4,
         "record": {
           "w": 1,
-          "l": 0,
+          "l": 1,
           "t": 0
         },
-        "record_str": "1-0",
-        "record_pct": 1.0,
-        "pf": 219.84,
-        "pa": 213.28,
-        "ppg": 109.92,
-        "pa_pg": 106.64,
+        "record_str": "1-1",
+        "record_pct": 0.5,
+        "pf": 414.1,
+        "pa": 410.5,
+        "ppg": 103.53,
+        "pa_pg": 102.62,
         "finals": 0,
         "titles": 0,
         "title_seasons": [],
@@ -4025,10 +4133,10 @@
         },
         "low_week": {
           "season": "2026",
-          "week": 14,
-          "points": 97.68,
+          "week": 15,
+          "points": 96.58,
           "opponent": "Doug",
-          "opponent_points": 74.04
+          "opponent_points": 123.18
         },
         "best_game": {
           "season": "2026",
@@ -4039,7 +4147,15 @@
           "opponent_points": 213.28,
           "margin": 6.56
         },
-        "worst_game": null,
+        "worst_game": {
+          "season": "2026",
+          "weeks": "14-15",
+          "round": "Semifinal",
+          "points": 194.26,
+          "opponent": "Doug",
+          "opponent_points": 197.22,
+          "margin": -2.96
+        },
         "finishes": [
           {
             "season": "2025",
@@ -4051,7 +4167,7 @@
             "season": "2026",
             "finish": "In progress",
             "made_playoffs": true,
-            "playoff_record": "1-0"
+            "playoff_record": "1-1"
           }
         ],
         "game_log": [
@@ -4065,6 +4181,17 @@
             "opponent_points": 213.28,
             "result": "w",
             "margin": 6.56
+          },
+          {
+            "season": "2026",
+            "weeks": "14-15",
+            "round": "Semifinal",
+            "type": "playoff",
+            "points": 194.26,
+            "opponent": "Doug",
+            "opponent_points": 197.22,
+            "result": "l",
+            "margin": -2.96
           }
         ]
       },
@@ -7191,6 +7318,14 @@
         "active": false
       },
       {
+        "manager": "marc",
+        "name": "Marc",
+        "length": 6,
+        "from": "2026 Wk 8",
+        "to": "2026 Wk 14-15",
+        "active": true
+      },
+      {
         "manager": "doug",
         "name": "Doug",
         "length": 5,
@@ -7213,14 +7348,6 @@
         "from": "2022 Wk 3",
         "to": "2022 Wk 7",
         "active": false
-      },
-      {
-        "manager": "marc",
-        "name": "Marc",
-        "length": 5,
-        "from": "2026 Wk 8",
-        "to": "2026 Wk 12-13",
-        "active": true
       },
       {
         "manager": "andrew",
@@ -10905,7 +11032,7 @@
       "finish": "In progress",
       "playoff_record": {
         "w": 1,
-        "l": 0,
+        "l": 1,
         "t": 0
       },
       "sleeper_standings": {
@@ -10923,7 +11050,7 @@
       "h2h_pct": 0.545,
       "all_play_pct": 0.471,
       "all_play_str": "57-64",
-      "playoff_record_str": "1-0",
+      "playoff_record_str": "1-1",
       "tds_per_game": 5.36,
       "eligible_for_records": false,
       "current": true
@@ -11059,10 +11186,10 @@
         "idp": 1,
         "return": 0
       },
-      "playoffs": false,
+      "playoffs": true,
       "finish": "In progress",
       "playoff_record": {
-        "w": 0,
+        "w": 1,
         "l": 0,
         "t": 0
       },
@@ -11081,7 +11208,7 @@
       "h2h_pct": 0.727,
       "all_play_pct": 0.678,
       "all_play_str": "82-39",
-      "playoff_record_str": null,
+      "playoff_record_str": "1-0",
       "tds_per_game": 5.82,
       "eligible_for_records": false,
       "current": true
@@ -11300,7 +11427,7 @@
       "finish": "In progress",
       "playoff_record": {
         "w": 1,
-        "l": 0,
+        "l": 1,
         "t": 0
       },
       "sleeper_standings": {
@@ -11318,7 +11445,7 @@
       "h2h_pct": 0.636,
       "all_play_pct": 0.612,
       "all_play_str": "74-47",
-      "playoff_record_str": "1-0",
+      "playoff_record_str": "1-1",
       "tds_per_game": 6.64,
       "eligible_for_records": false,
       "current": true
@@ -11378,7 +11505,7 @@
       "playoffs": true,
       "finish": "In progress",
       "playoff_record": {
-        "w": 1,
+        "w": 2,
         "l": 0,
         "t": 0
       },
@@ -11397,7 +11524,7 @@
       "h2h_pct": 0.727,
       "all_play_pct": 0.595,
       "all_play_str": "72-49",
-      "playoff_record_str": "1-0",
+      "playoff_record_str": "2-0",
       "tds_per_game": 4.45,
       "eligible_for_records": false,
       "current": true
@@ -11598,8 +11725,8 @@
         "phase": "regular"
       },
       "low_week": {
-        "week": 14,
-        "points": 79.94,
+        "week": 15,
+        "points": 79.04,
         "opponent": "Matt Z",
         "phase": "playoff"
       },
@@ -11613,7 +11740,7 @@
         "return": 0
       },
       "playoffs": true,
-      "finish": "In progress",
+      "finish": "7th",
       "playoff_record": {
         "w": 0,
         "l": 1,
