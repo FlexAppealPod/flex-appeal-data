@@ -205,6 +205,9 @@ def check_weekly() -> dict:
     ts = parsed["data/team_stats.json"]
     if not isinstance(ts, dict) or len(ts.get("teams") or []) != 12:
         raise RuntimeError("data/team_stats.json expected 12 teams")
+    for phase, part in (ts.get("splits") or {}).items():
+        if part.get("through_week") and len(part.get("teams") or []) != 12:
+            raise RuntimeError(f"data/team_stats.json {phase} split expected 12 teams")
 
     # Derek Bock stays in Legacy Managers (h2h) and in 2026 teams/standings
     h2h = parsed["data/h2h_all_time.json"]

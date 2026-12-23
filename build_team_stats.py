@@ -7,6 +7,8 @@ Run from /workspace/flex-appeal-data (after scores finalize each week):
 
 Counts only players in each team's starting lineup, only for the weeks they
 started, over completed weeks (weeks before Sleeper's current NFL week).
+"teams" is the full season; "splits" has the same rows for the regular season
+and the playoffs (all 12 teams, bye and idle weeks included).
 Stdlib only. Standalone (does not import build_site_data.py).
 """
 from __future__ import annotations
@@ -48,6 +50,7 @@ PLAYERS_CACHE = _resolve_path("FLEX_PLAYERS_CACHE", "/workspace/players_nfl.json
 PLAYERS_MAX_AGE = 7 * 86400
 
 LEAGUE_ID = "1311998258079371264"
+LAST_WEEK = 17  # final week of the league championship
 BASE = os.environ.get("FLEX_SLEEPER_BASE", "https://api.sleeper.app/v1").rstrip("/")
 UA = "Mozilla/5.0"
 TZ = ZoneInfo("America/Phoenix")
@@ -154,6 +157,44 @@ def competition_rank(rows, key):
     return out
 
 
+def team_rows(lineups, weekly, team_name, first: int, last: int) -> list:
+    """Ranked rows for all 12 teams over weeks first..last."""
+    teams = []
+    for rid in sorted(OWNERS):
+        t = Counter({"pass": 0, "rush": 0, "rec": 0, "idp": 0, "return": 0})
+        y = Counter({"pass": 0, "rush": 0, "rec": 0})
+        td_by_player, yd_by_player = Counter(), Counter()
+        for w, name, pt, py in lineups[rid]:
+            if first <= w <= last:
+                t.update(pt)
+                y.update(py)
+                td_by_player[name] += sum(pt.values())
+                yd_by_player[name] += sum(py.values())
+        owner, short = OWNERS[rid]
+        teams.append({
+            "roster_id": rid,
+            "team_name": team_name.get(rid, owner),
+            "owner": owner,
+            "short_name": short,
+            "tds": {k: int(t[k]) for k in ("pass", "rush", "rec", "idp", "return")} | {"total": int(sum(t.values()))},
+            "yards": {
+                "pass": int(y["pass"]), "rush": int(y["rush"]), "rec": int(y["rec"]),
+                "scrimmage": int(y["rush"] + y["rec"]), "total": int(sum(y.values())),
+            },
+            "top_td_scorers": [{"player": p, "tds": int(n)} for p, n in td_by_player.most_common() if n][:3],
+            "top_yardage": [{"player": p, "yards": int(n)} for p, n in yd_by_player.most_common() if n][:3],
+            "weekly": [x for x in weekly[rid] if first <= x["week"] <= last],
+        })
+    td_rank = competition_rank(teams, key=lambda r: r["tds"]["total"])
+    yd_rank = competition_rank(teams, key=lambda r: r["yards"]["total"])
+    for r in teams:
+        r["tds_rank"], r["yards_rank"] = td_rank[r["roster_id"]], yd_rank[r["roster_id"]]
+    teams.sort(key=lambda r: (-r["tds"]["total"], -r["yards"]["total"], r["team_name"]))
+    key_order = ["roster_id", "team_name", "owner", "short_name", "tds", "yards",
+                 "tds_rank", "yards_rank", "top_td_scorers", "top_yardage", "weekly"]
+    return [{k: r[k] for k in key_order} for r in teams]
+
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     ap.add_argument("--through-week", type=int, help="last week to include (default: last completed)")
@@ -185,10 +226,7 @@ def main():
         team_name[r["roster_id"]] = tn or TEAM_NAME_FALLBACK.get(r["roster_id"], OWNERS[r["roster_id"]][0])
 
     players = load_players()
-    tds = defaultdict(lambda: Counter({"pass": 0, "rush": 0, "rec": 0, "idp": 0, "return": 0}))
-    yds = defaultdict(lambda: Counter({"pass": 0, "rush": 0, "rec": 0}))
-    td_by_player = defaultdict(Counter)
-    yd_by_player = defaultdict(Counter)
+    lineups = defaultdict(list)  # roster_id -> [(week, player, tds, yards)] for every starter
     weekly = defaultdict(list)
     mismatches, checked = [], 0
 
@@ -203,11 +241,8 @@ def main():
                     continue
                 st = stats.get(pid) or {}
                 t, y = td_breakdown(st), yard_breakdown(st)
-                tds[rid].update(t)
-                yds[rid].update(y)
                 name = player_name(players, pid)
-                td_by_player[rid][name] += sum(t.values())
-                yd_by_player[rid][name] += sum(y.values())
+                lineups[rid].append((w, name, t, y))
                 wk_td += sum(t.values())
                 wk_yd += sum(y.values())
                 # sanity: rebuild fantasy points from stats vs Sleeper players_points
@@ -218,32 +253,17 @@ def main():
                     mismatches.append((w, name, round(calc, 2), pp))
             weekly[rid].append({"week": w, "tds": int(wk_td), "yards": int(wk_yd)})
 
-    teams = []
-    for rid in sorted(OWNERS):
-        t, y = tds[rid], yds[rid]
-        owner, short = OWNERS[rid]
-        teams.append({
-            "roster_id": rid,
-            "team_name": team_name.get(rid, owner),
-            "owner": owner,
-            "short_name": short,
-            "tds": {k: int(t[k]) for k in ("pass", "rush", "rec", "idp", "return")} | {"total": int(sum(t.values()))},
-            "yards": {
-                "pass": int(y["pass"]), "rush": int(y["rush"]), "rec": int(y["rec"]),
-                "scrimmage": int(y["rush"] + y["rec"]), "total": int(sum(y.values())),
-            },
-            "top_td_scorers": [{"player": p, "tds": int(n)} for p, n in td_by_player[rid].most_common() if n][:3],
-            "top_yardage": [{"player": p, "yards": int(n)} for p, n in yd_by_player[rid].most_common() if n][:3],
-            "weekly": weekly[rid],
-        })
-    td_rank = competition_rank(teams, key=lambda r: r["tds"]["total"])
-    yd_rank = competition_rank(teams, key=lambda r: r["yards"]["total"])
-    for r in teams:
-        r["tds_rank"], r["yards_rank"] = td_rank[r["roster_id"]], yd_rank[r["roster_id"]]
-    teams.sort(key=lambda r: (-r["tds"]["total"], -r["yards"]["total"], r["team_name"]))
-    key_order = ["roster_id", "team_name", "owner", "short_name", "tds", "yards",
-                 "tds_rank", "yards_rank", "top_td_scorers", "top_yardage", "weekly"]
-    teams = [{k: r[k] for k in key_order} for r in teams]
+    playoff_start = int((league.get("settings") or {}).get("playoff_week_start") or 12)
+    teams = team_rows(lineups, weekly, team_name, 1, through)
+    splits = {}
+    for phase, first, last in (("regular", 1, playoff_start - 1), ("playoffs", playoff_start, LAST_WEEK)):
+        done = min(through, last)
+        splits[phase] = {
+            "first_week": first,
+            "last_week": last,
+            "through_week": done if done >= first else None,
+            "teams": team_rows(lineups, weekly, team_name, first, done) if done >= first else [],
+        }
 
     out = {
         "season": season,
@@ -251,6 +271,7 @@ def main():
         "last_updated": now_iso(),
         "notes": "Starters only, weeks started. TDs = passing + rushing + receiving + IDP defensive + return; yards exclude return yards.",
         "teams": teams,
+        "splits": splits,
     }
     assert len(teams) == 12, f"expected 12 teams, got {len(teams)}"
     OUT.mkdir(parents=True, exist_ok=True)
