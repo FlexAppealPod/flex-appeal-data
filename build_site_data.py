@@ -9,8 +9,11 @@ under /workspace/flex-numbers-2026/api and /workspace/flex-appeal/sleeper/histor
 """
 from __future__ import annotations
 
+import argparse
 import csv
 import json
+import os
+import tempfile
 import time
 import urllib.error
 import urllib.request
@@ -24,8 +27,30 @@ import record_phases as RP  # records: regular season + winners bracket only (no
 
 ROOT = Path(__file__).resolve().parent
 OUT = ROOT / "data"
-CACHE_2026 = Path("/workspace/flex-numbers-2026/api")
-HISTORY = Path("/workspace/flex-appeal/sleeper/history")
+
+
+def _resolve_api_cache() -> Path:
+    if os.environ.get("FLEX_API_CACHE"):
+        return Path(os.environ["FLEX_API_CACHE"])
+    if os.environ.get("FLEX_CACHE_DIR"):
+        return Path(os.environ["FLEX_CACHE_DIR"]) / "api"
+    wp = Path("/workspace/flex-numbers-2026/api")
+    if wp.exists():
+        return wp
+    return Path(tempfile.gettempdir()) / "flex-appeal-cache" / "api"
+
+
+def _resolve_history_dir() -> Path:
+    if os.environ.get("FLEX_HISTORY_DIR"):
+        return Path(os.environ["FLEX_HISTORY_DIR"])
+    portable = ROOT / "data" / "sources" / "sleeper_history"
+    if portable.exists():
+        return portable
+    return Path("/workspace/flex-appeal/sleeper/history")
+
+
+CACHE_2026 = _resolve_api_cache()
+HISTORY = _resolve_history_dir()
 CSV_2026 = Path("/workspace/flex-numbers-2026/csv")
 
 LEAGUE_ID_2026 = "1311998258079371264"
@@ -34,8 +59,8 @@ PAST_LEAGUES = [
     (2024, "1048417672926547968"),
     (2025, "1180242334892032000"),
 ]
-BASE = "https://api.sleeper.app/v1"
-UA = "FlexAppealFFL-site-data/1.0"
+BASE = os.environ.get("FLEX_SLEEPER_BASE", "https://api.sleeper.app/v1").rstrip("/")
+UA = "Mozilla/5.0"
 TZ = ZoneInfo("America/Phoenix")
 
 # display_name / sleeper handle -> real name
@@ -99,13 +124,15 @@ DEION_ROSTER = {(2023, 3): "Deion"}
 # The scoring module lives OUTSIDE this public repo; the site JSON only ever
 # carries the board order + display fields. If the module is unavailable the
 # build leaves the existing data/flex_rankings.json untouched.
-PRIVATE_DIR = Path("/workspace/flex-private")
-try:
-    import sys as _sys
-    _sys.path.insert(0, str(PRIVATE_DIR))
-    import flex_formula_private as _flex  # type: ignore
-except ImportError:  # pragma: no cover
-    _flex = None
+PRIVATE_DIR = Path(os.environ.get("FLEX_PRIVATE_DIR", "/workspace/flex-private"))
+_flex = None
+if os.environ.get("FLEX_KEEP_RANKINGS") != "1" and PRIVATE_DIR.is_dir():
+    try:
+        import sys as _sys
+        _sys.path.insert(0, str(PRIVATE_DIR))
+        import flex_formula_private as _flex  # type: ignore
+    except ImportError:  # pragma: no cover
+        _flex = None
 
 # Rankings ON HOLD: never publish a board week above this (None = no hold).
 FLEX_PUBLISH_MAX_BOARD = 16
@@ -1046,8 +1073,12 @@ def champions_from_brackets():
         wb = load_local(HISTORY / f"winners_bracket-{lid}.json")
         if wb is None:
             wb = get_json(f"{BASE}/league/{lid}/winners_bracket")
-        users = load_local(HISTORY / f"users-{lid}.json") or []
-        rosters = load_local(HISTORY / f"rosters-{lid}.json") or []
+        users = load_local(HISTORY / f"users-{lid}.json")
+        if users is None:
+            users = get_json(f"{BASE}/league/{lid}/users") or []
+        rosters = load_local(HISTORY / f"rosters-{lid}.json")
+        if rosters is None:
+            rosters = get_json(f"{BASE}/league/{lid}/rosters") or []
         users_by_id = {u["user_id"]: u for u in users}
         rosters_by_id = {r["roster_id"]: r for r in rosters}
         if not wb:
@@ -1228,6 +1259,12 @@ def build_history(season_2026_agg, season_records_2026):
 # ---------------------------------------------------------------------------
 
 def main():
+    ap = argparse.ArgumentParser(description="Build Flex Appeal site data JSONs")
+    ap.add_argument("--keep-flex-rankings", action="store_true",
+                    help="Leave data/flex_rankings.json untouched (required for automated weekly runs)")
+    args = ap.parse_args()
+    keep_flex = args.keep_flex_rankings or os.environ.get("FLEX_KEEP_RANKINGS") == "1"
+
     print("Flex Appeal site data build")
     print(f"  time: {now_iso()}")
 
@@ -1248,10 +1285,25 @@ def main():
     nfl = fetch_or_cache(f"{BASE}/state/nfl", CACHE_2026 / "nfl-state.json")
 
     season = int(league.get("season") or nfl.get("league_season") or 2026)
+    settings = league.get("settings") or {}
+    global PLAYOFF_START_WEEK
+    PLAYOFF_START_WEEK = int(settings.get("playoff_week_start") or 15)
+    max_fantasy_week = PLAYOFF_START_WEEK + 5  # 3 two-week playoff rounds (12-17 in 2026)
     display_week = int(nfl.get("display_week") or nfl.get("week") or 1)
-    # Fetch matchups for weeks 1..display_week+1 (upcoming)
+    nfl_week = int(nfl.get("week") or display_week)
+    season_done = (
+        league.get("status") == "complete"
+        or nfl.get("season_type") not in (None, "regular")
+        or str(nfl.get("season")) != str(season)
+    )
+    if season_done:
+        last_scored = int(settings.get("last_scored_leg") or max_fantasy_week)
+        nfl_week = max(nfl_week, last_scored + 1)
+        display_week = max(display_week, last_scored)
+    fetch_max = min(max(display_week + 1, nfl_week, 4), max_fantasy_week)
+    # Fetch matchups for fantasy weeks 1..fetch_max
     matchups_by_week = {}
-    for w in range(1, max(display_week + 1, 4) + 1):
+    for w in range(1, fetch_max + 1):
         data = fetch_or_cache(
             f"{BASE}/league/{LEAGUE_ID_2026}/matchups/{w}",
             CACHE_2026 / f"matchups-w{w}.json",
@@ -1260,9 +1312,6 @@ def main():
             matchups_by_week[w] = data
 
     teams = build_teams_universe(users, rosters)
-    nfl_week = int(nfl.get("week") or display_week)
-    global PLAYOFF_START_WEEK
-    PLAYOFF_START_WEEK = int((league.get("settings") or {}).get("playoff_week_start") or 15)
     weekly_all = compute_weekly(teams, matchups_by_week, nfl_week)
     # Standings, streaks, flex inputs and career totals are REGULAR SEASON only (weeks < playoff start).
     weekly = {w: v for w, v in weekly_all.items() if w < PLAYOFF_START_WEEK}
@@ -1274,7 +1323,7 @@ def main():
 
     # meta
     # current_week = week the league is heading into (upcoming slate)
-    site_week = (last_done + 1) if last_done else display_week
+    site_week = min(last_done + 1, max_fantasy_week) if last_done else display_week
     write_json("meta.json", {
         "season": season,
         "current_week": site_week,
@@ -1370,7 +1419,10 @@ def main():
                     and w <= FLEX_PUBLISH_MAX_BOARD]
     if later_posted:
         board_week = max(later_posted)
-    if (FLEX_PUBLISH_MAX_BOARD is not None and board_week > FLEX_PUBLISH_MAX_BOARD
+    if keep_flex:
+        print("  Flex rankings preserved (--keep-flex-rankings); existing flex_rankings.json left as-is")
+        flex = None
+    elif (FLEX_PUBLISH_MAX_BOARD is not None and board_week > FLEX_PUBLISH_MAX_BOARD
             and FLEX_PUBLISH_MAX_BOARD in POSTED_FLEX and FLEX_PUBLISH_MAX_BOARD >= 5):
         # latest posted board stays live until the next one is posted
         flex = posted_flex(teams, weekly, FLEX_PUBLISH_MAX_BOARD)

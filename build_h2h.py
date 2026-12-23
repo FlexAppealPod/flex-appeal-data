@@ -29,6 +29,7 @@ Stdlib only. Standalone (does not import build_site_data.py).
 from __future__ import annotations
 
 import json
+import os
 import re
 import time
 import urllib.error
@@ -41,8 +42,8 @@ from zoneinfo import ZoneInfo
 ROOT = Path(__file__).resolve().parent
 SOURCES = ROOT / "data" / "sources"
 OUT = ROOT / "data" / "h2h_all_time.json"
-BASE = "https://api.sleeper.app/v1"
-UA = "FlexAppealFFL-site-data/1.0"
+BASE = os.environ.get("FLEX_SLEEPER_BASE", "https://api.sleeper.app/v1").rstrip("/")
+UA = "Mozilla/5.0"
 TZ = ZoneInfo("America/Phoenix")
 
 CURRENT_LEAGUE_ID = "1311998258079371264"

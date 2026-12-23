@@ -13,6 +13,8 @@ from __future__ import annotations
 
 import argparse
 import json
+import os
+import tempfile
 import time
 import urllib.error
 import urllib.request
@@ -23,13 +25,31 @@ from zoneinfo import ZoneInfo
 
 ROOT = Path(__file__).resolve().parent
 OUT = ROOT / "data"
-CACHE = Path("/workspace/flex-numbers-2026/api")
-PLAYERS_CACHE = Path("/workspace/players_nfl.json")  # ~15 MB; not committed
+
+
+def _default_cache_root() -> Path:
+    if os.environ.get("FLEX_CACHE_DIR"):
+        return Path(os.environ["FLEX_CACHE_DIR"])
+    return Path(tempfile.gettempdir()) / "flex-appeal-cache"
+
+
+def _resolve_path(env_key: str, workspace_default: str, fallback_rel: str) -> Path:
+    if os.environ.get(env_key):
+        return Path(os.environ[env_key])
+    if not os.environ.get("FLEX_CACHE_DIR"):
+        wp = Path(workspace_default)
+        if wp.exists() or (wp.parent.exists() and os.access(wp.parent, os.W_OK)):
+            return wp
+    return _default_cache_root() / fallback_rel
+
+
+CACHE = _resolve_path("FLEX_API_CACHE", "/workspace/flex-numbers-2026/api", "api")
+PLAYERS_CACHE = _resolve_path("FLEX_PLAYERS_CACHE", "/workspace/players_nfl.json", "players_nfl.json")  # ~15 MB; not committed
 PLAYERS_MAX_AGE = 7 * 86400
 
 LEAGUE_ID = "1311998258079371264"
-BASE = "https://api.sleeper.app/v1"
-UA = "FlexAppealFFL-site-data/1.0"
+BASE = os.environ.get("FLEX_SLEEPER_BASE", "https://api.sleeper.app/v1").rstrip("/")
+UA = "Mozilla/5.0"
 TZ = ZoneInfo("America/Phoenix")
 
 # roster_id -> (owner, short_name)
@@ -95,6 +115,7 @@ def load_players() -> dict:
     if not fresh:
         data = get_json(f"{BASE}/players/nfl")
         if data:
+            PLAYERS_CACHE.parent.mkdir(parents=True, exist_ok=True)
             PLAYERS_CACHE.write_text(json.dumps(data))
             return data
     return json.loads(PLAYERS_CACHE.read_text()) if PLAYERS_CACHE.exists() else {}

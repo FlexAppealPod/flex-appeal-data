@@ -22,12 +22,12 @@ from datetime import datetime
 from pathlib import Path
 
 from build_team_stats import (  # shared helpers + display-name conventions
-    BASE, CACHE, LEAGUE_ID, OWNERS, TEAM_NAME_FALLBACK, TZ, fetch_or_cache, get_json, now_iso,
+    BASE, CACHE, LEAGUE_ID, OWNERS, TEAM_NAME_FALLBACK, TZ, _resolve_path, fetch_or_cache, get_json, now_iso,
 )
 
 ROOT = Path(__file__).resolve().parent
 OUT = ROOT / "data"
-PLAYERS_CACHE = Path("/workspace/sleeper_players.json")  # ~15 MB; not committed
+PLAYERS_CACHE = _resolve_path("FLEX_PLAYERS_CACHE", "/workspace/sleeper_players.json", "sleeper_players.json")  # ~15 MB; not committed
 PLAYERS_MAX_AGE = 7 * 86400
 MAX_LEG = 18
 TYPES = ("trade", "waiver", "free_agent", "commissioner")
@@ -42,6 +42,7 @@ def load_players() -> dict:
     if not fresh:
         data = get_json(f"{BASE}/players/nfl")
         if data:
+            PLAYERS_CACHE.parent.mkdir(parents=True, exist_ok=True)
             PLAYERS_CACHE.write_text(json.dumps(data))
             return data
     if PLAYERS_CACHE.exists():

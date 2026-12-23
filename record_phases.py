@@ -58,8 +58,14 @@ def sleeper_phase(week: int, roster_id, settings: dict, in_wb: dict[int, set]) -
 
 def history_consolation_games(history_dir: Path) -> set[tuple[int, int, str]]:
     """(season, week, matchup_id) of every consolation game in the local Sleeper history
-    snapshots (league-*.json, winners_bracket-*.json, matchups-*-w*.json)."""
+    snapshots (consolation_games.json or league-*.json / winners_bracket-*.json / matchups-*-w*.json)."""
     out: set[tuple[int, int, str]] = set()
+    pre = history_dir / "consolation_games.json"
+    if pre.exists():
+        data = json.loads(pre.read_text())
+        for item in data.get("games", []):
+            out.add((int(item[0]), int(item[1]), str(item[2])))
+        return out
     for lf in sorted(history_dir.glob("league-*.json")):
         lid = lf.stem.split("-", 1)[1]
         wbf = history_dir / f"winners_bracket-{lid}.json"

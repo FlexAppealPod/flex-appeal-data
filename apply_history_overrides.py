@@ -35,6 +35,7 @@ Stdlib only.
 """
 import csv
 import json
+import os
 from pathlib import Path
 
 import record_phases as RP
@@ -46,7 +47,12 @@ SCORE_OVERRIDES = ROOT / "data" / "sources" / "score_overrides.json"
 DISPLAY_NAMES = ROOT / "data" / "sources" / "display_names.json"
 OWNER_OVERRIDES = ROOT / "data" / "sources" / "owner_overrides.json"
 SEASON_RECORDS = ROOT / "data" / "season_records.json"
-SLEEPER_HISTORY = Path("/workspace/flex-appeal/sleeper/history")  # same source build_site_data.py reads
+_PORTABLE_HISTORY = ROOT / "data" / "sources" / "sleeper_history"
+SLEEPER_HISTORY = (
+    Path(os.environ["FLEX_HISTORY_DIR"])
+    if os.environ.get("FLEX_HISTORY_DIR")
+    else (_PORTABLE_HISTORY if _PORTABLE_HISTORY.exists() else Path("/workspace/flex-appeal/sleeper/history"))
+)
 LIST_LEN = {"all_time_high_scores": 15, "all_time_low_scores": 10, "biggest_blowouts": 15, "closest_games": 15}
 
 

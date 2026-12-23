@@ -62,14 +62,14 @@ from pathlib import Path
 import build_h2h as H
 import record_phases as RP
 import toilet_bowl as TB
-from build_team_stats import td_breakdown, yard_breakdown
+from build_team_stats import _resolve_path, td_breakdown, yard_breakdown
 
 ROOT = Path(__file__).resolve().parent
 OUT = ROOT / "data" / "all_time_stats.json"
 H2H_FILE = ROOT / "data" / "h2h_all_time.json"
 TEAMS_FILE = ROOT / "data" / "teams.json"
-CACHE = Path("/workspace/flex-alltime-cache")  # Sleeper responses for completed seasons; not committed
-PLAYERS_CACHE = Path("/workspace/players_nfl.json")  # shared with build_team_stats.py; not committed
+CACHE = _resolve_path("FLEX_ALLTIME_CACHE", "/workspace/flex-alltime-cache", "alltime")  # Sleeper responses for completed seasons; not committed
+PLAYERS_CACHE = _resolve_path("FLEX_PLAYERS_CACHE", "/workspace/players_nfl.json", "players_nfl.json")  # shared with build_team_stats.py; not committed
 TOP = 10
 
 SCORING_NOTES = {

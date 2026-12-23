@@ -27,20 +27,21 @@ from __future__ import annotations
 import itertools
 import json
 import math
+import os
 import statistics
 import time
 from collections import Counter, defaultdict
 from pathlib import Path
 
 from build_team_stats import (  # shared helpers + display-name conventions
-    BASE, LEAGUE_ID, OWNERS, TEAM_NAME_FALLBACK, get_json, now_iso,
+    BASE, LEAGUE_ID, OWNERS, TEAM_NAME_FALLBACK, _resolve_path, get_json, now_iso,
 )
 
 ROOT = Path(__file__).resolve().parent
 OUT = ROOT / "data"
-PLAYERS_CACHE = Path("/workspace/sleeper_players.json")  # ~15 MB; not committed
+PLAYERS_CACHE = _resolve_path("FLEX_PLAYERS_CACHE", "/workspace/sleeper_players.json", "sleeper_players.json")  # ~15 MB; not committed
 PLAYERS_MAX_AGE = 20 * 3600  # injury statuses matter here; refresh roughly daily
-API2 = "https://api.sleeper.com"
+API2 = os.environ.get("FLEX_SLEEPER_API2", "https://api.sleeper.com").rstrip("/")
 POS_Q = "&".join(f"position[]={p}" for p in ("QB", "RB", "WR", "TE", "DL", "LB", "DB"))
 
 # slot group -> (eligible fantasy positions, slot labels)
@@ -75,6 +76,7 @@ def load_players() -> dict:
     if not fresh:
         data = get_json(f"{BASE}/players/nfl")
         if data:
+            PLAYERS_CACHE.parent.mkdir(parents=True, exist_ok=True)
             PLAYERS_CACHE.write_text(json.dumps(data))
             return data
     if PLAYERS_CACHE.exists():
