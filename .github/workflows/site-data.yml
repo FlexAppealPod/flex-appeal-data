@@ -1,0 +1,64 @@
+name: Flex Appeal Site Data Refresh
+
+on:
+  schedule:
+    # Daily 6:47 AM America/Phoenix (UTC-7 year-round, no DST) = 13:47 UTC
+    - cron: "47 13 * * *"
+    # Weekly Tuesday 7:20 AM America/Phoenix (UTC-7 year-round, no DST) = 14:20 UTC
+    - cron: "20 14 * * 2"
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "Which refresh to run"
+        required: true
+        default: "daily"
+        type: choice
+        options:
+          - daily
+          - weekly
+
+permissions:
+  contents: write
+
+concurrency:
+  group: flex-appeal-site-data
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+          token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Configure git identity
+        run: |
+          git config user.name "FlexAppealPod"
+          git config user.email "FlexAppealPod@users.noreply.github.com"
+
+      - name: Determine refresh mode
+        id: mode
+        run: |
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
+            echo "value=${{ inputs.mode }}" >> "$GITHUB_OUTPUT"
+          elif [ "${{ github.event.schedule }}" = "20 14 * * 2" ]; then
+            echo "value=weekly" >> "$GITHUB_OUTPUT"
+          else
+            echo "value=daily" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Run site data updater
+        env:
+          FLEX_CACHE_DIR: /tmp/flex-appeal-cache
+          FLEX_KEEP_RANKINGS: "1"
+        run: |
+          python3 scripts/update_site_data.py --mode "${{ steps.mode.outputs.value }}" --push
