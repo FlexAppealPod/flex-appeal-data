@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-21T06:53:34-07:00",
+    "generated_at": "2026-12-23T12:18:14-07:00",
     "season": 2026,
     "league": {
       "league_id": "1311998258079371264",
@@ -8,9 +8,9 @@
       "waiver_type": "FAAB"
     },
     "faab_budget": 100,
-    "current_week": 15,
+    "current_week": 16,
     "counts": {
-      "transactions": 436
+      "transactions": 439
     },
     "checks": {
       "faab_spent_matches_winning_bids": true,
@@ -28,6 +28,121 @@
     ]
   },
   "transactions": [
+    {
+      "id": "1441225297079844864",
+      "type": "waiver",
+      "week": 15,
+      "sleeper_leg": 15,
+      "phase": "regular",
+      "created": "2026-12-22T15:09:56-07:00",
+      "processed": "2026-12-23T01:16:58-07:00",
+      "status": "complete",
+      "managers": [
+        {
+          "roster_id": 10,
+          "manager": "Marc",
+          "team_name": "Walker? Barely know her"
+        }
+      ],
+      "headline": "Marc adds Jawhar Jordan / drops Konata Mumpfield ($4 FAAB)",
+      "sides": [
+        {
+          "roster_id": 10,
+          "manager": "Marc",
+          "team_name": "Walker? Barely know her",
+          "adds": [
+            {
+              "player_id": "11588",
+              "name": "Jawhar Jordan",
+              "position": "RB",
+              "nfl_team": "HOU"
+            }
+          ],
+          "drops": [
+            {
+              "player_id": "12718",
+              "name": "Konata Mumpfield",
+              "position": "WR",
+              "nfl_team": "LAR"
+            }
+          ]
+        }
+      ],
+      "faab_bid": 4,
+      "winning_claim": true
+    },
+    {
+      "id": "1441040822140170240",
+      "type": "waiver",
+      "week": 15,
+      "sleeper_leg": 15,
+      "phase": "regular",
+      "created": "2026-12-22T02:56:54-07:00",
+      "processed": "2026-12-23T01:16:58-07:00",
+      "status": "complete",
+      "managers": [
+        {
+          "roster_id": 10,
+          "manager": "Marc",
+          "team_name": "Walker? Barely know her"
+        }
+      ],
+      "headline": "Marc adds Quentin Johnston ($6 FAAB)",
+      "sides": [
+        {
+          "roster_id": 10,
+          "manager": "Marc",
+          "team_name": "Walker? Barely know her",
+          "adds": [
+            {
+              "player_id": "9754",
+              "name": "Quentin Johnston",
+              "position": "WR",
+              "nfl_team": "LAC"
+            }
+          ],
+          "drops": []
+        }
+      ],
+      "faab_bid": 6,
+      "winning_claim": true
+    },
+    {
+      "id": "1441039801573724160",
+      "type": "waiver",
+      "week": 15,
+      "sleeper_leg": 15,
+      "phase": "regular",
+      "created": "2026-12-22T02:52:51-07:00",
+      "processed": "2026-12-23T01:16:58-07:00",
+      "status": "complete",
+      "managers": [
+        {
+          "roster_id": 10,
+          "manager": "Marc",
+          "team_name": "Walker? Barely know her"
+        }
+      ],
+      "headline": "Marc adds Foyesade Oluokun ($0 FAAB)",
+      "sides": [
+        {
+          "roster_id": 10,
+          "manager": "Marc",
+          "team_name": "Walker? Barely know her",
+          "adds": [
+            {
+              "player_id": "5332",
+              "name": "Foyesade Oluokun",
+              "position": "LB",
+              "nfl_team": "JAX"
+            }
+          ],
+          "drops": []
+        }
+      ],
+      "faab_bid": 0,
+      "winning_claim": true
+    },
     {
       "id": "1440171145729937408",
       "type": "free_agent",
@@ -17937,10 +18052,10 @@
       "manager": "Marc",
       "team_name": "Walker? Barely know her",
       "budget": 100,
-      "spent": 27,
-      "remaining": 73,
-      "claims_won": 7,
-      "winning_bids_total": 27,
+      "spent": 37,
+      "remaining": 63,
+      "claims_won": 10,
+      "winning_bids_total": 37,
       "biggest_bid": {
         "bid": 10,
         "player": "Konata Mumpfield",
@@ -18086,20 +18201,20 @@
   "summary": {
     "totals_by_type": {
       "trade": 24,
-      "waiver": 120,
+      "waiver": 123,
       "free_agent": 290,
       "commissioner": 2,
-      "total": 436
+      "total": 439
     },
     "regular_season_totals_by_type": {
       "trade": 16,
-      "waiver": 119,
+      "waiver": 122,
       "free_agent": 218,
       "commissioner": 2,
-      "total": 355
+      "total": 358
     },
     "totals_by_phase": {
-      "regular": 355,
+      "regular": 358,
       "preseason": 31,
       "offseason": 50
     },
@@ -18119,7 +18234,7 @@
       "12": 13,
       "13": 22,
       "14": 14,
-      "15": 4
+      "15": 7
     },
     "most_active_manager": {
       "managers": [
@@ -18205,6 +18320,19 @@
         ]
       },
       {
+        "player_id": "5332",
+        "name": "Foyesade Oluokun",
+        "position": "LB",
+        "nfl_team": "JAX",
+        "adds": 4,
+        "added_by": [
+          "Marc",
+          "Matt Z",
+          "Derek",
+          "Vlad"
+        ]
+      },
+      {
         "player_id": "12504",
         "name": "Kaleb Johnson",
         "position": "RB",
@@ -18261,18 +18389,6 @@
           "Derek",
           "Brett"
         ]
-      },
-      {
-        "player_id": "9228",
-        "name": "Bryce Young",
-        "position": "QB",
-        "nfl_team": "CAR",
-        "adds": 3,
-        "added_by": [
-          "Matt A",
-          "Vlad",
-          "Jake"
-        ]
       }
     ],
     "most_dropped_players": [
@@ -18281,6 +18397,13 @@
         "name": "Antonio Williams",
         "position": "WR",
         "nfl_team": "WAS",
+        "drops": 5
+      },
+      {
+        "player_id": "12718",
+        "name": "Konata Mumpfield",
+        "position": "WR",
+        "nfl_team": "LAR",
         "drops": 5
       },
       {
@@ -18302,13 +18425,6 @@
         "name": "Kaleb Johnson",
         "position": "RB",
         "nfl_team": "GB",
-        "drops": 4
-      },
-      {
-        "player_id": "12718",
-        "name": "Konata Mumpfield",
-        "position": "WR",
-        "nfl_team": "LAR",
         "drops": 4
       },
       {
@@ -18472,13 +18588,13 @@
         "roster_id": 10,
         "manager": "Marc",
         "team_name": "Walker? Barely know her",
-        "transactions": 20,
-        "regular_season_transactions": 15,
+        "transactions": 23,
+        "regular_season_transactions": 18,
         "trades": 1,
-        "waiver_claims": 7,
+        "waiver_claims": 10,
         "free_agent_moves": 12,
-        "players_added": 13,
-        "players_dropped": 18
+        "players_added": 16,
+        "players_dropped": 19
       },
       {
         "roster_id": 3,
