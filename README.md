@@ -115,7 +115,7 @@ Weekly scores are Sleeper matchup points except the official standings totals in
 `data/sources/score_overrides.json` (2024 Week 7: trades reversed after the Sunday games
 left the returned starters at 0 in Sleeper's matchup data; `meta.score_overrides_applied`).
 `build_h2h.py`, `build_all_time_stats.py` and `apply_history_overrides.py` all apply it. PDF snapshot:
-`assets/Flex_Appeal_H2H_All_Time.pdf` (through 2026 Week 3).
+`assets/Flex_Appeal_H2H_All_Time.pdf` (through 2026 Week 15).
 
 ## All-time stats
 
