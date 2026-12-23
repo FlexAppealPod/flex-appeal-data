@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-23T12:18:14-07:00",
+    "generated_at": "2026-12-23T12:54:09-07:00",
     "season": 2026,
     "league": {
       "league_id": "1311998258079371264",
@@ -10,7 +10,7 @@
     "faab_budget": 100,
     "current_week": 16,
     "counts": {
-      "transactions": 439
+      "transactions": 440
     },
     "checks": {
       "faab_spent_matches_winning_bids": true,
@@ -28,6 +28,47 @@
     ]
   },
   "transactions": [
+    {
+      "id": "1441549469790240768",
+      "type": "free_agent",
+      "week": 16,
+      "sleeper_leg": 16,
+      "phase": "regular",
+      "created": "2026-12-23T12:38:05-07:00",
+      "processed": "2026-12-23T12:38:05-07:00",
+      "status": "complete",
+      "managers": [
+        {
+          "roster_id": 6,
+          "manager": "Juan",
+          "team_name": "Red Cross"
+        }
+      ],
+      "headline": "Juan adds Justin Herbert / drops Sam Darnold",
+      "sides": [
+        {
+          "roster_id": 6,
+          "manager": "Juan",
+          "team_name": "Red Cross",
+          "adds": [
+            {
+              "player_id": "6797",
+              "name": "Justin Herbert",
+              "position": "QB",
+              "nfl_team": "LAC"
+            }
+          ],
+          "drops": [
+            {
+              "player_id": "4943",
+              "name": "Sam Darnold",
+              "position": "QB",
+              "nfl_team": "SEA"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "1441225297079844864",
       "type": "waiver",
@@ -6457,7 +6498,7 @@
           "team_name": "Rolling With Mahomies"
         }
       ],
-      "headline": "Matt Z drops Pierre Strong Jr.",
+      "headline": "Matt Z drops Pierre Strong",
       "sides": [
         {
           "roster_id": 2,
@@ -6467,7 +6508,7 @@
           "drops": [
             {
               "player_id": "8116",
-              "name": "Pierre Strong Jr.",
+              "name": "Pierre Strong",
               "position": "RB",
               "nfl_team": "PIT"
             }
@@ -6885,7 +6926,7 @@
           "team_name": "Rolling With Mahomies"
         }
       ],
-      "headline": "Matt Z adds Pierre Strong Jr. / drops MarShawn Lloyd",
+      "headline": "Matt Z adds Pierre Strong / drops MarShawn Lloyd",
       "sides": [
         {
           "roster_id": 2,
@@ -6894,7 +6935,7 @@
           "adds": [
             {
               "player_id": "8116",
-              "name": "Pierre Strong Jr.",
+              "name": "Pierre Strong",
               "position": "RB",
               "nfl_team": "PIT"
             }
@@ -16789,7 +16830,7 @@
               "player_id": "6149",
               "name": "Darius Slayton",
               "position": "WR",
-              "nfl_team": "FA"
+              "nfl_team": "MIN"
             }
           ]
         }
@@ -18202,19 +18243,19 @@
     "totals_by_type": {
       "trade": 24,
       "waiver": 123,
-      "free_agent": 290,
+      "free_agent": 291,
       "commissioner": 2,
-      "total": 439
+      "total": 440
     },
     "regular_season_totals_by_type": {
       "trade": 16,
       "waiver": 122,
-      "free_agent": 218,
+      "free_agent": 219,
       "commissioner": 2,
-      "total": 358
+      "total": 359
     },
     "totals_by_phase": {
-      "regular": 358,
+      "regular": 359,
       "preseason": 31,
       "offseason": 50
     },
@@ -18234,7 +18275,8 @@
       "12": 13,
       "13": 22,
       "14": 14,
-      "15": 7
+      "15": 7,
+      "16": 1
     },
     "most_active_manager": {
       "managers": [
@@ -18442,6 +18484,13 @@
         "drops": 4
       },
       {
+        "player_id": "4943",
+        "name": "Sam Darnold",
+        "position": "QB",
+        "nfl_team": "SEA",
+        "drops": 4
+      },
+      {
         "player_id": "11625",
         "name": "Adonai Mitchell",
         "position": "WR",
@@ -18453,13 +18502,6 @@
         "name": "Andrew Van Ginkel",
         "position": "LB",
         "nfl_team": "MIN",
-        "drops": 3
-      },
-      {
-        "player_id": "8154",
-        "name": "Brian Robinson Jr.",
-        "position": "RB",
-        "nfl_team": "ATL",
         "drops": 3
       }
     ],
@@ -18492,13 +18534,13 @@
         "roster_id": 6,
         "manager": "Juan",
         "team_name": "Red Cross",
-        "transactions": 54,
-        "regular_season_transactions": 45,
+        "transactions": 55,
+        "regular_season_transactions": 46,
         "trades": 10,
         "waiver_claims": 14,
-        "free_agent_moves": 30,
-        "players_added": 42,
-        "players_dropped": 47
+        "free_agent_moves": 31,
+        "players_added": 43,
+        "players_dropped": 48
       },
       {
         "roster_id": 2,
