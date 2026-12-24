@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-23T12:54:09-07:00",
+    "generated_at": "2026-12-24T12:41:28-07:00",
     "season": 2026,
     "league": {
       "league_id": "1311998258079371264",
@@ -10,7 +10,7 @@
     "faab_budget": 100,
     "current_week": 16,
     "counts": {
-      "transactions": 440
+      "transactions": 442
     },
     "checks": {
       "faab_spent_matches_winning_bids": true,
@@ -28,6 +28,81 @@
     ]
   },
   "transactions": [
+    {
+      "id": "1441875732455260160",
+      "type": "free_agent",
+      "week": 16,
+      "sleeper_leg": 16,
+      "phase": "regular",
+      "created": "2026-12-24T10:14:32-07:00",
+      "processed": "2026-12-24T10:14:32-07:00",
+      "status": "complete",
+      "managers": [
+        {
+          "roster_id": 11,
+          "manager": "Brett",
+          "team_name": "Paper Kings"
+        }
+      ],
+      "headline": "Brett adds Blake Cashman / drops Alex Singleton",
+      "sides": [
+        {
+          "roster_id": 11,
+          "manager": "Brett",
+          "team_name": "Paper Kings",
+          "adds": [
+            {
+              "player_id": "6217",
+              "name": "Blake Cashman",
+              "position": "LB",
+              "nfl_team": "MIN"
+            }
+          ],
+          "drops": [
+            {
+              "player_id": "2617",
+              "name": "Alex Singleton",
+              "position": "LB",
+              "nfl_team": "DEN"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1441850395457495040",
+      "type": "free_agent",
+      "week": 16,
+      "sleeper_leg": 16,
+      "phase": "regular",
+      "created": "2026-12-24T08:33:51-07:00",
+      "processed": "2026-12-24T08:33:51-07:00",
+      "status": "complete",
+      "managers": [
+        {
+          "roster_id": 4,
+          "manager": "Lij",
+          "team_name": "Taylor Swift"
+        }
+      ],
+      "headline": "Lij drops Sam Roush",
+      "sides": [
+        {
+          "roster_id": 4,
+          "manager": "Lij",
+          "team_name": "Taylor Swift",
+          "adds": [],
+          "drops": [
+            {
+              "player_id": "13322",
+              "name": "Sam Roush",
+              "position": "TE",
+              "nfl_team": "CHI"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "1441549469790240768",
       "type": "free_agent",
@@ -18243,19 +18318,19 @@
     "totals_by_type": {
       "trade": 24,
       "waiver": 123,
-      "free_agent": 291,
+      "free_agent": 293,
       "commissioner": 2,
-      "total": 440
+      "total": 442
     },
     "regular_season_totals_by_type": {
       "trade": 16,
       "waiver": 122,
-      "free_agent": 219,
+      "free_agent": 221,
       "commissioner": 2,
-      "total": 359
+      "total": 361
     },
     "totals_by_phase": {
-      "regular": 359,
+      "regular": 361,
       "preseason": 31,
       "offseason": 50
     },
@@ -18276,19 +18351,19 @@
       "13": 22,
       "14": 14,
       "15": 7,
-      "16": 1
+      "16": 3
     },
     "most_active_manager": {
       "managers": [
         "Brett"
       ],
-      "count": 59
+      "count": 60
     },
     "most_active_manager_regular_season": {
       "managers": [
         "Brett"
       ],
-      "count": 57
+      "count": 58
     },
     "most_trades": {
       "managers": [
@@ -18510,13 +18585,13 @@
         "roster_id": 11,
         "manager": "Brett",
         "team_name": "Paper Kings",
-        "transactions": 59,
-        "regular_season_transactions": 57,
+        "transactions": 60,
+        "regular_season_transactions": 58,
         "trades": 3,
         "waiver_claims": 25,
-        "free_agent_moves": 29,
-        "players_added": 47,
-        "players_dropped": 48
+        "free_agent_moves": 30,
+        "players_added": 48,
+        "players_dropped": 49
       },
       {
         "roster_id": 1,
@@ -18606,13 +18681,13 @@
         "roster_id": 4,
         "manager": "Lij",
         "team_name": "Taylor Swift",
-        "transactions": 24,
-        "regular_season_transactions": 18,
+        "transactions": 25,
+        "regular_season_transactions": 19,
         "trades": 4,
         "waiver_claims": 4,
-        "free_agent_moves": 16,
+        "free_agent_moves": 17,
         "players_added": 13,
-        "players_dropped": 16
+        "players_dropped": 17
       },
       {
         "roster_id": 8,
