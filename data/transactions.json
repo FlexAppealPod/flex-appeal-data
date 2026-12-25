@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-24T12:41:28-07:00",
+    "generated_at": "2026-12-25T12:28:28-07:00",
     "season": 2026,
     "league": {
       "league_id": "1311998258079371264",
@@ -10,7 +10,7 @@
     "faab_budget": 100,
     "current_week": 16,
     "counts": {
-      "transactions": 442
+      "transactions": 446
     },
     "checks": {
       "faab_spent_matches_winning_bids": true,
@@ -28,6 +28,163 @@
     ]
   },
   "transactions": [
+    {
+      "id": "1442231038326636544",
+      "type": "free_agent",
+      "week": 16,
+      "sleeper_leg": 16,
+      "phase": "regular",
+      "created": "2026-12-25T09:46:24-07:00",
+      "processed": "2026-12-25T09:46:24-07:00",
+      "status": "complete",
+      "managers": [
+        {
+          "roster_id": 1,
+          "manager": "Jake",
+          "team_name": "Top Play"
+        }
+      ],
+      "headline": "Jake adds Joe Mixon / drops Roman Wilson",
+      "sides": [
+        {
+          "roster_id": 1,
+          "manager": "Jake",
+          "team_name": "Top Play",
+          "adds": [
+            {
+              "player_id": "4018",
+              "name": "Joe Mixon",
+              "position": "RB",
+              "nfl_team": "SEA"
+            }
+          ],
+          "drops": [
+            {
+              "player_id": "11630",
+              "name": "Roman Wilson",
+              "position": "WR",
+              "nfl_team": "PIT"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1441939213346938880",
+      "type": "free_agent",
+      "week": 16,
+      "sleeper_leg": 16,
+      "phase": "regular",
+      "created": "2026-12-24T14:26:47-07:00",
+      "processed": "2026-12-24T14:26:47-07:00",
+      "status": "complete",
+      "managers": [
+        {
+          "roster_id": 11,
+          "manager": "Brett",
+          "team_name": "Paper Kings"
+        }
+      ],
+      "headline": "Brett adds Tank Bigsby / drops Josh Cameron",
+      "sides": [
+        {
+          "roster_id": 11,
+          "manager": "Brett",
+          "team_name": "Paper Kings",
+          "adds": [
+            {
+              "player_id": "9225",
+              "name": "Tank Bigsby",
+              "position": "RB",
+              "nfl_team": "PHI"
+            }
+          ],
+          "drops": [
+            {
+              "player_id": "13394",
+              "name": "Josh Cameron",
+              "position": "WR",
+              "nfl_team": "JAX"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1441937961053589504",
+      "type": "free_agent",
+      "week": 16,
+      "sleeper_leg": 16,
+      "phase": "regular",
+      "created": "2026-12-24T14:21:49-07:00",
+      "processed": "2026-12-24T14:21:49-07:00",
+      "status": "complete",
+      "managers": [
+        {
+          "roster_id": 10,
+          "manager": "Marc",
+          "team_name": "Walker? Barely know her"
+        }
+      ],
+      "headline": "Marc adds Brian Robinson Jr. / drops Foyesade Oluokun",
+      "sides": [
+        {
+          "roster_id": 10,
+          "manager": "Marc",
+          "team_name": "Walker? Barely know her",
+          "adds": [
+            {
+              "player_id": "8154",
+              "name": "Brian Robinson Jr.",
+              "position": "RB",
+              "nfl_team": "ATL"
+            }
+          ],
+          "drops": [
+            {
+              "player_id": "5332",
+              "name": "Foyesade Oluokun",
+              "position": "LB",
+              "nfl_team": "JAX"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1441937669859844096",
+      "type": "free_agent",
+      "week": 16,
+      "sleeper_leg": 16,
+      "phase": "regular",
+      "created": "2026-12-24T14:20:39-07:00",
+      "processed": "2026-12-24T14:20:39-07:00",
+      "status": "complete",
+      "managers": [
+        {
+          "roster_id": 10,
+          "manager": "Marc",
+          "team_name": "Walker? Barely know her"
+        }
+      ],
+      "headline": "Marc drops Jawhar Jordan",
+      "sides": [
+        {
+          "roster_id": 10,
+          "manager": "Marc",
+          "team_name": "Walker? Barely know her",
+          "adds": [],
+          "drops": [
+            {
+              "player_id": "11588",
+              "name": "Jawhar Jordan",
+              "position": "RB",
+              "nfl_team": "HOU"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "1441875732455260160",
       "type": "free_agent",
@@ -18318,19 +18475,19 @@
     "totals_by_type": {
       "trade": 24,
       "waiver": 123,
-      "free_agent": 293,
+      "free_agent": 297,
       "commissioner": 2,
-      "total": 442
+      "total": 446
     },
     "regular_season_totals_by_type": {
       "trade": 16,
       "waiver": 122,
-      "free_agent": 221,
+      "free_agent": 225,
       "commissioner": 2,
-      "total": 361
+      "total": 365
     },
     "totals_by_phase": {
-      "regular": 361,
+      "regular": 365,
       "preseason": 31,
       "offseason": 50
     },
@@ -18351,19 +18508,19 @@
       "13": 22,
       "14": 14,
       "15": 7,
-      "16": 3
+      "16": 7
     },
     "most_active_manager": {
       "managers": [
         "Brett"
       ],
-      "count": 60
+      "count": 61
     },
     "most_active_manager_regular_season": {
       "managers": [
         "Brett"
       ],
-      "count": 58
+      "count": 59
     },
     "most_trades": {
       "managers": [
@@ -18538,6 +18695,13 @@
         "drops": 4
       },
       {
+        "player_id": "5332",
+        "name": "Foyesade Oluokun",
+        "position": "LB",
+        "nfl_team": "JAX",
+        "drops": 4
+      },
+      {
         "player_id": "12504",
         "name": "Kaleb Johnson",
         "position": "RB",
@@ -18571,13 +18735,6 @@
         "position": "WR",
         "nfl_team": "NYJ",
         "drops": 3
-      },
-      {
-        "player_id": "6183",
-        "name": "Andrew Van Ginkel",
-        "position": "LB",
-        "nfl_team": "MIN",
-        "drops": 3
       }
     ],
     "by_manager": [
@@ -18585,25 +18742,25 @@
         "roster_id": 11,
         "manager": "Brett",
         "team_name": "Paper Kings",
-        "transactions": 60,
-        "regular_season_transactions": 58,
+        "transactions": 61,
+        "regular_season_transactions": 59,
         "trades": 3,
         "waiver_claims": 25,
-        "free_agent_moves": 30,
-        "players_added": 48,
-        "players_dropped": 49
+        "free_agent_moves": 31,
+        "players_added": 49,
+        "players_dropped": 50
       },
       {
         "roster_id": 1,
         "manager": "Jake",
         "team_name": "Top Play",
-        "transactions": 57,
-        "regular_season_transactions": 45,
+        "transactions": 58,
+        "regular_season_transactions": 46,
         "trades": 6,
         "waiver_claims": 10,
-        "free_agent_moves": 41,
-        "players_added": 45,
-        "players_dropped": 51
+        "free_agent_moves": 42,
+        "players_added": 46,
+        "players_dropped": 52
       },
       {
         "roster_id": 6,
@@ -18690,6 +18847,18 @@
         "players_dropped": 17
       },
       {
+        "roster_id": 10,
+        "manager": "Marc",
+        "team_name": "Walker? Barely know her",
+        "transactions": 25,
+        "regular_season_transactions": 20,
+        "trades": 1,
+        "waiver_claims": 10,
+        "free_agent_moves": 14,
+        "players_added": 17,
+        "players_dropped": 21
+      },
+      {
         "roster_id": 8,
         "manager": "Matt A",
         "team_name": "CTE",
@@ -18700,18 +18869,6 @@
         "free_agent_moves": 14,
         "players_added": 20,
         "players_dropped": 21
-      },
-      {
-        "roster_id": 10,
-        "manager": "Marc",
-        "team_name": "Walker? Barely know her",
-        "transactions": 23,
-        "regular_season_transactions": 18,
-        "trades": 1,
-        "waiver_claims": 10,
-        "free_agent_moves": 12,
-        "players_added": 16,
-        "players_dropped": 19
       },
       {
         "roster_id": 3,
