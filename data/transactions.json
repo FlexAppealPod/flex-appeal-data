@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-25T12:28:28-07:00",
+    "generated_at": "2026-12-26T11:27:03-07:00",
     "season": 2026,
     "league": {
       "league_id": "1311998258079371264",
@@ -10,7 +10,7 @@
     "faab_budget": 100,
     "current_week": 16,
     "counts": {
-      "transactions": 446
+      "transactions": 448
     },
     "checks": {
       "faab_spent_matches_winning_bids": true,
@@ -28,6 +28,74 @@
     ]
   },
   "transactions": [
+    {
+      "id": "1442295264609054720",
+      "type": "free_agent",
+      "week": 16,
+      "sleeper_leg": 16,
+      "phase": "regular",
+      "created": "2026-12-25T14:01:36-07:00",
+      "processed": "2026-12-25T14:01:36-07:00",
+      "status": "complete",
+      "managers": [
+        {
+          "roster_id": 4,
+          "manager": "Lij",
+          "team_name": "Taylor Swift"
+        }
+      ],
+      "headline": "Lij adds Josiah Trotter",
+      "sides": [
+        {
+          "roster_id": 4,
+          "manager": "Lij",
+          "team_name": "Taylor Swift",
+          "adds": [
+            {
+              "player_id": "13379",
+              "name": "Josiah Trotter",
+              "position": "LB",
+              "nfl_team": "TB"
+            }
+          ],
+          "drops": []
+        }
+      ]
+    },
+    {
+      "id": "1442272957672988672",
+      "type": "free_agent",
+      "week": 16,
+      "sleeper_leg": 16,
+      "phase": "regular",
+      "created": "2026-12-25T12:32:58-07:00",
+      "processed": "2026-12-25T12:32:58-07:00",
+      "status": "complete",
+      "managers": [
+        {
+          "roster_id": 4,
+          "manager": "Lij",
+          "team_name": "Taylor Swift"
+        }
+      ],
+      "headline": "Lij drops Cade Otton",
+      "sides": [
+        {
+          "roster_id": 4,
+          "manager": "Lij",
+          "team_name": "Taylor Swift",
+          "adds": [],
+          "drops": [
+            {
+              "player_id": "8111",
+              "name": "Cade Otton",
+              "position": "TE",
+              "nfl_team": "TB"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "1442231038326636544",
       "type": "free_agent",
@@ -18475,19 +18543,19 @@
     "totals_by_type": {
       "trade": 24,
       "waiver": 123,
-      "free_agent": 297,
+      "free_agent": 299,
       "commissioner": 2,
-      "total": 446
+      "total": 448
     },
     "regular_season_totals_by_type": {
       "trade": 16,
       "waiver": 122,
-      "free_agent": 225,
+      "free_agent": 227,
       "commissioner": 2,
-      "total": 365
+      "total": 367
     },
     "totals_by_phase": {
-      "regular": 365,
+      "regular": 367,
       "preseason": 31,
       "offseason": 50
     },
@@ -18508,7 +18576,7 @@
       "13": 22,
       "14": 14,
       "15": 7,
-      "16": 7
+      "16": 9
     },
     "most_active_manager": {
       "managers": [
@@ -18823,6 +18891,18 @@
         "players_dropped": 27
       },
       {
+        "roster_id": 4,
+        "manager": "Lij",
+        "team_name": "Taylor Swift",
+        "transactions": 27,
+        "regular_season_transactions": 21,
+        "trades": 4,
+        "waiver_claims": 4,
+        "free_agent_moves": 19,
+        "players_added": 14,
+        "players_dropped": 18
+      },
+      {
         "roster_id": 12,
         "manager": "Andrew",
         "team_name": "Carried by RA",
@@ -18833,18 +18913,6 @@
         "free_agent_moves": 12,
         "players_added": 17,
         "players_dropped": 19
-      },
-      {
-        "roster_id": 4,
-        "manager": "Lij",
-        "team_name": "Taylor Swift",
-        "transactions": 25,
-        "regular_season_transactions": 19,
-        "trades": 4,
-        "waiver_claims": 4,
-        "free_agent_moves": 17,
-        "players_added": 13,
-        "players_dropped": 17
       },
       {
         "roster_id": 10,
