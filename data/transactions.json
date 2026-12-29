@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-28T16:32:20-07:00",
+    "generated_at": "2026-12-29T13:58:43-07:00",
     "season": 2026,
     "league": {
       "league_id": "1311998258079371264",
@@ -8,9 +8,9 @@
       "waiver_type": "FAAB"
     },
     "faab_budget": 100,
-    "current_week": 16,
+    "current_week": 17,
     "counts": {
-      "transactions": 449
+      "transactions": 451
     },
     "checks": {
       "faab_spent_matches_winning_bids": true,
@@ -28,6 +28,74 @@
     ]
   },
   "transactions": [
+    {
+      "id": "1443656337014673408",
+      "type": "free_agent",
+      "week": 16,
+      "sleeper_leg": 16,
+      "phase": "regular",
+      "created": "2026-12-29T08:10:01-07:00",
+      "processed": "2026-12-29T08:10:01-07:00",
+      "status": "complete",
+      "managers": [
+        {
+          "roster_id": 4,
+          "manager": "Lij",
+          "team_name": "Taylor Swift"
+        }
+      ],
+      "headline": "Lij drops Josiah Trotter",
+      "sides": [
+        {
+          "roster_id": 4,
+          "manager": "Lij",
+          "team_name": "Taylor Swift",
+          "adds": [],
+          "drops": [
+            {
+              "player_id": "13379",
+              "name": "Josiah Trotter",
+              "position": "LB",
+              "nfl_team": "TB"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1443440287211880448",
+      "type": "free_agent",
+      "week": 16,
+      "sleeper_leg": 16,
+      "phase": "regular",
+      "created": "2026-12-28T17:51:31-07:00",
+      "processed": "2026-12-28T17:51:31-07:00",
+      "status": "complete",
+      "managers": [
+        {
+          "roster_id": 12,
+          "manager": "Andrew",
+          "team_name": "Carried by RA"
+        }
+      ],
+      "headline": "Andrew drops Isaac TeSlaa",
+      "sides": [
+        {
+          "roster_id": 12,
+          "manager": "Andrew",
+          "team_name": "Carried by RA",
+          "adds": [],
+          "drops": [
+            {
+              "player_id": "12535",
+              "name": "Isaac TeSlaa",
+              "position": "WR",
+              "nfl_team": "DET"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "1443337551069859840",
       "type": "free_agent",
@@ -18577,19 +18645,19 @@
     "totals_by_type": {
       "trade": 24,
       "waiver": 123,
-      "free_agent": 300,
+      "free_agent": 302,
       "commissioner": 2,
-      "total": 449
+      "total": 451
     },
     "regular_season_totals_by_type": {
       "trade": 16,
       "waiver": 122,
-      "free_agent": 228,
+      "free_agent": 230,
       "commissioner": 2,
-      "total": 368
+      "total": 370
     },
     "totals_by_phase": {
-      "regular": 368,
+      "regular": 370,
       "preseason": 31,
       "offseason": 50
     },
@@ -18610,7 +18678,7 @@
       "13": 22,
       "14": 14,
       "15": 7,
-      "16": 10
+      "16": 12
     },
     "most_active_manager": {
       "managers": [
@@ -18928,25 +18996,25 @@
         "roster_id": 12,
         "manager": "Andrew",
         "team_name": "Carried by RA",
-        "transactions": 27,
-        "regular_season_transactions": 23,
+        "transactions": 28,
+        "regular_season_transactions": 24,
         "trades": 7,
         "waiver_claims": 5,
-        "free_agent_moves": 13,
+        "free_agent_moves": 14,
         "players_added": 18,
-        "players_dropped": 19
+        "players_dropped": 20
       },
       {
         "roster_id": 4,
         "manager": "Lij",
         "team_name": "Taylor Swift",
-        "transactions": 27,
-        "regular_season_transactions": 21,
+        "transactions": 28,
+        "regular_season_transactions": 22,
         "trades": 4,
         "waiver_claims": 4,
-        "free_agent_moves": 19,
+        "free_agent_moves": 20,
         "players_added": 14,
-        "players_dropped": 18
+        "players_dropped": 19
       },
       {
         "roster_id": 10,
