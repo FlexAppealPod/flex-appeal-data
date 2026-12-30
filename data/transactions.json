@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-29T13:58:43-07:00",
+    "generated_at": "2026-12-30T16:35:58-07:00",
     "season": 2026,
     "league": {
       "league_id": "1311998258079371264",
@@ -10,7 +10,7 @@
     "faab_budget": 100,
     "current_week": 17,
     "counts": {
-      "transactions": 451
+      "transactions": 454
     },
     "checks": {
       "faab_spent_matches_winning_bids": true,
@@ -28,6 +28,124 @@
     ]
   },
   "transactions": [
+    {
+      "id": "1444011504415301632",
+      "type": "free_agent",
+      "week": 17,
+      "sleeper_leg": 17,
+      "phase": "regular",
+      "created": "2026-12-30T07:41:20-07:00",
+      "processed": "2026-12-30T07:41:20-07:00",
+      "status": "complete",
+      "managers": [
+        {
+          "roster_id": 11,
+          "manager": "Brett",
+          "team_name": "Paper Kings"
+        }
+      ],
+      "headline": "Brett adds Audric Estime / drops Xavier Hutchinson",
+      "sides": [
+        {
+          "roster_id": 11,
+          "manager": "Brett",
+          "team_name": "Paper Kings",
+          "adds": [
+            {
+              "player_id": "11579",
+              "name": "Audric Estime",
+              "position": "RB",
+              "nfl_team": "NO"
+            }
+          ],
+          "drops": [
+            {
+              "player_id": "10218",
+              "name": "Xavier Hutchinson",
+              "position": "WR",
+              "nfl_team": "HOU"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1444011226311958528",
+      "type": "free_agent",
+      "week": 17,
+      "sleeper_leg": 17,
+      "phase": "regular",
+      "created": "2026-12-30T07:40:14-07:00",
+      "processed": "2026-12-30T07:40:14-07:00",
+      "status": "complete",
+      "managers": [
+        {
+          "roster_id": 11,
+          "manager": "Brett",
+          "team_name": "Paper Kings"
+        }
+      ],
+      "headline": "Brett adds Tyrone Tracy Jr. / drops Jonathon Brooks",
+      "sides": [
+        {
+          "roster_id": 11,
+          "manager": "Brett",
+          "team_name": "Paper Kings",
+          "adds": [
+            {
+              "player_id": "11655",
+              "name": "Tyrone Tracy Jr.",
+              "position": "RB",
+              "nfl_team": "NYG"
+            }
+          ],
+          "drops": [
+            {
+              "player_id": "11583",
+              "name": "Jonathon Brooks",
+              "position": "RB",
+              "nfl_team": "CAR"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1443656554023759872",
+      "type": "waiver",
+      "week": 16,
+      "sleeper_leg": 16,
+      "phase": "regular",
+      "created": "2026-12-29T08:10:53-07:00",
+      "processed": "2026-12-30T01:16:38-07:00",
+      "status": "complete",
+      "managers": [
+        {
+          "roster_id": 4,
+          "manager": "Lij",
+          "team_name": "Taylor Swift"
+        }
+      ],
+      "headline": "Lij adds Drue Tranquill ($11 FAAB)",
+      "sides": [
+        {
+          "roster_id": 4,
+          "manager": "Lij",
+          "team_name": "Taylor Swift",
+          "adds": [
+            {
+              "player_id": "6141",
+              "name": "Drue Tranquill",
+              "position": "LB",
+              "nfl_team": "KC"
+            }
+          ],
+          "drops": []
+        }
+      ],
+      "faab_bid": 11,
+      "winning_claim": true
+    },
     {
       "id": "1443656337014673408",
       "type": "free_agent",
@@ -18536,21 +18654,6 @@
       }
     },
     {
-      "roster_id": 4,
-      "manager": "Lij",
-      "team_name": "Taylor Swift",
-      "budget": 100,
-      "spent": 89,
-      "remaining": 11,
-      "claims_won": 4,
-      "winning_bids_total": 89,
-      "biggest_bid": {
-        "bid": 74,
-        "player": "Sean Tucker",
-        "week": 14
-      }
-    },
-    {
       "roster_id": 11,
       "manager": "Brett",
       "team_name": "Paper Kings",
@@ -18593,6 +18696,21 @@
         "bid": 32,
         "player": "Jaylen Wright",
         "week": 3
+      }
+    },
+    {
+      "roster_id": 4,
+      "manager": "Lij",
+      "team_name": "Taylor Swift",
+      "budget": 100,
+      "spent": 100,
+      "remaining": 0,
+      "claims_won": 5,
+      "winning_bids_total": 100,
+      "biggest_bid": {
+        "bid": 74,
+        "player": "Sean Tucker",
+        "week": 14
       }
     },
     {
@@ -18644,20 +18762,20 @@
   "summary": {
     "totals_by_type": {
       "trade": 24,
-      "waiver": 123,
-      "free_agent": 302,
+      "waiver": 124,
+      "free_agent": 304,
       "commissioner": 2,
-      "total": 451
+      "total": 454
     },
     "regular_season_totals_by_type": {
       "trade": 16,
-      "waiver": 122,
-      "free_agent": 230,
+      "waiver": 123,
+      "free_agent": 232,
       "commissioner": 2,
-      "total": 370
+      "total": 373
     },
     "totals_by_phase": {
-      "regular": 370,
+      "regular": 373,
       "preseason": 31,
       "offseason": 50
     },
@@ -18678,19 +18796,20 @@
       "13": 22,
       "14": 14,
       "15": 7,
-      "16": 12
+      "16": 13,
+      "17": 2
     },
     "most_active_manager": {
       "managers": [
         "Brett"
       ],
-      "count": 61
+      "count": 63
     },
     "most_active_manager_regular_season": {
       "managers": [
         "Brett"
       ],
-      "count": 59
+      "count": 61
     },
     "most_trades": {
       "managers": [
@@ -18824,13 +18943,12 @@
         ]
       },
       {
-        "player_id": "9480",
-        "name": "Brenton Strange",
-        "position": "TE",
-        "nfl_team": "JAX",
+        "player_id": "11579",
+        "name": "Audric Estime",
+        "position": "RB",
+        "nfl_team": "NO",
         "adds": 3,
         "added_by": [
-          "Derek",
           "Brett"
         ]
       }
@@ -18912,13 +19030,13 @@
         "roster_id": 11,
         "manager": "Brett",
         "team_name": "Paper Kings",
-        "transactions": 61,
-        "regular_season_transactions": 59,
+        "transactions": 63,
+        "regular_season_transactions": 61,
         "trades": 3,
         "waiver_claims": 25,
-        "free_agent_moves": 31,
-        "players_added": 49,
-        "players_dropped": 50
+        "free_agent_moves": 33,
+        "players_added": 51,
+        "players_dropped": 52
       },
       {
         "roster_id": 1,
@@ -18993,6 +19111,18 @@
         "players_dropped": 27
       },
       {
+        "roster_id": 4,
+        "manager": "Lij",
+        "team_name": "Taylor Swift",
+        "transactions": 29,
+        "regular_season_transactions": 23,
+        "trades": 4,
+        "waiver_claims": 5,
+        "free_agent_moves": 20,
+        "players_added": 15,
+        "players_dropped": 19
+      },
+      {
         "roster_id": 12,
         "manager": "Andrew",
         "team_name": "Carried by RA",
@@ -19003,18 +19133,6 @@
         "free_agent_moves": 14,
         "players_added": 18,
         "players_dropped": 20
-      },
-      {
-        "roster_id": 4,
-        "manager": "Lij",
-        "team_name": "Taylor Swift",
-        "transactions": 28,
-        "regular_season_transactions": 22,
-        "trades": 4,
-        "waiver_claims": 4,
-        "free_agent_moves": 20,
-        "players_added": 14,
-        "players_dropped": 19
       },
       {
         "roster_id": 10,
