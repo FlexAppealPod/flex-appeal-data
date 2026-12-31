@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-30T16:35:58-07:00",
+    "generated_at": "2026-12-31T13:43:06-07:00",
     "season": 2026,
     "league": {
       "league_id": "1311998258079371264",
@@ -10,7 +10,7 @@
     "faab_budget": 100,
     "current_week": 17,
     "counts": {
-      "transactions": 454
+      "transactions": 455
     },
     "checks": {
       "faab_spent_matches_winning_bids": true,
@@ -28,6 +28,47 @@
     ]
   },
   "transactions": [
+    {
+      "id": "1444457328681160704",
+      "type": "free_agent",
+      "week": 17,
+      "sleeper_leg": 17,
+      "phase": "regular",
+      "created": "2026-12-31T13:12:53-07:00",
+      "processed": "2026-12-31T13:12:53-07:00",
+      "status": "complete",
+      "managers": [
+        {
+          "roster_id": 1,
+          "manager": "Jake",
+          "team_name": "Top Play"
+        }
+      ],
+      "headline": "Jake adds Konata Mumpfield / drops Tommy Tremble",
+      "sides": [
+        {
+          "roster_id": 1,
+          "manager": "Jake",
+          "team_name": "Top Play",
+          "adds": [
+            {
+              "player_id": "12718",
+              "name": "Konata Mumpfield",
+              "position": "WR",
+              "nfl_team": "LAR"
+            }
+          ],
+          "drops": [
+            {
+              "player_id": "7694",
+              "name": "Tommy Tremble",
+              "position": "TE",
+              "nfl_team": "CAR"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "1444011504415301632",
       "type": "free_agent",
@@ -18763,19 +18804,19 @@
     "totals_by_type": {
       "trade": 24,
       "waiver": 124,
-      "free_agent": 304,
+      "free_agent": 305,
       "commissioner": 2,
-      "total": 454
+      "total": 455
     },
     "regular_season_totals_by_type": {
       "trade": 16,
       "waiver": 123,
-      "free_agent": 232,
+      "free_agent": 233,
       "commissioner": 2,
-      "total": 373
+      "total": 374
     },
     "totals_by_phase": {
-      "regular": 373,
+      "regular": 374,
       "preseason": 31,
       "offseason": 50
     },
@@ -18797,7 +18838,7 @@
       "14": 14,
       "15": 7,
       "16": 13,
-      "17": 2
+      "17": 3
     },
     "most_active_manager": {
       "managers": [
@@ -18833,6 +18874,19 @@
     },
     "most_added_players": [
       {
+        "player_id": "12718",
+        "name": "Konata Mumpfield",
+        "position": "WR",
+        "nfl_team": "LAR",
+        "adds": 6,
+        "added_by": [
+          "Jake",
+          "Marc",
+          "Brett",
+          "Doug"
+        ]
+      },
+      {
         "player_id": "13301",
         "name": "Antonio Williams",
         "position": "WR",
@@ -18843,19 +18897,6 @@
           "Vlad",
           "Juan",
           "Matt Z"
-        ]
-      },
-      {
-        "player_id": "12718",
-        "name": "Konata Mumpfield",
-        "position": "WR",
-        "nfl_team": "LAR",
-        "adds": 5,
-        "added_by": [
-          "Marc",
-          "Jake",
-          "Brett",
-          "Doug"
         ]
       },
       {
@@ -19042,13 +19083,13 @@
         "roster_id": 1,
         "manager": "Jake",
         "team_name": "Top Play",
-        "transactions": 58,
-        "regular_season_transactions": 46,
+        "transactions": 59,
+        "regular_season_transactions": 47,
         "trades": 6,
         "waiver_claims": 10,
-        "free_agent_moves": 42,
-        "players_added": 46,
-        "players_dropped": 52
+        "free_agent_moves": 43,
+        "players_added": 47,
+        "players_dropped": 53
       },
       {
         "roster_id": 6,

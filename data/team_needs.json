@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T16:36:06-07:00",
+  "updated_at": "2026-12-31T13:43:14-07:00",
   "season": 2026,
   "week": 17,
   "completed_weeks": [
@@ -53,11 +53,11 @@
   },
   "league_medians": {
     "slot_value_ppg": {
-      "QB": 19.5,
-      "RB1": 15.7,
-      "RB2": 10.9,
-      "WR1": 14.2,
-      "WR2": 12.6,
+      "QB": 19.6,
+      "RB1": 16.0,
+      "RB2": 11.0,
+      "WR1": 14.1,
+      "WR2": 12.5,
       "FLEX1": 9.7,
       "FLEX2": 8.4,
       "REC_FLEX": 10.7,
@@ -110,11 +110,11 @@
             "QB"
           ],
           "grade": "Need",
-          "z": -0.75,
+          "z": -0.76,
           "rank": 10,
           "percentile": 18,
           "roster_value_ppg": 16.5,
-          "league_median_roster_value_ppg": 19.5,
+          "league_median_roster_value_ppg": 19.6,
           "actual_starter_ppg": 16.8,
           "league_median_actual_ppg": 17.2,
           "players": [
@@ -129,10 +129,10 @@
               "value_source": "projection",
               "season_ppg": 19.2,
               "games": 15,
-              "league_median_slot_ppg": 19.5
+              "league_median_slot_ppg": 19.6
             }
           ],
-          "reason": "QB (C.J. Stroud) projects 16.5 PPG vs league median 19.5; QB starters have scored 16.8 per slot per week (median 17.2)"
+          "reason": "QB (C.J. Stroud) projects 16.5 PPG vs league median 19.6; QB starters have scored 16.8 per slot per week (median 17.2)"
         },
         {
           "group": "RB",
@@ -149,7 +149,7 @@
           "rank": 10,
           "percentile": 18,
           "roster_value_ppg": 11.4,
-          "league_median_roster_value_ppg": 13.4,
+          "league_median_roster_value_ppg": 13.5,
           "actual_starter_ppg": 9.8,
           "league_median_actual_ppg": 13.5,
           "players": [
@@ -164,7 +164,7 @@
               "value_source": "projection",
               "season_ppg": 11.4,
               "games": 7,
-              "league_median_slot_ppg": 15.7
+              "league_median_slot_ppg": 16.0
             },
             {
               "slot": "RB2",
@@ -177,10 +177,10 @@
               "value_source": "projection",
               "season_ppg": 9.5,
               "games": 15,
-              "league_median_slot_ppg": 10.9
+              "league_median_slot_ppg": 11.0
             }
           ],
-          "reason": "RB1 (Zach Charbonnet) projects 11.6 PPG vs league median 15.7; RB starters have scored 9.8 per slot per week (median 13.5)"
+          "reason": "RB1 (Zach Charbonnet) projects 11.6 PPG vs league median 16.0; RB starters have scored 9.8 per slot per week (median 13.5)"
         },
         {
           "group": "WR",
@@ -193,11 +193,11 @@
             "WR2"
           ],
           "grade": "Need",
-          "z": -1.56,
+          "z": -1.49,
           "rank": 12,
           "percentile": 0,
-          "roster_value_ppg": 9.5,
-          "league_median_roster_value_ppg": 13.1,
+          "roster_value_ppg": 9.9,
+          "league_median_roster_value_ppg": 13.0,
           "actual_starter_ppg": 8.2,
           "league_median_actual_ppg": 11.3,
           "players": [
@@ -212,23 +212,23 @@
               "value_source": "projection",
               "season_ppg": 8.9,
               "games": 12,
-              "league_median_slot_ppg": 14.2
+              "league_median_slot_ppg": 14.1
             },
             {
               "slot": "WR2",
-              "player_id": "5846",
-              "name": "DK Metcalf",
+              "player_id": "12718",
+              "name": "Konata Mumpfield",
               "position": "WR",
-              "nfl_team": "PIT",
+              "nfl_team": "LAR",
               "injury_status": null,
-              "value_ppg": 8.3,
+              "value_ppg": 9.1,
               "value_source": "projection",
-              "season_ppg": 8.3,
+              "season_ppg": 5.7,
               "games": 15,
-              "league_median_slot_ppg": 12.6
+              "league_median_slot_ppg": 12.5
             }
           ],
-          "reason": "WR2 (DK Metcalf) projects 8.3 PPG vs league median 12.6; WR starters have scored 8.2 per slot per week (median 11.3)"
+          "reason": "WR1 (Ladd McConkey) projects 10.7 PPG vs league median 14.1; WR starters have scored 8.2 per slot per week (median 11.3)"
         },
         {
           "group": "FLEX",
@@ -243,10 +243,10 @@
             "FLEX2"
           ],
           "grade": "Need",
-          "z": -1.49,
+          "z": -1.45,
           "rank": 12,
           "percentile": 0,
-          "roster_value_ppg": 7.0,
+          "roster_value_ppg": 7.1,
           "league_median_roster_value_ppg": 9.1,
           "actual_starter_ppg": 7.6,
           "league_median_actual_ppg": 9.9,
@@ -266,14 +266,14 @@
             },
             {
               "slot": "FLEX2",
-              "player_id": "7694",
-              "name": "Tommy Tremble",
-              "position": "TE",
-              "nfl_team": "CAR",
+              "player_id": "12499",
+              "name": "Elic Ayomanor",
+              "position": "WR",
+              "nfl_team": "TEN",
               "injury_status": null,
-              "value_ppg": 6.3,
+              "value_ppg": 6.6,
               "value_source": "projection",
-              "season_ppg": 6.6,
+              "season_ppg": 6.5,
               "games": 15,
               "league_median_slot_ppg": 8.4
             }
@@ -291,29 +291,29 @@
             "REC_FLEX"
           ],
           "grade": "Need",
-          "z": -1.2,
+          "z": -0.9,
           "rank": 11,
           "percentile": 9,
-          "roster_value_ppg": 6.6,
+          "roster_value_ppg": 8.3,
           "league_median_roster_value_ppg": 10.7,
           "actual_starter_ppg": 7.4,
           "league_median_actual_ppg": 9.7,
           "players": [
             {
               "slot": "REC_FLEX",
-              "player_id": "12499",
-              "name": "Elic Ayomanor",
+              "player_id": "5846",
+              "name": "DK Metcalf",
               "position": "WR",
-              "nfl_team": "TEN",
+              "nfl_team": "PIT",
               "injury_status": null,
-              "value_ppg": 6.6,
+              "value_ppg": 8.3,
               "value_source": "projection",
-              "season_ppg": 6.5,
+              "season_ppg": 8.3,
               "games": 15,
               "league_median_slot_ppg": 10.7
             }
           ],
-          "reason": "REC_FLEX (Elic Ayomanor) projects 6.6 PPG vs league median 10.7; REC_FLEX starters have scored 7.4 per slot per week (median 9.7)"
+          "reason": "REC_FLEX (DK Metcalf) projects 8.3 PPG vs league median 10.7; REC_FLEX starters have scored 7.4 per slot per week (median 9.7)"
         },
         {
           "group": "IDP",
@@ -359,9 +359,9 @@
           "positions": [
             "WR"
           ],
-          "z": -1.56,
+          "z": -1.49,
           "rank": 12,
-          "reason": "WR2 (DK Metcalf) projects 8.3 PPG vs league median 12.6; WR starters have scored 8.2 per slot per week (median 11.3)"
+          "reason": "WR1 (Ladd McConkey) projects 10.7 PPG vs league median 14.1; WR starters have scored 8.2 per slot per week (median 11.3)"
         },
         {
           "group": "FLEX",
@@ -371,7 +371,7 @@
             "WR",
             "TE"
           ],
-          "z": -1.49,
+          "z": -1.45,
           "rank": 12,
           "reason": "FLEX1 (Tyler Allgeier) projects 7.6 PPG vs league median 9.7; FLEX starters have scored 7.6 per slot per week (median 9.9)"
         },
@@ -382,9 +382,9 @@
             "WR",
             "TE"
           ],
-          "z": -1.2,
+          "z": -0.9,
           "rank": 11,
-          "reason": "REC_FLEX (Elic Ayomanor) projects 6.6 PPG vs league median 10.7; REC_FLEX starters have scored 7.4 per slot per week (median 9.7)"
+          "reason": "REC_FLEX (DK Metcalf) projects 8.3 PPG vs league median 10.7; REC_FLEX starters have scored 7.4 per slot per week (median 9.7)"
         },
         {
           "group": "RB",
@@ -394,7 +394,7 @@
           ],
           "z": -0.86,
           "rank": 10,
-          "reason": "RB1 (Zach Charbonnet) projects 11.6 PPG vs league median 15.7; RB starters have scored 9.8 per slot per week (median 13.5)"
+          "reason": "RB1 (Zach Charbonnet) projects 11.6 PPG vs league median 16.0; RB starters have scored 9.8 per slot per week (median 13.5)"
         },
         {
           "group": "IDP",
@@ -412,9 +412,9 @@
           "positions": [
             "QB"
           ],
-          "z": -0.75,
+          "z": -0.76,
           "rank": 10,
-          "reason": "QB (C.J. Stroud) projects 16.5 PPG vs league median 19.5; QB starters have scored 16.8 per slot per week (median 17.2)"
+          "reason": "QB (C.J. Stroud) projects 16.5 PPG vs league median 19.6; QB starters have scored 16.8 per slot per week (median 17.2)"
         }
       ],
       "strengths": [],
@@ -464,7 +464,7 @@
             "season_ppg": 11.4,
             "games": 7
           },
-          "text": "RB Zach Charbonnet (SEA) is Questionable (concussion), in best lineup"
+          "text": "RB Zach Charbonnet (SEA) is Questionable (concussion), in current Sleeper lineup"
         },
         {
           "type": "ir",
@@ -487,10 +487,10 @@
             16
           ],
           "projected_next_week": 4.9,
-          "trending_adds_48h": 751415,
+          "trending_adds_48h": 710752,
           "for_need": "WR",
           "for_need_label": "WR",
-          "fit": "Would compete with your WR2 (8.3 PPG value)",
+          "fit": "Would compete with your WR2 (9.1 PPG value)",
           "faab_range": {
             "min": 0,
             "max": 0,
@@ -498,23 +498,23 @@
           }
         },
         {
-          "player_id": "12718",
-          "name": "Konata Mumpfield",
-          "position": "WR",
-          "nfl_team": "LAR",
+          "player_id": "7694",
+          "name": "Tommy Tremble",
+          "position": "TE",
+          "nfl_team": "CAR",
           "injury_status": null,
-          "recent_ppg": 10.8,
+          "recent_ppg": 12.4,
           "recent_games": 3,
           "recent_weeks": [
             14,
             15,
             16
           ],
-          "projected_next_week": 10.3,
-          "trending_adds_48h": 490365,
+          "projected_next_week": 5.8,
+          "trending_adds_48h": 0,
           "for_need": "FLEX",
           "for_need_label": "FLEX (RB/WR/TE)",
-          "fit": "Would compete with your FLEX2 (6.3 PPG value)",
+          "fit": "Would compete with your FLEX2 (6.6 PPG value)",
           "faab_range": {
             "min": 0,
             "max": 0,
@@ -535,10 +535,10 @@
             16
           ],
           "projected_next_week": 7.8,
-          "trending_adds_48h": 72338,
+          "trending_adds_48h": 69788,
           "for_need": "REC_FLEX",
           "for_need_label": "REC_FLEX (WR/TE)",
-          "fit": "Would compete with your REC_FLEX (6.6 PPG value)",
+          "fit": "Would compete with your REC_FLEX (8.3 PPG value)",
           "faab_range": {
             "min": 0,
             "max": 0,
@@ -673,11 +673,11 @@
             "QB"
           ],
           "grade": "OK",
-          "z": -0.07,
+          "z": -0.06,
           "rank": 6,
           "percentile": 55,
-          "roster_value_ppg": 20.7,
-          "league_median_roster_value_ppg": 19.5,
+          "roster_value_ppg": 20.8,
+          "league_median_roster_value_ppg": 19.6,
           "actual_starter_ppg": 16.0,
           "league_median_actual_ppg": 17.2,
           "players": [
@@ -688,14 +688,14 @@
               "position": "QB",
               "nfl_team": "KC",
               "injury_status": null,
-              "value_ppg": 20.7,
+              "value_ppg": 20.8,
               "value_source": "projection",
               "season_ppg": 17.7,
               "games": 15,
-              "league_median_slot_ppg": 19.5
+              "league_median_slot_ppg": 19.6
             }
           ],
-          "reason": "QB (Patrick Mahomes) projects 20.7 PPG vs league median 19.5; QB starters have scored 16.0 per slot per week (median 17.2)"
+          "reason": "QB (Patrick Mahomes) projects 20.8 PPG vs league median 19.6; QB starters have scored 16.0 per slot per week (median 17.2)"
         },
         {
           "group": "RB",
@@ -708,11 +708,11 @@
             "RB2"
           ],
           "grade": "Strength",
-          "z": 1.11,
+          "z": 1.1,
           "rank": 3,
           "percentile": 82,
           "roster_value_ppg": 16.6,
-          "league_median_roster_value_ppg": 13.4,
+          "league_median_roster_value_ppg": 13.5,
           "actual_starter_ppg": 16.5,
           "league_median_actual_ppg": 13.5,
           "players": [
@@ -727,7 +727,7 @@
               "value_source": "projection",
               "season_ppg": 19.3,
               "games": 15,
-              "league_median_slot_ppg": 15.7
+              "league_median_slot_ppg": 16.0
             },
             {
               "slot": "RB2",
@@ -740,10 +740,10 @@
               "value_source": "projection",
               "season_ppg": 12.1,
               "games": 15,
-              "league_median_slot_ppg": 10.9
+              "league_median_slot_ppg": 11.0
             }
           ],
-          "reason": "RB1 (Christian McCaffrey) projects 19.8 PPG vs league median 15.7; RB starters have scored 16.5 per slot per week (median 13.5)"
+          "reason": "RB1 (Christian McCaffrey) projects 19.8 PPG vs league median 16.0; RB starters have scored 16.5 per slot per week (median 13.5)"
         },
         {
           "group": "WR",
@@ -756,11 +756,11 @@
             "WR2"
           ],
           "grade": "Need",
-          "z": -1.1,
+          "z": -1.12,
           "rank": 10,
           "percentile": 18,
           "roster_value_ppg": 10.8,
-          "league_median_roster_value_ppg": 13.1,
+          "league_median_roster_value_ppg": 13.0,
           "actual_starter_ppg": 8.8,
           "league_median_actual_ppg": 11.3,
           "players": [
@@ -771,11 +771,11 @@
               "position": "WR",
               "nfl_team": "CHI",
               "injury_status": null,
-              "value_ppg": 11.3,
+              "value_ppg": 11.4,
               "value_source": "projection",
               "season_ppg": 10.9,
               "games": 15,
-              "league_median_slot_ppg": 14.2
+              "league_median_slot_ppg": 14.1
             },
             {
               "slot": "WR2",
@@ -784,14 +784,14 @@
               "position": "WR",
               "nfl_team": "CLE",
               "injury_status": null,
-              "value_ppg": 10.2,
+              "value_ppg": 10.3,
               "value_source": "projection",
               "season_ppg": 8.4,
               "games": 15,
-              "league_median_slot_ppg": 12.6
+              "league_median_slot_ppg": 12.5
             }
           ],
-          "reason": "WR1 (Luther Burden III) projects 11.3 PPG vs league median 14.2; WR starters have scored 8.8 per slot per week (median 11.3)"
+          "reason": "WR1 (Luther Burden III) projects 11.4 PPG vs league median 14.1; WR starters have scored 8.8 per slot per week (median 11.3)"
         },
         {
           "group": "FLEX",
@@ -807,8 +807,8 @@
           ],
           "grade": "Strength",
           "z": 0.88,
-          "rank": 4,
-          "percentile": 73,
+          "rank": 3,
+          "percentile": 82,
           "roster_value_ppg": 11.2,
           "league_median_roster_value_ppg": 9.1,
           "actual_starter_ppg": 11.0,
@@ -834,7 +834,7 @@
               "position": "WR",
               "nfl_team": "KC",
               "injury_status": null,
-              "value_ppg": 9.7,
+              "value_ppg": 9.8,
               "value_source": "projection",
               "season_ppg": 8.0,
               "games": 13,
@@ -854,10 +854,10 @@
             "REC_FLEX"
           ],
           "grade": "OK",
-          "z": 0.74,
+          "z": 0.68,
           "rank": 2,
           "percentile": 91,
-          "roster_value_ppg": 12.1,
+          "roster_value_ppg": 11.9,
           "league_median_roster_value_ppg": 10.7,
           "actual_starter_ppg": 11.0,
           "league_median_actual_ppg": 9.7,
@@ -869,14 +869,14 @@
               "position": "TE",
               "nfl_team": "ARI",
               "injury_status": "Questionable",
-              "value_ppg": 12.1,
+              "value_ppg": 11.9,
               "value_source": "projection",
               "season_ppg": 12.6,
               "games": 15,
               "league_median_slot_ppg": 10.7
             }
           ],
-          "reason": "REC_FLEX (Trey McBride) projects 12.1 PPG vs league median 10.7; REC_FLEX starters have scored 11.0 per slot per week (median 9.7)"
+          "reason": "REC_FLEX (Trey McBride) projects 11.9 PPG vs league median 10.7; REC_FLEX starters have scored 11.0 per slot per week (median 9.7)"
         },
         {
           "group": "IDP",
@@ -922,9 +922,9 @@
           "positions": [
             "WR"
           ],
-          "z": -1.1,
+          "z": -1.12,
           "rank": 10,
-          "reason": "WR1 (Luther Burden III) projects 11.3 PPG vs league median 14.2; WR starters have scored 8.8 per slot per week (median 11.3)"
+          "reason": "WR1 (Luther Burden III) projects 11.4 PPG vs league median 14.1; WR starters have scored 8.8 per slot per week (median 11.3)"
         },
         {
           "group": "IDP",
@@ -941,15 +941,15 @@
         {
           "group": "RB",
           "label": "RB",
-          "z": 1.11,
+          "z": 1.1,
           "rank": 3,
-          "reason": "RB1 (Christian McCaffrey) projects 19.8 PPG vs league median 15.7; RB starters have scored 16.5 per slot per week (median 13.5)"
+          "reason": "RB1 (Christian McCaffrey) projects 19.8 PPG vs league median 16.0; RB starters have scored 16.5 per slot per week (median 13.5)"
         },
         {
           "group": "FLEX",
           "label": "FLEX (RB/WR/TE)",
           "z": 0.88,
-          "rank": 4,
+          "rank": 3,
           "reason": "FLEX1 (Jonah Coleman) projects 12.7 PPG vs league median 9.7; FLEX starters have scored 11.0 per slot per week (median 9.9)"
         }
       ],
@@ -1028,7 +1028,7 @@
             "position": "TE",
             "nfl_team": "ARI",
             "injury_status": "Questionable",
-            "value_ppg": 12.1,
+            "value_ppg": 11.9,
             "value_source": "projection",
             "season_ppg": 12.6,
             "games": 15
@@ -1051,10 +1051,10 @@
             16
           ],
           "projected_next_week": 4.9,
-          "trending_adds_48h": 751415,
+          "trending_adds_48h": 710752,
           "for_need": "WR",
           "for_need_label": "WR",
-          "fit": "Would compete with your WR2 (10.2 PPG value)",
+          "fit": "Would compete with your WR2 (10.3 PPG value)",
           "faab_range": {
             "min": 0,
             "max": 0,
@@ -1086,23 +1086,23 @@
           }
         },
         {
-          "player_id": "12718",
-          "name": "Konata Mumpfield",
+          "player_id": "13293",
+          "name": "Ja'Kobi Lane",
           "position": "WR",
-          "nfl_team": "LAR",
+          "nfl_team": "BAL",
           "injury_status": null,
-          "recent_ppg": 10.8,
+          "recent_ppg": 9.7,
           "recent_games": 3,
           "recent_weeks": [
             14,
             15,
             16
           ],
-          "projected_next_week": 10.3,
-          "trending_adds_48h": 490365,
+          "projected_next_week": 7.8,
+          "trending_adds_48h": 69788,
           "for_need": "WR",
           "for_need_label": "WR",
-          "fit": "Would compete with your WR2 (10.2 PPG value)",
+          "fit": "Depth for WR",
           "faab_range": {
             "min": 0,
             "max": 0,
@@ -1134,20 +1134,20 @@
           }
         },
         {
-          "player_id": "13293",
-          "name": "Ja'Kobi Lane",
+          "player_id": "8119",
+          "name": "Jahan Dotson",
           "position": "WR",
-          "nfl_team": "BAL",
+          "nfl_team": "ATL",
           "injury_status": null,
-          "recent_ppg": 9.7,
+          "recent_ppg": 9.1,
           "recent_games": 3,
           "recent_weeks": [
             14,
             15,
             16
           ],
-          "projected_next_week": 7.8,
-          "trending_adds_48h": 72338,
+          "projected_next_week": 6.3,
+          "trending_adds_48h": 13386,
           "for_need": "WR",
           "for_need_label": "WR",
           "fit": "Depth for WR",
@@ -1193,16 +1193,16 @@
           "you_could_offer": "Your RB, TE depth is your clearest trade chip, though it is not a listed need of theirs."
         },
         {
-          "for_need": "IDP",
-          "for_need_label": "IDP_FLEX (DL/LB/DB)",
-          "partner_roster_id": 6,
-          "partner_owner": "Juan",
-          "partner_team_name": "Red Cross",
-          "partner_surplus": "IDP",
+          "for_need": "WR",
+          "for_need_label": "WR",
+          "partner_roster_id": 11,
+          "partner_owner": "Brett",
+          "partner_team_name": "Paper Kings",
+          "partner_surplus": "WR",
           "partner_depth_examples": [],
           "fit_strength": "possible",
           "mutual": true,
-          "why": "Juan has a startable backup IDP on the bench and could use TE.",
+          "why": "Brett has a startable backup WR on the bench and could use TE.",
           "you_could_offer": "Your TE depth lines up with a need of theirs."
         }
       ],
@@ -1234,11 +1234,11 @@
             "QB"
           ],
           "grade": "Strength",
-          "z": 2.0,
+          "z": 2.02,
           "rank": 1,
           "percentile": 100,
-          "roster_value_ppg": 25.4,
-          "league_median_roster_value_ppg": 19.5,
+          "roster_value_ppg": 25.5,
+          "league_median_roster_value_ppg": 19.6,
           "actual_starter_ppg": 24.7,
           "league_median_actual_ppg": 17.2,
           "players": [
@@ -1249,14 +1249,14 @@
               "position": "QB",
               "nfl_team": "BUF",
               "injury_status": null,
-              "value_ppg": 25.4,
+              "value_ppg": 25.5,
               "value_source": "projection",
               "season_ppg": 24.6,
               "games": 15,
-              "league_median_slot_ppg": 19.5
+              "league_median_slot_ppg": 19.6
             }
           ],
-          "reason": "QB (Josh Allen) projects 25.4 PPG vs league median 19.5; QB starters have scored 24.7 per slot per week (median 17.2)"
+          "reason": "QB (Josh Allen) projects 25.5 PPG vs league median 19.6; QB starters have scored 24.7 per slot per week (median 17.2)"
         },
         {
           "group": "RB",
@@ -1273,7 +1273,7 @@
           "rank": 12,
           "percentile": 0,
           "roster_value_ppg": 7.6,
-          "league_median_roster_value_ppg": 13.4,
+          "league_median_roster_value_ppg": 13.5,
           "actual_starter_ppg": 10.1,
           "league_median_actual_ppg": 13.5,
           "players": [
@@ -1288,7 +1288,7 @@
               "value_source": "projection",
               "season_ppg": 11.4,
               "games": 15,
-              "league_median_slot_ppg": 15.7
+              "league_median_slot_ppg": 16.0
             },
             {
               "slot": "RB2",
@@ -1301,10 +1301,10 @@
               "value_source": "projection",
               "season_ppg": 6.6,
               "games": 13,
-              "league_median_slot_ppg": 10.9
+              "league_median_slot_ppg": 11.0
             }
           ],
-          "reason": "RB1 (Jaylen Warren) projects 10.0 PPG vs league median 15.7; RB starters have scored 10.1 per slot per week (median 13.5)"
+          "reason": "RB1 (Jaylen Warren) projects 10.0 PPG vs league median 16.0; RB starters have scored 10.1 per slot per week (median 13.5)"
         },
         {
           "group": "WR",
@@ -1320,8 +1320,8 @@
           "z": 1.05,
           "rank": 3,
           "percentile": 82,
-          "roster_value_ppg": 15.0,
-          "league_median_roster_value_ppg": 13.1,
+          "roster_value_ppg": 14.9,
+          "league_median_roster_value_ppg": 13.0,
           "actual_starter_ppg": 14.2,
           "league_median_actual_ppg": 11.3,
           "players": [
@@ -1332,11 +1332,11 @@
               "position": "WR",
               "nfl_team": "DAL",
               "injury_status": "Questionable",
-              "value_ppg": 16.8,
+              "value_ppg": 16.7,
               "value_source": "projection",
               "season_ppg": 17.1,
               "games": 15,
-              "league_median_slot_ppg": 14.2
+              "league_median_slot_ppg": 14.1
             },
             {
               "slot": "WR2",
@@ -1345,14 +1345,14 @@
               "position": "WR",
               "nfl_team": "DAL",
               "injury_status": null,
-              "value_ppg": 13.2,
+              "value_ppg": 13.1,
               "value_source": "projection",
               "season_ppg": 13.9,
               "games": 14,
-              "league_median_slot_ppg": 12.6
+              "league_median_slot_ppg": 12.5
             }
           ],
-          "reason": "WR1 (CeeDee Lamb) projects 16.8 PPG vs league median 14.2; WR starters have scored 14.2 per slot per week (median 11.3)"
+          "reason": "WR1 (CeeDee Lamb) projects 16.7 PPG vs league median 14.1; WR starters have scored 14.2 per slot per week (median 11.3)"
         },
         {
           "group": "FLEX",
@@ -1382,7 +1382,7 @@
               "position": "TE",
               "nfl_team": "DET",
               "injury_status": null,
-              "value_ppg": 8.2,
+              "value_ppg": 8.3,
               "value_source": "projection",
               "season_ppg": 7.6,
               "games": 15,
@@ -1402,7 +1402,7 @@
               "league_median_slot_ppg": 8.4
             }
           ],
-          "reason": "FLEX1 (Sam LaPorta) projects 8.2 PPG vs league median 9.7; FLEX starters have scored 9.7 per slot per week (median 9.9)"
+          "reason": "FLEX1 (Sam LaPorta) projects 8.3 PPG vs league median 9.7; FLEX starters have scored 9.7 per slot per week (median 9.9)"
         },
         {
           "group": "REC_FLEX",
@@ -1451,7 +1451,7 @@
             "IDP_FLEX"
           ],
           "grade": "Need",
-          "z": -1.21,
+          "z": -1.23,
           "rank": 12,
           "percentile": 0,
           "roster_value_ppg": 7.7,
@@ -1485,7 +1485,7 @@
           ],
           "z": -1.58,
           "rank": 12,
-          "reason": "RB1 (Jaylen Warren) projects 10.0 PPG vs league median 15.7; RB starters have scored 10.1 per slot per week (median 13.5)"
+          "reason": "RB1 (Jaylen Warren) projects 10.0 PPG vs league median 16.0; RB starters have scored 10.1 per slot per week (median 13.5)"
         },
         {
           "group": "IDP",
@@ -1493,7 +1493,7 @@
           "positions": [
             "IDP"
           ],
-          "z": -1.21,
+          "z": -1.23,
           "rank": 12,
           "reason": "IDP_FLEX (Dallas Turner) projects 7.7 PPG vs league median 8.1; IDP_FLEX starters have scored 6.1 per slot per week (median 8.5)"
         }
@@ -1502,16 +1502,16 @@
         {
           "group": "QB",
           "label": "QB",
-          "z": 2.0,
+          "z": 2.02,
           "rank": 1,
-          "reason": "QB (Josh Allen) projects 25.4 PPG vs league median 19.5; QB starters have scored 24.7 per slot per week (median 17.2)"
+          "reason": "QB (Josh Allen) projects 25.5 PPG vs league median 19.6; QB starters have scored 24.7 per slot per week (median 17.2)"
         },
         {
           "group": "WR",
           "label": "WR",
           "z": 1.05,
           "rank": 3,
-          "reason": "WR1 (CeeDee Lamb) projects 16.8 PPG vs league median 14.2; WR starters have scored 14.2 per slot per week (median 11.3)"
+          "reason": "WR1 (CeeDee Lamb) projects 16.7 PPG vs league median 14.1; WR starters have scored 14.2 per slot per week (median 11.3)"
         }
       ],
       "surplus": [
@@ -1565,7 +1565,7 @@
             "position": "WR",
             "nfl_team": "DAL",
             "injury_status": "Questionable",
-            "value_ppg": 16.8,
+            "value_ppg": 16.7,
             "value_source": "projection",
             "season_ppg": 17.1,
             "games": 15
@@ -1636,7 +1636,7 @@
             16
           ],
           "projected_next_week": 2.2,
-          "trending_adds_48h": 317737,
+          "trending_adds_48h": 249809,
           "for_need": "RB",
           "for_need_label": "RB",
           "fit": "Depth for RB",
@@ -1683,7 +1683,7 @@
             15,
             16
           ],
-          "projected_next_week": 1.0,
+          "projected_next_week": 0.9,
           "trending_adds_48h": 0,
           "for_need": "RB",
           "for_need_label": "RB",
@@ -1774,11 +1774,11 @@
             "QB"
           ],
           "grade": "OK",
-          "z": -0.58,
-          "rank": 9,
-          "percentile": 27,
-          "roster_value_ppg": 17.1,
-          "league_median_roster_value_ppg": 19.5,
+          "z": -0.55,
+          "rank": 8,
+          "percentile": 36,
+          "roster_value_ppg": 17.3,
+          "league_median_roster_value_ppg": 19.6,
           "actual_starter_ppg": 17.3,
           "league_median_actual_ppg": 17.2,
           "players": [
@@ -1789,14 +1789,14 @@
               "position": "QB",
               "nfl_team": "DET",
               "injury_status": null,
-              "value_ppg": 17.1,
+              "value_ppg": 17.3,
               "value_source": "projection",
               "season_ppg": 18.0,
               "games": 15,
-              "league_median_slot_ppg": 19.5
+              "league_median_slot_ppg": 19.6
             }
           ],
-          "reason": "QB (Jared Goff) projects 17.1 PPG vs league median 19.5; QB starters have scored 17.3 per slot per week (median 17.2)"
+          "reason": "QB (Jared Goff) projects 17.3 PPG vs league median 19.6; QB starters have scored 17.3 per slot per week (median 17.2)"
         },
         {
           "group": "RB",
@@ -1809,11 +1809,11 @@
             "RB2"
           ],
           "grade": "OK",
-          "z": 0.61,
+          "z": 0.6,
           "rank": 5,
           "percentile": 64,
           "roster_value_ppg": 15.6,
-          "league_median_roster_value_ppg": 13.4,
+          "league_median_roster_value_ppg": 13.5,
           "actual_starter_ppg": 14.4,
           "league_median_actual_ppg": 13.5,
           "players": [
@@ -1828,7 +1828,7 @@
               "value_source": "projection",
               "season_ppg": 5.0,
               "games": 13,
-              "league_median_slot_ppg": 15.7
+              "league_median_slot_ppg": 16.0
             },
             {
               "slot": "RB2",
@@ -1841,10 +1841,10 @@
               "value_source": "projection",
               "season_ppg": 15.5,
               "games": 14,
-              "league_median_slot_ppg": 10.9
+              "league_median_slot_ppg": 11.0
             }
           ],
-          "reason": "RB1 (Sean Tucker) projects 16.0 PPG vs league median 15.7; RB starters have scored 14.4 per slot per week (median 13.5)"
+          "reason": "RB1 (Sean Tucker) projects 16.0 PPG vs league median 16.0; RB starters have scored 14.4 per slot per week (median 13.5)"
         },
         {
           "group": "WR",
@@ -1857,11 +1857,11 @@
             "WR2"
           ],
           "grade": "OK",
-          "z": -0.5,
+          "z": -0.51,
           "rank": 9,
           "percentile": 27,
-          "roster_value_ppg": 12.3,
-          "league_median_roster_value_ppg": 13.1,
+          "roster_value_ppg": 12.4,
+          "league_median_roster_value_ppg": 13.0,
           "actual_starter_ppg": 9.7,
           "league_median_actual_ppg": 11.3,
           "players": [
@@ -1872,11 +1872,11 @@
               "position": "WR",
               "nfl_team": "BUF",
               "injury_status": "Questionable",
-              "value_ppg": 12.6,
+              "value_ppg": 12.7,
               "value_source": "projection",
               "season_ppg": 11.7,
               "games": 13,
-              "league_median_slot_ppg": 14.2
+              "league_median_slot_ppg": 14.1
             },
             {
               "slot": "WR2",
@@ -1889,10 +1889,10 @@
               "value_source": "projection",
               "season_ppg": 11.4,
               "games": 13,
-              "league_median_slot_ppg": 12.6
+              "league_median_slot_ppg": 12.5
             }
           ],
-          "reason": "WR1 (DJ Moore) projects 12.6 PPG vs league median 14.2; WR starters have scored 9.7 per slot per week (median 11.3)"
+          "reason": "WR1 (DJ Moore) projects 12.7 PPG vs league median 14.1; WR starters have scored 9.7 per slot per week (median 11.3)"
         },
         {
           "group": "FLEX",
@@ -1907,10 +1907,10 @@
             "FLEX2"
           ],
           "grade": "Strength",
-          "z": 1.33,
+          "z": 1.39,
           "rank": 1,
           "percentile": 100,
-          "roster_value_ppg": 11.0,
+          "roster_value_ppg": 11.1,
           "league_median_roster_value_ppg": 9.1,
           "actual_starter_ppg": 13.5,
           "league_median_actual_ppg": 9.9,
@@ -1922,7 +1922,7 @@
               "position": "RB",
               "nfl_team": "IND",
               "injury_status": null,
-              "value_ppg": 12.1,
+              "value_ppg": 12.2,
               "value_source": "projection",
               "season_ppg": 15.3,
               "games": 15,
@@ -1930,19 +1930,19 @@
             },
             {
               "slot": "FLEX2",
-              "player_id": "8134",
-              "name": "Khalil Shakir",
+              "player_id": "2449",
+              "name": "Stefon Diggs",
               "position": "WR",
-              "nfl_team": "BUF",
-              "injury_status": null,
-              "value_ppg": 9.8,
+              "nfl_team": "WAS",
+              "injury_status": "Questionable",
+              "value_ppg": 10.1,
               "value_source": "projection",
-              "season_ppg": 10.8,
-              "games": 15,
+              "season_ppg": 9.4,
+              "games": 14,
               "league_median_slot_ppg": 8.4
             }
           ],
-          "reason": "FLEX1 (Jonathan Taylor) projects 12.1 PPG vs league median 9.7; FLEX starters have scored 13.5 per slot per week (median 9.9)"
+          "reason": "FLEX1 (Jonathan Taylor) projects 12.2 PPG vs league median 9.7; FLEX starters have scored 13.5 per slot per week (median 9.9)"
         },
         {
           "group": "REC_FLEX",
@@ -1955,29 +1955,29 @@
             "REC_FLEX"
           ],
           "grade": "OK",
-          "z": 0.61,
+          "z": 0.55,
           "rank": 3,
           "percentile": 82,
-          "roster_value_ppg": 10.1,
+          "roster_value_ppg": 10.0,
           "league_median_roster_value_ppg": 10.7,
           "actual_starter_ppg": 12.3,
           "league_median_actual_ppg": 9.7,
           "players": [
             {
               "slot": "REC_FLEX",
-              "player_id": "2449",
-              "name": "Stefon Diggs",
+              "player_id": "8134",
+              "name": "Khalil Shakir",
               "position": "WR",
-              "nfl_team": "WAS",
-              "injury_status": "Questionable",
-              "value_ppg": 10.1,
+              "nfl_team": "BUF",
+              "injury_status": null,
+              "value_ppg": 10.0,
               "value_source": "projection",
-              "season_ppg": 9.4,
-              "games": 14,
+              "season_ppg": 10.8,
+              "games": 15,
               "league_median_slot_ppg": 10.7
             }
           ],
-          "reason": "REC_FLEX (Stefon Diggs) projects 10.1 PPG vs league median 10.7; REC_FLEX starters have scored 12.3 per slot per week (median 9.7)"
+          "reason": "REC_FLEX (Khalil Shakir) projects 10.0 PPG vs league median 10.7; REC_FLEX starters have scored 12.3 per slot per week (median 9.7)"
         },
         {
           "group": "IDP",
@@ -1991,7 +1991,7 @@
             "IDP_FLEX"
           ],
           "grade": "OK",
-          "z": -0.25,
+          "z": -0.24,
           "rank": 8,
           "percentile": 36,
           "roster_value_ppg": 7.7,
@@ -2021,9 +2021,9 @@
         {
           "group": "FLEX",
           "label": "FLEX (RB/WR/TE)",
-          "z": 1.33,
+          "z": 1.39,
           "rank": 1,
-          "reason": "FLEX1 (Jonathan Taylor) projects 12.1 PPG vs league median 9.7; FLEX starters have scored 13.5 per slot per week (median 9.9)"
+          "reason": "FLEX1 (Jonathan Taylor) projects 12.2 PPG vs league median 9.7; FLEX starters have scored 13.5 per slot per week (median 9.9)"
         }
       ],
       "surplus": [
@@ -2093,7 +2093,7 @@
             "position": "WR",
             "nfl_team": "BUF",
             "injury_status": "Questionable",
-            "value_ppg": 12.6,
+            "value_ppg": 12.7,
             "value_source": "projection",
             "season_ppg": 11.7,
             "games": 13
@@ -2131,11 +2131,11 @@
             15,
             16
           ],
-          "projected_next_week": 16.9,
-          "trending_adds_48h": 659576,
+          "projected_next_week": 16.8,
+          "trending_adds_48h": 564208,
           "for_need": "QB",
           "for_need_label": "QB",
-          "fit": "Would compete with your QB (17.1 PPG value)",
+          "fit": "Would compete with your QB (17.3 PPG value)",
           "faab_range": {
             "min": 0,
             "max": 0,
@@ -2156,7 +2156,7 @@
             16
           ],
           "projected_next_week": 4.9,
-          "trending_adds_48h": 751415,
+          "trending_adds_48h": 710752,
           "for_need": "WR",
           "for_need_label": "WR",
           "fit": "Depth for WR",
@@ -2179,11 +2179,11 @@
             15,
             16
           ],
-          "projected_next_week": 15.0,
+          "projected_next_week": 14.9,
           "trending_adds_48h": 0,
           "for_need": "QB",
           "for_need_label": "QB",
-          "fit": "Would compete with your QB (17.1 PPG value)",
+          "fit": "Would compete with your QB (17.3 PPG value)",
           "faab_range": {
             "min": 0,
             "max": 0,
@@ -2191,20 +2191,20 @@
           }
         },
         {
-          "player_id": "12718",
-          "name": "Konata Mumpfield",
+          "player_id": "13293",
+          "name": "Ja'Kobi Lane",
           "position": "WR",
-          "nfl_team": "LAR",
+          "nfl_team": "BAL",
           "injury_status": null,
-          "recent_ppg": 10.8,
+          "recent_ppg": 9.7,
           "recent_games": 3,
           "recent_weeks": [
             14,
             15,
             16
           ],
-          "projected_next_week": 10.3,
-          "trending_adds_48h": 490365,
+          "projected_next_week": 7.8,
+          "trending_adds_48h": 69788,
           "for_need": "WR",
           "for_need_label": "WR",
           "fit": "Depth for WR",
@@ -2231,7 +2231,7 @@
           "trending_adds_48h": 0,
           "for_need": "QB",
           "for_need_label": "QB",
-          "fit": "Would compete with your QB (17.1 PPG value)",
+          "fit": "Would compete with your QB (17.3 PPG value)",
           "faab_range": {
             "min": 0,
             "max": 0,
@@ -2269,11 +2269,11 @@
             "QB"
           ],
           "grade": "OK",
-          "z": -0.56,
-          "rank": 8,
-          "percentile": 36,
+          "z": -0.57,
+          "rank": 9,
+          "percentile": 27,
           "roster_value_ppg": 17.3,
-          "league_median_roster_value_ppg": 19.5,
+          "league_median_roster_value_ppg": 19.6,
           "actual_starter_ppg": 17.1,
           "league_median_actual_ppg": 17.2,
           "players": [
@@ -2288,10 +2288,10 @@
               "value_source": "projection",
               "season_ppg": 17.5,
               "games": 16,
-              "league_median_slot_ppg": 19.5
+              "league_median_slot_ppg": 19.6
             }
           ],
-          "reason": "QB (Kirk Cousins) projects 17.3 PPG vs league median 19.5; QB starters have scored 17.1 per slot per week (median 17.2)"
+          "reason": "QB (Kirk Cousins) projects 17.3 PPG vs league median 19.6; QB starters have scored 17.1 per slot per week (median 17.2)"
         },
         {
           "group": "RB",
@@ -2308,7 +2308,7 @@
           "rank": 7,
           "percentile": 45,
           "roster_value_ppg": 12.6,
-          "league_median_roster_value_ppg": 13.4,
+          "league_median_roster_value_ppg": 13.5,
           "actual_starter_ppg": 13.8,
           "league_median_actual_ppg": 13.5,
           "players": [
@@ -2323,7 +2323,7 @@
               "value_source": "projection",
               "season_ppg": 15.3,
               "games": 15,
-              "league_median_slot_ppg": 15.7
+              "league_median_slot_ppg": 16.0
             },
             {
               "slot": "RB2",
@@ -2336,10 +2336,10 @@
               "value_source": "projection",
               "season_ppg": 14.6,
               "games": 15,
-              "league_median_slot_ppg": 10.9
+              "league_median_slot_ppg": 11.0
             }
           ],
-          "reason": "RB1 (Javonte Williams) projects 13.2 PPG vs league median 15.7; RB starters have scored 13.8 per slot per week (median 13.5)"
+          "reason": "RB1 (Javonte Williams) projects 13.2 PPG vs league median 16.0; RB starters have scored 13.8 per slot per week (median 13.5)"
         },
         {
           "group": "WR",
@@ -2352,11 +2352,11 @@
             "WR2"
           ],
           "grade": "Strength",
-          "z": 1.17,
+          "z": 1.16,
           "rank": 2,
           "percentile": 91,
-          "roster_value_ppg": 15.1,
-          "league_median_roster_value_ppg": 13.1,
+          "roster_value_ppg": 15.0,
+          "league_median_roster_value_ppg": 13.0,
           "actual_starter_ppg": 14.6,
           "league_median_actual_ppg": 11.3,
           "players": [
@@ -2367,11 +2367,11 @@
               "position": "WR",
               "nfl_team": "CIN",
               "injury_status": null,
-              "value_ppg": 16.3,
+              "value_ppg": 16.1,
               "value_source": "projection",
               "season_ppg": 16.3,
               "games": 15,
-              "league_median_slot_ppg": 14.2
+              "league_median_slot_ppg": 14.1
             },
             {
               "slot": "WR2",
@@ -2384,10 +2384,10 @@
               "value_source": "projection",
               "season_ppg": 11.2,
               "games": 11,
-              "league_median_slot_ppg": 12.6
+              "league_median_slot_ppg": 12.5
             }
           ],
-          "reason": "WR1 (Ja'Marr Chase) projects 16.3 PPG vs league median 14.2; WR starters have scored 14.6 per slot per week (median 11.3)"
+          "reason": "WR1 (Ja'Marr Chase) projects 16.1 PPG vs league median 14.1; WR starters have scored 14.6 per slot per week (median 11.3)"
         },
         {
           "group": "FLEX",
@@ -2402,7 +2402,7 @@
             "FLEX2"
           ],
           "grade": "Strength",
-          "z": 1.14,
+          "z": 1.13,
           "rank": 2,
           "percentile": 91,
           "roster_value_ppg": 12.3,
@@ -2523,16 +2523,9 @@
         {
           "group": "WR",
           "label": "WR",
-          "z": 1.17,
+          "z": 1.16,
           "rank": 2,
-          "reason": "WR1 (Ja'Marr Chase) projects 16.3 PPG vs league median 14.2; WR starters have scored 14.6 per slot per week (median 11.3)"
-        },
-        {
-          "group": "FLEX",
-          "label": "FLEX (RB/WR/TE)",
-          "z": 1.14,
-          "rank": 2,
-          "reason": "FLEX2 (Pat Bryant) projects 12.1 PPG vs league median 8.4; FLEX starters have scored 10.2 per slot per week (median 9.9)"
+          "reason": "WR1 (Ja'Marr Chase) projects 16.1 PPG vs league median 14.1; WR starters have scored 14.6 per slot per week (median 11.3)"
         },
         {
           "group": "REC_FLEX",
@@ -2540,6 +2533,13 @@
           "z": 1.14,
           "rank": 1,
           "reason": "REC_FLEX (Carnell Tate) projects 13.0 PPG vs league median 10.7; REC_FLEX starters have scored 12.0 per slot per week (median 9.7)"
+        },
+        {
+          "group": "FLEX",
+          "label": "FLEX (RB/WR/TE)",
+          "z": 1.13,
+          "rank": 2,
+          "reason": "FLEX2 (Pat Bryant) projects 12.1 PPG vs league median 8.4; FLEX starters have scored 10.2 per slot per week (median 9.9)"
         }
       ],
       "surplus": [
@@ -2601,7 +2601,7 @@
             "position": "WR",
             "nfl_team": "PHI",
             "injury_status": "Questionable",
-            "value_ppg": 11.3,
+            "value_ppg": 11.2,
             "value_source": "projection",
             "season_ppg": 14.0,
             "games": 10
@@ -2660,8 +2660,8 @@
             15,
             16
           ],
-          "projected_next_week": 16.9,
-          "trending_adds_48h": 659576,
+          "projected_next_week": 16.8,
+          "trending_adds_48h": 564208,
           "for_need": "QB",
           "for_need_label": "QB",
           "fit": "Would compete with your QB (17.3 PPG value)",
@@ -2708,7 +2708,7 @@
             15,
             16
           ],
-          "projected_next_week": 15.0,
+          "projected_next_week": 14.9,
           "trending_adds_48h": 0,
           "for_need": "QB",
           "for_need_label": "QB",
@@ -2733,7 +2733,7 @@
             16
           ],
           "projected_next_week": 2.2,
-          "trending_adds_48h": 317737,
+          "trending_adds_48h": 249809,
           "for_need": "RB",
           "for_need_label": "RB",
           "fit": "Depth for RB",
@@ -2786,7 +2786,7 @@
         "spent": 100,
         "remaining": 0
       },
-      "summary": "Top need: WR",
+      "summary": "Top need: REC_FLEX (WR/TE)",
       "slots": [
         {
           "group": "QB",
@@ -2801,8 +2801,8 @@
           "z": -1.19,
           "rank": 11,
           "percentile": 9,
-          "roster_value_ppg": 15.0,
-          "league_median_roster_value_ppg": 19.5,
+          "roster_value_ppg": 15.1,
+          "league_median_roster_value_ppg": 19.6,
           "actual_starter_ppg": 15.7,
           "league_median_actual_ppg": 17.2,
           "players": [
@@ -2813,14 +2813,14 @@
               "position": "QB",
               "nfl_team": "LAC",
               "injury_status": null,
-              "value_ppg": 15.0,
+              "value_ppg": 15.1,
               "value_source": "projection",
               "season_ppg": 15.4,
               "games": 14,
-              "league_median_slot_ppg": 19.5
+              "league_median_slot_ppg": 19.6
             }
           ],
-          "reason": "QB (Justin Herbert) projects 15.0 PPG vs league median 19.5; QB starters have scored 15.7 per slot per week (median 17.2)"
+          "reason": "QB (Justin Herbert) projects 15.1 PPG vs league median 19.6; QB starters have scored 15.7 per slot per week (median 17.2)"
         },
         {
           "group": "RB",
@@ -2833,11 +2833,11 @@
             "RB2"
           ],
           "grade": "OK",
-          "z": -0.46,
+          "z": -0.42,
           "rank": 8,
           "percentile": 36,
-          "roster_value_ppg": 12.5,
-          "league_median_roster_value_ppg": 13.4,
+          "roster_value_ppg": 12.8,
+          "league_median_roster_value_ppg": 13.5,
           "actual_starter_ppg": 11.1,
           "league_median_actual_ppg": 13.5,
           "players": [
@@ -2848,11 +2848,11 @@
               "position": "RB",
               "nfl_team": "LAR",
               "injury_status": null,
-              "value_ppg": 15.4,
+              "value_ppg": 16.0,
               "value_source": "projection",
               "season_ppg": 13.1,
               "games": 15,
-              "league_median_slot_ppg": 15.7
+              "league_median_slot_ppg": 16.0
             },
             {
               "slot": "RB2",
@@ -2865,10 +2865,10 @@
               "value_source": "projection",
               "season_ppg": 9.3,
               "games": 10,
-              "league_median_slot_ppg": 10.9
+              "league_median_slot_ppg": 11.0
             }
           ],
-          "reason": "RB2 (Travis Etienne Jr.) projects 9.5 PPG vs league median 10.9; RB starters have scored 11.1 per slot per week (median 13.5)"
+          "reason": "RB2 (Travis Etienne Jr.) projects 9.5 PPG vs league median 11.0; RB starters have scored 11.1 per slot per week (median 13.5)"
         },
         {
           "group": "WR",
@@ -2881,11 +2881,11 @@
             "WR2"
           ],
           "grade": "Need",
-          "z": -1.36,
+          "z": -1.39,
           "rank": 11,
           "percentile": 9,
           "roster_value_ppg": 10.4,
-          "league_median_roster_value_ppg": 13.1,
+          "league_median_roster_value_ppg": 13.0,
           "actual_starter_ppg": 7.9,
           "league_median_actual_ppg": 11.3,
           "players": [
@@ -2896,11 +2896,11 @@
               "position": "WR",
               "nfl_team": "CHI",
               "injury_status": null,
-              "value_ppg": 11.7,
+              "value_ppg": 11.8,
               "value_source": "projection",
               "season_ppg": 10.8,
               "games": 15,
-              "league_median_slot_ppg": 14.2
+              "league_median_slot_ppg": 14.1
             },
             {
               "slot": "WR2",
@@ -2913,10 +2913,10 @@
               "value_source": "projection",
               "season_ppg": 8.9,
               "games": 15,
-              "league_median_slot_ppg": 12.6
+              "league_median_slot_ppg": 12.5
             }
           ],
-          "reason": "WR2 (Jakobi Meyers) projects 9.0 PPG vs league median 12.6; WR starters have scored 7.9 per slot per week (median 11.3)"
+          "reason": "WR2 (Jakobi Meyers) projects 9.0 PPG vs league median 12.5; WR starters have scored 7.9 per slot per week (median 11.3)"
         },
         {
           "group": "FLEX",
@@ -2932,8 +2932,8 @@
           ],
           "grade": "OK",
           "z": -0.41,
-          "rank": 9,
-          "percentile": 27,
+          "rank": 8,
+          "percentile": 36,
           "roster_value_ppg": 8.7,
           "league_median_roster_value_ppg": 9.1,
           "actual_starter_ppg": 9.5,
@@ -2946,7 +2946,7 @@
               "position": "RB",
               "nfl_team": "CLE",
               "injury_status": null,
-              "value_ppg": 9.0,
+              "value_ppg": 9.1,
               "value_source": "projection",
               "season_ppg": 9.8,
               "games": 12,
@@ -2966,7 +2966,7 @@
               "league_median_slot_ppg": 8.4
             }
           ],
-          "reason": "FLEX1 (Quinshon Judkins) projects 9.0 PPG vs league median 9.7; FLEX starters have scored 9.5 per slot per week (median 9.9)"
+          "reason": "FLEX1 (Quinshon Judkins) projects 9.1 PPG vs league median 9.7; FLEX starters have scored 9.5 per slot per week (median 9.9)"
         },
         {
           "group": "REC_FLEX",
@@ -2979,7 +2979,7 @@
             "REC_FLEX"
           ],
           "grade": "Need",
-          "z": -1.31,
+          "z": -1.41,
           "rank": 12,
           "percentile": 0,
           "roster_value_ppg": 3.1,
@@ -3015,10 +3015,10 @@
             "IDP_FLEX"
           ],
           "grade": "OK",
-          "z": -0.3,
+          "z": -0.29,
           "rank": 9,
           "percentile": 27,
-          "roster_value_ppg": 8.1,
+          "roster_value_ppg": 8.2,
           "league_median_roster_value_ppg": 8.1,
           "actual_starter_ppg": 7.9,
           "league_median_actual_ppg": 8.5,
@@ -3030,27 +3030,17 @@
               "position": "DL",
               "nfl_team": "BUF",
               "injury_status": "Questionable",
-              "value_ppg": 8.1,
+              "value_ppg": 8.2,
               "value_source": "projection",
               "season_ppg": 11.0,
               "games": 13,
               "league_median_slot_ppg": 8.1
             }
           ],
-          "reason": "IDP_FLEX (Greg Rousseau) projects 8.1 PPG vs league median 8.1; IDP_FLEX starters have scored 7.9 per slot per week (median 8.5)"
+          "reason": "IDP_FLEX (Greg Rousseau) projects 8.2 PPG vs league median 8.1; IDP_FLEX starters have scored 7.9 per slot per week (median 8.5)"
         }
       ],
       "needs": [
-        {
-          "group": "WR",
-          "label": "WR",
-          "positions": [
-            "WR"
-          ],
-          "z": -1.36,
-          "rank": 11,
-          "reason": "WR2 (Jakobi Meyers) projects 9.0 PPG vs league median 12.6; WR starters have scored 7.9 per slot per week (median 11.3)"
-        },
         {
           "group": "REC_FLEX",
           "label": "REC_FLEX (WR/TE)",
@@ -3058,9 +3048,19 @@
             "WR",
             "TE"
           ],
-          "z": -1.31,
+          "z": -1.41,
           "rank": 12,
           "reason": "REC_FLEX (Brian Thomas Jr.) projects 3.1 PPG vs league median 10.7; REC_FLEX starters have scored 10.1 per slot per week (median 9.7)"
+        },
+        {
+          "group": "WR",
+          "label": "WR",
+          "positions": [
+            "WR"
+          ],
+          "z": -1.39,
+          "rank": 11,
+          "reason": "WR2 (Jakobi Meyers) projects 9.0 PPG vs league median 12.5; WR starters have scored 7.9 per slot per week (median 11.3)"
         },
         {
           "group": "QB",
@@ -3070,7 +3070,7 @@
           ],
           "z": -1.19,
           "rank": 11,
-          "reason": "QB (Justin Herbert) projects 15.0 PPG vs league median 19.5; QB starters have scored 15.7 per slot per week (median 17.2)"
+          "reason": "QB (Justin Herbert) projects 15.1 PPG vs league median 19.6; QB starters have scored 15.7 per slot per week (median 17.2)"
         }
       ],
       "strengths": [],
@@ -3131,7 +3131,7 @@
             "position": "DL",
             "nfl_team": "BUF",
             "injury_status": "Questionable",
-            "value_ppg": 8.1,
+            "value_ppg": 8.2,
             "value_source": "projection",
             "season_ppg": 11.0,
             "games": 13
@@ -3181,58 +3181,10 @@
             16
           ],
           "projected_next_week": 4.9,
-          "trending_adds_48h": 751415,
-          "for_need": "WR",
-          "for_need_label": "WR",
-          "fit": "Would compete with your WR2 (9.0 PPG value)",
-          "faab_range": {
-            "min": 0,
-            "max": 0,
-            "text": "$0 (no FAAB left; $0 bids are valid)"
-          }
-        },
-        {
-          "player_id": "12718",
-          "name": "Konata Mumpfield",
-          "position": "WR",
-          "nfl_team": "LAR",
-          "injury_status": null,
-          "recent_ppg": 10.8,
-          "recent_games": 3,
-          "recent_weeks": [
-            14,
-            15,
-            16
-          ],
-          "projected_next_week": 10.3,
-          "trending_adds_48h": 490365,
+          "trending_adds_48h": 710752,
           "for_need": "REC_FLEX",
           "for_need_label": "REC_FLEX (WR/TE)",
           "fit": "Would compete with your REC_FLEX (3.1 PPG value)",
-          "faab_range": {
-            "min": 0,
-            "max": 0,
-            "text": "$0 (no FAAB left; $0 bids are valid)"
-          }
-        },
-        {
-          "player_id": "11562",
-          "name": "Spencer Rattler",
-          "position": "QB",
-          "nfl_team": "NO",
-          "injury_status": null,
-          "recent_ppg": 23.9,
-          "recent_games": 3,
-          "recent_weeks": [
-            14,
-            15,
-            16
-          ],
-          "projected_next_week": 16.9,
-          "trending_adds_48h": 659576,
-          "for_need": "QB",
-          "for_need_label": "QB",
-          "fit": "Would compete with your QB (15.0 PPG value)",
           "faab_range": {
             "min": 0,
             "max": 0,
@@ -3253,7 +3205,7 @@
             16
           ],
           "projected_next_week": 7.8,
-          "trending_adds_48h": 72338,
+          "trending_adds_48h": 69788,
           "for_need": "WR",
           "for_need_label": "WR",
           "fit": "Would compete with your WR2 (9.0 PPG value)",
@@ -3264,23 +3216,71 @@
           }
         },
         {
-          "player_id": "7002",
-          "name": "Juwan Johnson",
-          "position": "TE",
+          "player_id": "11562",
+          "name": "Spencer Rattler",
+          "position": "QB",
           "nfl_team": "NO",
           "injury_status": null,
-          "recent_ppg": 9.7,
+          "recent_ppg": 23.9,
           "recent_games": 3,
           "recent_weeks": [
             14,
             15,
             16
           ],
-          "projected_next_week": 6.5,
-          "trending_adds_48h": 49294,
+          "projected_next_week": 16.8,
+          "trending_adds_48h": 564208,
+          "for_need": "QB",
+          "for_need_label": "QB",
+          "fit": "Would compete with your QB (15.1 PPG value)",
+          "faab_range": {
+            "min": 0,
+            "max": 0,
+            "text": "$0 (no FAAB left; $0 bids are valid)"
+          }
+        },
+        {
+          "player_id": "7694",
+          "name": "Tommy Tremble",
+          "position": "TE",
+          "nfl_team": "CAR",
+          "injury_status": null,
+          "recent_ppg": 12.4,
+          "recent_games": 3,
+          "recent_weeks": [
+            14,
+            15,
+            16
+          ],
+          "projected_next_week": 5.8,
+          "trending_adds_48h": 0,
           "for_need": "REC_FLEX",
           "for_need_label": "REC_FLEX (WR/TE)",
           "fit": "Would compete with your REC_FLEX (3.1 PPG value)",
+          "faab_range": {
+            "min": 0,
+            "max": 0,
+            "text": "$0 (no FAAB left; $0 bids are valid)"
+          }
+        },
+        {
+          "player_id": "8119",
+          "name": "Jahan Dotson",
+          "position": "WR",
+          "nfl_team": "ATL",
+          "injury_status": null,
+          "recent_ppg": 9.1,
+          "recent_games": 3,
+          "recent_weeks": [
+            14,
+            15,
+            16
+          ],
+          "projected_next_week": 6.3,
+          "trending_adds_48h": 13386,
+          "for_need": "WR",
+          "for_need_label": "WR",
+          "fit": "Would compete with your WR2 (9.0 PPG value)",
           "faab_range": {
             "min": 0,
             "max": 0,
@@ -3290,22 +3290,6 @@
       ],
       "fa_note": null,
       "trade_fits": [
-        {
-          "for_need": "WR",
-          "for_need_label": "WR",
-          "partner_roster_id": 5,
-          "partner_owner": "Doug",
-          "partner_team_name": "9 - 5",
-          "partner_surplus": "WR",
-          "partner_depth_examples": [
-            "DeVonta Smith",
-            "Omar Cooper Jr."
-          ],
-          "fit_strength": "good",
-          "mutual": false,
-          "why": "Doug has extra startable WR depth (2 on the bench).",
-          "you_could_offer": "No clear surplus here; bench IDP depth, future picks or FAAB could help balance a deal."
-        },
         {
           "for_need": "REC_FLEX",
           "for_need_label": "REC_FLEX (WR/TE)",
@@ -3323,19 +3307,34 @@
           "you_could_offer": "No clear surplus here; bench IDP depth, future picks or FAAB could help balance a deal."
         },
         {
-          "for_need": "WR",
-          "for_need_label": "WR",
-          "partner_roster_id": 3,
-          "partner_owner": "Paul",
-          "partner_team_name": "Rudy",
+          "for_need": "REC_FLEX",
+          "for_need_label": "REC_FLEX (WR/TE)",
+          "partner_roster_id": 5,
+          "partner_owner": "Doug",
+          "partner_team_name": "9 - 5",
           "partner_surplus": "WR",
           "partner_depth_examples": [
-            "Emeka Egbuka",
-            "Mack Hollins"
+            "DeVonta Smith",
+            "Omar Cooper Jr."
           ],
           "fit_strength": "good",
           "mutual": false,
-          "why": "Paul has extra startable WR depth (1 on the bench).",
+          "why": "Doug has extra startable WR depth (2 on the bench).",
+          "you_could_offer": "No clear surplus here; bench IDP depth, future picks or FAAB could help balance a deal."
+        },
+        {
+          "for_need": "REC_FLEX",
+          "for_need_label": "REC_FLEX (WR/TE)",
+          "partner_roster_id": 2,
+          "partner_owner": "Matt Z",
+          "partner_team_name": "Rolling With Mahomies",
+          "partner_surplus": "TE",
+          "partner_depth_examples": [
+            "Harold Fannin Jr."
+          ],
+          "fit_strength": "good",
+          "mutual": false,
+          "why": "Matt Z has extra startable TE depth (1 on the bench).",
           "you_could_offer": "No clear surplus here; bench IDP depth, future picks or FAAB could help balance a deal."
         }
       ],
@@ -3367,11 +3366,11 @@
             "QB"
           ],
           "grade": "Need",
-          "z": -1.23,
+          "z": -1.25,
           "rank": 12,
           "percentile": 0,
           "roster_value_ppg": 15.4,
-          "league_median_roster_value_ppg": 19.5,
+          "league_median_roster_value_ppg": 19.6,
           "actual_starter_ppg": 14.8,
           "league_median_actual_ppg": 17.2,
           "players": [
@@ -3386,10 +3385,10 @@
               "value_source": "projection",
               "season_ppg": 16.5,
               "games": 15,
-              "league_median_slot_ppg": 19.5
+              "league_median_slot_ppg": 19.6
             }
           ],
-          "reason": "QB (Cam Ward) projects 15.4 PPG vs league median 19.5; QB starters have scored 14.8 per slot per week (median 17.2)"
+          "reason": "QB (Cam Ward) projects 15.4 PPG vs league median 19.6; QB starters have scored 14.8 per slot per week (median 17.2)"
         },
         {
           "group": "RB",
@@ -3402,11 +3401,11 @@
             "RB2"
           ],
           "grade": "Need",
-          "z": -0.82,
+          "z": -0.83,
           "rank": 9,
           "percentile": 27,
           "roster_value_ppg": 11.8,
-          "league_median_roster_value_ppg": 13.4,
+          "league_median_roster_value_ppg": 13.5,
           "actual_starter_ppg": 9.5,
           "league_median_actual_ppg": 13.5,
           "players": [
@@ -3421,7 +3420,7 @@
               "value_source": "projection",
               "season_ppg": 12.2,
               "games": 7,
-              "league_median_slot_ppg": 15.7
+              "league_median_slot_ppg": 16.0
             },
             {
               "slot": "RB2",
@@ -3434,10 +3433,10 @@
               "value_source": "projection",
               "season_ppg": 10.8,
               "games": 11,
-              "league_median_slot_ppg": 10.9
+              "league_median_slot_ppg": 11.0
             }
           ],
-          "reason": "RB1 (Josh Jacobs) projects 14.1 PPG vs league median 15.7; RB starters have scored 9.5 per slot per week (median 13.5)"
+          "reason": "RB1 (Josh Jacobs) projects 14.1 PPG vs league median 16.0; RB starters have scored 9.5 per slot per week (median 13.5)"
         },
         {
           "group": "WR",
@@ -3450,11 +3449,11 @@
             "WR2"
           ],
           "grade": "Strength",
-          "z": 1.57,
+          "z": 1.6,
           "rank": 1,
           "percentile": 100,
           "roster_value_ppg": 17.0,
-          "league_median_roster_value_ppg": 13.1,
+          "league_median_roster_value_ppg": 13.0,
           "actual_starter_ppg": 13.9,
           "league_median_actual_ppg": 11.3,
           "players": [
@@ -3465,11 +3464,11 @@
               "position": "WR",
               "nfl_team": "SEA",
               "injury_status": null,
-              "value_ppg": 21.2,
+              "value_ppg": 21.3,
               "value_source": "projection",
               "season_ppg": 21.9,
               "games": 15,
-              "league_median_slot_ppg": 14.2
+              "league_median_slot_ppg": 14.1
             },
             {
               "slot": "WR2",
@@ -3478,14 +3477,14 @@
               "position": "WR",
               "nfl_team": "NYG",
               "injury_status": null,
-              "value_ppg": 12.8,
+              "value_ppg": 12.7,
               "value_source": "projection",
               "season_ppg": 11.5,
               "games": 15,
-              "league_median_slot_ppg": 12.6
+              "league_median_slot_ppg": 12.5
             }
           ],
-          "reason": "WR1 (Jaxon Smith-Njigba) projects 21.2 PPG vs league median 14.2; WR starters have scored 13.9 per slot per week (median 11.3)"
+          "reason": "WR1 (Jaxon Smith-Njigba) projects 21.3 PPG vs league median 14.1; WR starters have scored 13.9 per slot per week (median 11.3)"
         },
         {
           "group": "FLEX",
@@ -3500,7 +3499,7 @@
             "FLEX2"
           ],
           "grade": "OK",
-          "z": -0.39,
+          "z": -0.4,
           "rank": 7,
           "percentile": 45,
           "roster_value_ppg": 8.7,
@@ -3528,14 +3527,14 @@
               "position": "RB",
               "nfl_team": "CLE",
               "injury_status": null,
-              "value_ppg": 7.6,
+              "value_ppg": 7.7,
               "value_source": "projection",
               "season_ppg": 7.2,
               "games": 10,
               "league_median_slot_ppg": 8.4
             }
           ],
-          "reason": "FLEX2 (Dylan Sampson) projects 7.6 PPG vs league median 8.4; FLEX starters have scored 9.6 per slot per week (median 9.9)"
+          "reason": "FLEX2 (Dylan Sampson) projects 7.7 PPG vs league median 8.4; FLEX starters have scored 9.6 per slot per week (median 9.9)"
         },
         {
           "group": "REC_FLEX",
@@ -3548,10 +3547,10 @@
             "REC_FLEX"
           ],
           "grade": "OK",
-          "z": 0.48,
-          "rank": 4,
-          "percentile": 73,
-          "roster_value_ppg": 11.5,
+          "z": 0.43,
+          "rank": 5,
+          "percentile": 64,
+          "roster_value_ppg": 11.4,
           "league_median_roster_value_ppg": 10.7,
           "actual_starter_ppg": 10.4,
           "league_median_actual_ppg": 9.7,
@@ -3563,14 +3562,14 @@
               "position": "TE",
               "nfl_team": "NYG",
               "injury_status": null,
-              "value_ppg": 11.5,
+              "value_ppg": 11.4,
               "value_source": "projection",
               "season_ppg": 12.9,
               "games": 15,
               "league_median_slot_ppg": 10.7
             }
           ],
-          "reason": "REC_FLEX (Isaiah Likely) projects 11.5 PPG vs league median 10.7; REC_FLEX starters have scored 10.4 per slot per week (median 9.7)"
+          "reason": "REC_FLEX (Isaiah Likely) projects 11.4 PPG vs league median 10.7; REC_FLEX starters have scored 10.4 per slot per week (median 9.7)"
         },
         {
           "group": "IDP",
@@ -3584,10 +3583,10 @@
             "IDP_FLEX"
           ],
           "grade": "OK",
-          "z": -0.06,
-          "rank": 7,
-          "percentile": 45,
-          "roster_value_ppg": 7.7,
+          "z": -0.05,
+          "rank": 6,
+          "percentile": 55,
+          "roster_value_ppg": 7.8,
           "league_median_roster_value_ppg": 8.1,
           "actual_starter_ppg": 9.4,
           "league_median_actual_ppg": 8.5,
@@ -3599,14 +3598,14 @@
               "position": "DL",
               "nfl_team": "CHI",
               "injury_status": null,
-              "value_ppg": 7.7,
+              "value_ppg": 7.8,
               "value_source": "projection",
               "season_ppg": 9.7,
               "games": 15,
               "league_median_slot_ppg": 8.1
             }
           ],
-          "reason": "IDP_FLEX (Jeffery Simmons) projects 7.7 PPG vs league median 8.1; IDP_FLEX starters have scored 9.4 per slot per week (median 8.5)"
+          "reason": "IDP_FLEX (Jeffery Simmons) projects 7.8 PPG vs league median 8.1; IDP_FLEX starters have scored 9.4 per slot per week (median 8.5)"
         }
       ],
       "needs": [
@@ -3616,9 +3615,9 @@
           "positions": [
             "QB"
           ],
-          "z": -1.23,
+          "z": -1.25,
           "rank": 12,
-          "reason": "QB (Cam Ward) projects 15.4 PPG vs league median 19.5; QB starters have scored 14.8 per slot per week (median 17.2)"
+          "reason": "QB (Cam Ward) projects 15.4 PPG vs league median 19.6; QB starters have scored 14.8 per slot per week (median 17.2)"
         },
         {
           "group": "RB",
@@ -3626,18 +3625,18 @@
           "positions": [
             "RB"
           ],
-          "z": -0.82,
+          "z": -0.83,
           "rank": 9,
-          "reason": "RB1 (Josh Jacobs) projects 14.1 PPG vs league median 15.7; RB starters have scored 9.5 per slot per week (median 13.5)"
+          "reason": "RB1 (Josh Jacobs) projects 14.1 PPG vs league median 16.0; RB starters have scored 9.5 per slot per week (median 13.5)"
         }
       ],
       "strengths": [
         {
           "group": "WR",
           "label": "WR",
-          "z": 1.57,
+          "z": 1.6,
           "rank": 1,
-          "reason": "WR1 (Jaxon Smith-Njigba) projects 21.2 PPG vs league median 14.2; WR starters have scored 13.9 per slot per week (median 11.3)"
+          "reason": "WR1 (Jaxon Smith-Njigba) projects 21.3 PPG vs league median 14.1; WR starters have scored 13.9 per slot per week (median 11.3)"
         }
       ],
       "surplus": [],
@@ -3692,8 +3691,8 @@
             15,
             16
           ],
-          "projected_next_week": 16.9,
-          "trending_adds_48h": 659576,
+          "projected_next_week": 16.8,
+          "trending_adds_48h": 564208,
           "for_need": "QB",
           "for_need_label": "QB",
           "fit": "Would compete with your QB (15.4 PPG value)",
@@ -3740,7 +3739,7 @@
             15,
             16
           ],
-          "projected_next_week": 15.0,
+          "projected_next_week": 14.9,
           "trending_adds_48h": 0,
           "for_need": "QB",
           "for_need_label": "QB",
@@ -3765,7 +3764,7 @@
             16
           ],
           "projected_next_week": 2.2,
-          "trending_adds_48h": 317737,
+          "trending_adds_48h": 249809,
           "for_need": "RB",
           "for_need_label": "RB",
           "fit": "Depth for RB",
@@ -3878,11 +3877,11 @@
             "QB"
           ],
           "grade": "OK",
-          "z": 0.21,
+          "z": 0.22,
           "rank": 4,
           "percentile": 73,
           "roster_value_ppg": 19.8,
-          "league_median_roster_value_ppg": 19.5,
+          "league_median_roster_value_ppg": 19.6,
           "actual_starter_ppg": 19.4,
           "league_median_actual_ppg": 17.2,
           "players": [
@@ -3897,10 +3896,10 @@
               "value_source": "projection",
               "season_ppg": 20.9,
               "games": 15,
-              "league_median_slot_ppg": 19.5
+              "league_median_slot_ppg": 19.6
             }
           ],
-          "reason": "QB (Jordan Love) projects 19.8 PPG vs league median 19.5; QB starters have scored 19.4 per slot per week (median 17.2)"
+          "reason": "QB (Jordan Love) projects 19.8 PPG vs league median 19.6; QB starters have scored 19.4 per slot per week (median 17.2)"
         },
         {
           "group": "RB",
@@ -3917,7 +3916,7 @@
           "rank": 2,
           "percentile": 91,
           "roster_value_ppg": 17.0,
-          "league_median_roster_value_ppg": 13.4,
+          "league_median_roster_value_ppg": 13.5,
           "actual_starter_ppg": 16.1,
           "league_median_actual_ppg": 13.5,
           "players": [
@@ -3932,7 +3931,7 @@
               "value_source": "projection",
               "season_ppg": 21.7,
               "games": 15,
-              "league_median_slot_ppg": 15.7
+              "league_median_slot_ppg": 16.0
             },
             {
               "slot": "RB2",
@@ -3941,14 +3940,14 @@
               "position": "RB",
               "nfl_team": "BUF",
               "injury_status": null,
-              "value_ppg": 16.6,
+              "value_ppg": 16.7,
               "value_source": "projection",
               "season_ppg": 17.4,
               "games": 15,
-              "league_median_slot_ppg": 10.9
+              "league_median_slot_ppg": 11.0
             }
           ],
-          "reason": "RB2 (James Cook III) projects 16.6 PPG vs league median 10.9; RB starters have scored 16.1 per slot per week (median 13.5)"
+          "reason": "RB2 (James Cook III) projects 16.7 PPG vs league median 11.0; RB starters have scored 16.1 per slot per week (median 13.5)"
         },
         {
           "group": "WR",
@@ -3961,11 +3960,11 @@
             "WR2"
           ],
           "grade": "OK",
-          "z": 0.22,
-          "rank": 5,
-          "percentile": 64,
-          "roster_value_ppg": 13.7,
-          "league_median_roster_value_ppg": 13.1,
+          "z": 0.17,
+          "rank": 6,
+          "percentile": 55,
+          "roster_value_ppg": 13.5,
+          "league_median_roster_value_ppg": 13.0,
           "actual_starter_ppg": 11.5,
           "league_median_actual_ppg": 11.3,
           "players": [
@@ -3976,11 +3975,11 @@
               "position": "WR",
               "nfl_team": "CIN",
               "injury_status": null,
-              "value_ppg": 14.4,
+              "value_ppg": 14.1,
               "value_source": "projection",
               "season_ppg": 14.4,
               "games": 13,
-              "league_median_slot_ppg": 14.2
+              "league_median_slot_ppg": 14.1
             },
             {
               "slot": "WR2",
@@ -3993,10 +3992,10 @@
               "value_source": "projection",
               "season_ppg": 14.5,
               "games": 15,
-              "league_median_slot_ppg": 12.6
+              "league_median_slot_ppg": 12.5
             }
           ],
-          "reason": "WR1 (Tee Higgins) projects 14.4 PPG vs league median 14.2; WR starters have scored 11.5 per slot per week (median 11.3)"
+          "reason": "WR1 (Tee Higgins) projects 14.1 PPG vs league median 14.1; WR starters have scored 11.5 per slot per week (median 11.3)"
         },
         {
           "group": "FLEX",
@@ -4011,9 +4010,9 @@
             "FLEX2"
           ],
           "grade": "Strength",
-          "z": 0.89,
-          "rank": 3,
-          "percentile": 82,
+          "z": 0.88,
+          "rank": 4,
+          "percentile": 73,
           "roster_value_ppg": 10.0,
           "league_median_roster_value_ppg": 9.1,
           "actual_starter_ppg": 13.3,
@@ -4059,7 +4058,7 @@
             "REC_FLEX"
           ],
           "grade": "OK",
-          "z": 0.0,
+          "z": -0.01,
           "rank": 8,
           "percentile": 36,
           "roster_value_ppg": 10.4,
@@ -4127,13 +4126,13 @@
           "label": "RB",
           "z": 1.13,
           "rank": 2,
-          "reason": "RB2 (James Cook III) projects 16.6 PPG vs league median 10.9; RB starters have scored 16.1 per slot per week (median 13.5)"
+          "reason": "RB2 (James Cook III) projects 16.7 PPG vs league median 11.0; RB starters have scored 16.1 per slot per week (median 13.5)"
         },
         {
           "group": "FLEX",
           "label": "FLEX (RB/WR/TE)",
-          "z": 0.89,
-          "rank": 3,
+          "z": 0.88,
+          "rank": 4,
           "reason": "FLEX1 (Bhayshul Tuten) projects 12.8 PPG vs league median 9.7; FLEX starters have scored 13.3 per slot per week (median 9.9)"
         }
       ],
@@ -4196,82 +4195,10 @@
             16
           ],
           "projected_next_week": 4.9,
-          "trending_adds_48h": 751415,
+          "trending_adds_48h": 710752,
           "for_need": "REC_FLEX",
           "for_need_label": "REC_FLEX (WR/TE)",
           "fit": "Would compete with your REC_FLEX (10.4 PPG value)",
-          "faab_range": {
-            "min": 0,
-            "max": 0,
-            "text": "$0 (no FAAB left; $0 bids are valid)"
-          }
-        },
-        {
-          "player_id": "11562",
-          "name": "Spencer Rattler",
-          "position": "QB",
-          "nfl_team": "NO",
-          "injury_status": null,
-          "recent_ppg": 23.9,
-          "recent_games": 3,
-          "recent_weeks": [
-            14,
-            15,
-            16
-          ],
-          "projected_next_week": 16.9,
-          "trending_adds_48h": 659576,
-          "for_need": "QB",
-          "for_need_label": "QB",
-          "fit": "Would compete with your QB (19.8 PPG value)",
-          "faab_range": {
-            "min": 0,
-            "max": 0,
-            "text": "$0 (no FAAB left; $0 bids are valid)"
-          }
-        },
-        {
-          "player_id": "12718",
-          "name": "Konata Mumpfield",
-          "position": "WR",
-          "nfl_team": "LAR",
-          "injury_status": null,
-          "recent_ppg": 10.8,
-          "recent_games": 3,
-          "recent_weeks": [
-            14,
-            15,
-            16
-          ],
-          "projected_next_week": 10.3,
-          "trending_adds_48h": 490365,
-          "for_need": "REC_FLEX",
-          "for_need_label": "REC_FLEX (WR/TE)",
-          "fit": "Would compete with your REC_FLEX (10.4 PPG value)",
-          "faab_range": {
-            "min": 0,
-            "max": 0,
-            "text": "$0 (no FAAB left; $0 bids are valid)"
-          }
-        },
-        {
-          "player_id": "9228",
-          "name": "Bryce Young",
-          "position": "QB",
-          "nfl_team": "CAR",
-          "injury_status": null,
-          "recent_ppg": 24.0,
-          "recent_games": 3,
-          "recent_weeks": [
-            14,
-            15,
-            16
-          ],
-          "projected_next_week": 15.0,
-          "trending_adds_48h": 0,
-          "for_need": "QB",
-          "for_need_label": "QB",
-          "fit": "Would compete with your QB (19.8 PPG value)",
           "faab_range": {
             "min": 0,
             "max": 0,
@@ -4292,7 +4219,79 @@
             16
           ],
           "projected_next_week": 7.8,
-          "trending_adds_48h": 72338,
+          "trending_adds_48h": 69788,
+          "for_need": "WR",
+          "for_need_label": "WR",
+          "fit": "Depth for WR",
+          "faab_range": {
+            "min": 0,
+            "max": 0,
+            "text": "$0 (no FAAB left; $0 bids are valid)"
+          }
+        },
+        {
+          "player_id": "7694",
+          "name": "Tommy Tremble",
+          "position": "TE",
+          "nfl_team": "CAR",
+          "injury_status": null,
+          "recent_ppg": 12.4,
+          "recent_games": 3,
+          "recent_weeks": [
+            14,
+            15,
+            16
+          ],
+          "projected_next_week": 5.8,
+          "trending_adds_48h": 0,
+          "for_need": "REC_FLEX",
+          "for_need_label": "REC_FLEX (WR/TE)",
+          "fit": "Would compete with your REC_FLEX (10.4 PPG value)",
+          "faab_range": {
+            "min": 0,
+            "max": 0,
+            "text": "$0 (no FAAB left; $0 bids are valid)"
+          }
+        },
+        {
+          "player_id": "8119",
+          "name": "Jahan Dotson",
+          "position": "WR",
+          "nfl_team": "ATL",
+          "injury_status": null,
+          "recent_ppg": 9.1,
+          "recent_games": 3,
+          "recent_weeks": [
+            14,
+            15,
+            16
+          ],
+          "projected_next_week": 6.3,
+          "trending_adds_48h": 13386,
+          "for_need": "WR",
+          "for_need_label": "WR",
+          "fit": "Depth for WR",
+          "faab_range": {
+            "min": 0,
+            "max": 0,
+            "text": "$0 (no FAAB left; $0 bids are valid)"
+          }
+        },
+        {
+          "player_id": "7002",
+          "name": "Juwan Johnson",
+          "position": "TE",
+          "nfl_team": "NO",
+          "injury_status": null,
+          "recent_ppg": 9.7,
+          "recent_games": 3,
+          "recent_weeks": [
+            14,
+            15,
+            16
+          ],
+          "projected_next_week": 6.5,
+          "trending_adds_48h": 43256,
           "for_need": "REC_FLEX",
           "for_need_label": "REC_FLEX (WR/TE)",
           "fit": "Depth for REC_FLEX",
@@ -4303,7 +4302,7 @@
           }
         }
       ],
-      "fa_note": "No group grades as a Need; waiver ideas target the lowest-graded spots (REC_FLEX (WR/TE), QB).",
+      "fa_note": "No group grades as a Need; waiver ideas target the lowest-graded spots (REC_FLEX (WR/TE), WR).",
       "trade_fits": [],
       "trade_note": "No Need-graded spot, so no trade fits listed."
     },
@@ -4333,11 +4332,11 @@
             "QB"
           ],
           "grade": "OK",
-          "z": -0.23,
+          "z": -0.24,
           "rank": 7,
           "percentile": 45,
           "roster_value_ppg": 19.8,
-          "league_median_roster_value_ppg": 19.5,
+          "league_median_roster_value_ppg": 19.6,
           "actual_starter_ppg": 16.1,
           "league_median_actual_ppg": 17.2,
           "players": [
@@ -4352,10 +4351,10 @@
               "value_source": "projection",
               "season_ppg": 17.9,
               "games": 14,
-              "league_median_slot_ppg": 19.5
+              "league_median_slot_ppg": 19.6
             }
           ],
-          "reason": "QB (Trevor Lawrence) projects 19.8 PPG vs league median 19.5; QB starters have scored 16.1 per slot per week (median 17.2)"
+          "reason": "QB (Trevor Lawrence) projects 19.8 PPG vs league median 19.6; QB starters have scored 16.1 per slot per week (median 17.2)"
         },
         {
           "group": "RB",
@@ -4372,7 +4371,7 @@
           "rank": 1,
           "percentile": 100,
           "roster_value_ppg": 17.1,
-          "league_median_roster_value_ppg": 13.4,
+          "league_median_roster_value_ppg": 13.5,
           "actual_starter_ppg": 17.7,
           "league_median_actual_ppg": 13.5,
           "players": [
@@ -4387,7 +4386,7 @@
               "value_source": "projection",
               "season_ppg": 26.9,
               "games": 14,
-              "league_median_slot_ppg": 15.7
+              "league_median_slot_ppg": 16.0
             },
             {
               "slot": "RB2",
@@ -4400,10 +4399,10 @@
               "value_source": "projection",
               "season_ppg": 10.0,
               "games": 13,
-              "league_median_slot_ppg": 10.9
+              "league_median_slot_ppg": 11.0
             }
           ],
-          "reason": "RB1 (Jahmyr Gibbs) projects 23.5 PPG vs league median 15.7; RB starters have scored 17.7 per slot per week (median 13.5)"
+          "reason": "RB1 (Jahmyr Gibbs) projects 23.5 PPG vs league median 16.0; RB starters have scored 17.7 per slot per week (median 13.5)"
         },
         {
           "group": "WR",
@@ -4416,11 +4415,11 @@
             "WR2"
           ],
           "grade": "OK",
-          "z": -0.45,
+          "z": -0.47,
           "rank": 8,
           "percentile": 36,
           "roster_value_ppg": 12.2,
-          "league_median_roster_value_ppg": 13.1,
+          "league_median_roster_value_ppg": 13.0,
           "actual_starter_ppg": 10.2,
           "league_median_actual_ppg": 11.3,
           "players": [
@@ -4431,11 +4430,11 @@
               "position": "WR",
               "nfl_team": "GB",
               "injury_status": null,
-              "value_ppg": 14.5,
+              "value_ppg": 14.6,
               "value_source": "projection",
               "season_ppg": 14.6,
               "games": 15,
-              "league_median_slot_ppg": 14.2
+              "league_median_slot_ppg": 14.1
             },
             {
               "slot": "WR2",
@@ -4444,14 +4443,14 @@
               "position": "WR",
               "nfl_team": "MIA",
               "injury_status": null,
-              "value_ppg": 9.8,
+              "value_ppg": 9.7,
               "value_source": "projection",
               "season_ppg": 9.8,
               "games": 12,
-              "league_median_slot_ppg": 12.6
+              "league_median_slot_ppg": 12.5
             }
           ],
-          "reason": "WR2 (Caleb Douglas) projects 9.8 PPG vs league median 12.6; WR starters have scored 10.2 per slot per week (median 11.3)"
+          "reason": "WR2 (Caleb Douglas) projects 9.7 PPG vs league median 12.5; WR starters have scored 10.2 per slot per week (median 11.3)"
         },
         {
           "group": "FLEX",
@@ -4466,9 +4465,9 @@
             "FLEX2"
           ],
           "grade": "OK",
-          "z": -0.4,
-          "rank": 8,
-          "percentile": 36,
+          "z": -0.42,
+          "rank": 9,
+          "percentile": 27,
           "roster_value_ppg": 9.5,
           "league_median_roster_value_ppg": 9.1,
           "actual_starter_ppg": 8.2,
@@ -4514,10 +4513,10 @@
             "REC_FLEX"
           ],
           "grade": "OK",
-          "z": 0.46,
-          "rank": 5,
-          "percentile": 64,
-          "roster_value_ppg": 14.4,
+          "z": 0.5,
+          "rank": 4,
+          "percentile": 73,
+          "roster_value_ppg": 14.5,
           "league_median_roster_value_ppg": 10.7,
           "actual_starter_ppg": 7.7,
           "league_median_actual_ppg": 9.7,
@@ -4529,14 +4528,14 @@
               "position": "TE",
               "nfl_team": "LV",
               "injury_status": null,
-              "value_ppg": 14.4,
+              "value_ppg": 14.5,
               "value_source": "projection",
               "season_ppg": 14.7,
               "games": 11,
               "league_median_slot_ppg": 10.7
             }
           ],
-          "reason": "REC_FLEX (Brock Bowers) projects 14.4 PPG vs league median 10.7; REC_FLEX starters have scored 7.7 per slot per week (median 9.7)"
+          "reason": "REC_FLEX (Brock Bowers) projects 14.5 PPG vs league median 10.7; REC_FLEX starters have scored 7.7 per slot per week (median 9.7)"
         },
         {
           "group": "IDP",
@@ -4582,7 +4581,7 @@
           "label": "RB",
           "z": 1.37,
           "rank": 1,
-          "reason": "RB1 (Jahmyr Gibbs) projects 23.5 PPG vs league median 15.7; RB starters have scored 17.7 per slot per week (median 13.5)"
+          "reason": "RB1 (Jahmyr Gibbs) projects 23.5 PPG vs league median 16.0; RB starters have scored 17.7 per slot per week (median 13.5)"
         },
         {
           "group": "IDP",
@@ -4655,10 +4654,10 @@
             16
           ],
           "projected_next_week": 4.9,
-          "trending_adds_48h": 751415,
+          "trending_adds_48h": 710752,
           "for_need": "WR",
           "for_need_label": "WR",
-          "fit": "Would compete with your WR2 (9.8 PPG value)",
+          "fit": "Would compete with your WR2 (9.7 PPG value)",
           "faab_range": {
             "min": 0,
             "max": 0,
@@ -4666,20 +4665,20 @@
           }
         },
         {
-          "player_id": "12718",
-          "name": "Konata Mumpfield",
-          "position": "WR",
-          "nfl_team": "LAR",
+          "player_id": "7694",
+          "name": "Tommy Tremble",
+          "position": "TE",
+          "nfl_team": "CAR",
           "injury_status": null,
-          "recent_ppg": 10.8,
+          "recent_ppg": 12.4,
           "recent_games": 3,
           "recent_weeks": [
             14,
             15,
             16
           ],
-          "projected_next_week": 10.3,
-          "trending_adds_48h": 490365,
+          "projected_next_week": 5.8,
+          "trending_adds_48h": 0,
           "for_need": "FLEX",
           "for_need_label": "FLEX (RB/WR/TE)",
           "fit": "Would compete with your FLEX2 (9.3 PPG value)",
@@ -4703,7 +4702,7 @@
             16
           ],
           "projected_next_week": 7.8,
-          "trending_adds_48h": 72338,
+          "trending_adds_48h": 69788,
           "for_need": "WR",
           "for_need_label": "WR",
           "fit": "Depth for WR",
@@ -4727,7 +4726,7 @@
             16
           ],
           "projected_next_week": 6.5,
-          "trending_adds_48h": 49294,
+          "trending_adds_48h": 43256,
           "for_need": "FLEX",
           "for_need_label": "FLEX (RB/WR/TE)",
           "fit": "Would compete with your FLEX2 (9.3 PPG value)",
@@ -4751,7 +4750,7 @@
             16
           ],
           "projected_next_week": 6.3,
-          "trending_adds_48h": 16215,
+          "trending_adds_48h": 13386,
           "for_need": "WR",
           "for_need_label": "WR",
           "fit": "Depth for WR",
@@ -4792,11 +4791,11 @@
             "QB"
           ],
           "grade": "OK",
-          "z": -0.04,
+          "z": -0.02,
           "rank": 5,
           "percentile": 64,
-          "roster_value_ppg": 19.3,
-          "league_median_roster_value_ppg": 19.5,
+          "roster_value_ppg": 19.4,
+          "league_median_roster_value_ppg": 19.6,
           "actual_starter_ppg": 18.2,
           "league_median_actual_ppg": 17.2,
           "players": [
@@ -4807,14 +4806,14 @@
               "position": "QB",
               "nfl_team": "CHI",
               "injury_status": null,
-              "value_ppg": 19.3,
+              "value_ppg": 19.4,
               "value_source": "projection",
               "season_ppg": 19.5,
               "games": 12,
-              "league_median_slot_ppg": 19.5
+              "league_median_slot_ppg": 19.6
             }
           ],
-          "reason": "QB (Caleb Williams) projects 19.3 PPG vs league median 19.5; QB starters have scored 18.2 per slot per week (median 17.2)"
+          "reason": "QB (Caleb Williams) projects 19.4 PPG vs league median 19.6; QB starters have scored 18.2 per slot per week (median 17.2)"
         },
         {
           "group": "RB",
@@ -4831,7 +4830,7 @@
           "rank": 4,
           "percentile": 73,
           "roster_value_ppg": 16.0,
-          "league_median_roster_value_ppg": 13.4,
+          "league_median_roster_value_ppg": 13.5,
           "actual_starter_ppg": 15.1,
           "league_median_actual_ppg": 13.5,
           "players": [
@@ -4846,7 +4845,7 @@
               "value_source": "projection",
               "season_ppg": 20.8,
               "games": 12,
-              "league_median_slot_ppg": 15.7
+              "league_median_slot_ppg": 16.0
             },
             {
               "slot": "RB2",
@@ -4859,10 +4858,10 @@
               "value_source": "projection",
               "season_ppg": 14.8,
               "games": 15,
-              "league_median_slot_ppg": 10.9
+              "league_median_slot_ppg": 11.0
             }
           ],
-          "reason": "RB1 (Kenneth Walker III) projects 19.5 PPG vs league median 15.7; RB starters have scored 15.1 per slot per week (median 13.5)"
+          "reason": "RB1 (Kenneth Walker III) projects 19.5 PPG vs league median 16.0; RB starters have scored 15.1 per slot per week (median 13.5)"
         },
         {
           "group": "WR",
@@ -4875,11 +4874,11 @@
             "WR2"
           ],
           "grade": "OK",
-          "z": 0.06,
+          "z": 0.05,
           "rank": 7,
           "percentile": 45,
           "roster_value_ppg": 12.6,
-          "league_median_roster_value_ppg": 13.1,
+          "league_median_roster_value_ppg": 13.0,
           "actual_starter_ppg": 12.5,
           "league_median_actual_ppg": 11.3,
           "players": [
@@ -4894,7 +4893,7 @@
               "value_source": "projection",
               "season_ppg": 14.1,
               "games": 15,
-              "league_median_slot_ppg": 14.2
+              "league_median_slot_ppg": 14.1
             },
             {
               "slot": "WR2",
@@ -4907,10 +4906,10 @@
               "value_source": "projection",
               "season_ppg": 12.5,
               "games": 14,
-              "league_median_slot_ppg": 12.6
+              "league_median_slot_ppg": 12.5
             }
           ],
-          "reason": "WR1 (Chris Olave) projects 12.8 PPG vs league median 14.2; WR starters have scored 12.5 per slot per week (median 11.3)"
+          "reason": "WR1 (Chris Olave) projects 12.8 PPG vs league median 14.1; WR starters have scored 12.5 per slot per week (median 11.3)"
         },
         {
           "group": "FLEX",
@@ -4925,7 +4924,7 @@
             "FLEX2"
           ],
           "grade": "OK",
-          "z": 0.52,
+          "z": 0.5,
           "rank": 5,
           "percentile": 64,
           "roster_value_ppg": 10.5,
@@ -4940,7 +4939,7 @@
               "position": "WR",
               "nfl_team": "NYJ",
               "injury_status": null,
-              "value_ppg": 10.6,
+              "value_ppg": 10.7,
               "value_source": "projection",
               "season_ppg": 11.7,
               "games": 14,
@@ -4953,14 +4952,14 @@
               "position": "RB",
               "nfl_team": "MIN",
               "injury_status": null,
-              "value_ppg": 10.4,
+              "value_ppg": 10.3,
               "value_source": "projection",
               "season_ppg": 10.2,
               "games": 15,
               "league_median_slot_ppg": 8.4
             }
           ],
-          "reason": "FLEX1 (Garrett Wilson) projects 10.6 PPG vs league median 9.7; FLEX starters have scored 10.6 per slot per week (median 9.9)"
+          "reason": "FLEX1 (Garrett Wilson) projects 10.7 PPG vs league median 9.7; FLEX starters have scored 10.6 per slot per week (median 9.9)"
         },
         {
           "group": "REC_FLEX",
@@ -5010,8 +5009,8 @@
           ],
           "grade": "OK",
           "z": -0.02,
-          "rank": 4,
-          "percentile": 73,
+          "rank": 5,
+          "percentile": 64,
           "roster_value_ppg": 8.7,
           "league_median_roster_value_ppg": 8.1,
           "actual_starter_ppg": 7.7,
@@ -5041,7 +5040,7 @@
           "label": "RB",
           "z": 0.79,
           "rank": 4,
-          "reason": "RB1 (Kenneth Walker III) projects 19.5 PPG vs league median 15.7; RB starters have scored 15.1 per slot per week (median 13.5)"
+          "reason": "RB1 (Kenneth Walker III) projects 19.5 PPG vs league median 16.0; RB starters have scored 15.1 per slot per week (median 13.5)"
         }
       ],
       "surplus": [
@@ -5134,11 +5133,11 @@
             15,
             16
           ],
-          "projected_next_week": 16.9,
-          "trending_adds_48h": 659576,
+          "projected_next_week": 16.8,
+          "trending_adds_48h": 564208,
           "for_need": "QB",
           "for_need_label": "QB",
-          "fit": "Would compete with your QB (19.3 PPG value)",
+          "fit": "Would compete with your QB (19.4 PPG value)",
           "faab_range": {
             "min": 6,
             "max": 13,
@@ -5182,11 +5181,11 @@
             15,
             16
           ],
-          "projected_next_week": 15.0,
+          "projected_next_week": 14.9,
           "trending_adds_48h": 0,
           "for_need": "QB",
           "for_need_label": "QB",
-          "fit": "Would compete with your QB (19.3 PPG value)",
+          "fit": "Would compete with your QB (19.4 PPG value)",
           "faab_range": {
             "min": 6,
             "max": 13,
@@ -5234,7 +5233,7 @@
           "trending_adds_48h": 0,
           "for_need": "QB",
           "for_need_label": "QB",
-          "fit": "Would compete with your QB (19.3 PPG value)",
+          "fit": "Would compete with your QB (19.4 PPG value)",
           "faab_range": {
             "min": 6,
             "max": 13,
@@ -5260,7 +5259,7 @@
         "spent": 100,
         "remaining": 0
       },
-      "summary": "No glaring needs; strongest: QB",
+      "summary": "Top need: REC_FLEX (WR/TE); strongest: QB",
       "slots": [
         {
           "group": "QB",
@@ -5276,7 +5275,7 @@
           "rank": 3,
           "percentile": 82,
           "roster_value_ppg": 23.5,
-          "league_median_roster_value_ppg": 19.5,
+          "league_median_roster_value_ppg": 19.6,
           "actual_starter_ppg": 21.1,
           "league_median_actual_ppg": 17.2,
           "players": [
@@ -5291,10 +5290,10 @@
               "value_source": "projection",
               "season_ppg": 21.9,
               "games": 14,
-              "league_median_slot_ppg": 19.5
+              "league_median_slot_ppg": 19.6
             }
           ],
-          "reason": "QB (Brock Purdy) projects 23.5 PPG vs league median 19.5; QB starters have scored 21.1 per slot per week (median 17.2)"
+          "reason": "QB (Brock Purdy) projects 23.5 PPG vs league median 19.6; QB starters have scored 21.1 per slot per week (median 17.2)"
         },
         {
           "group": "RB",
@@ -5310,8 +5309,8 @@
           "z": 0.17,
           "rank": 6,
           "percentile": 55,
-          "roster_value_ppg": 14.1,
-          "league_median_roster_value_ppg": 13.4,
+          "roster_value_ppg": 14.2,
+          "league_median_roster_value_ppg": 13.5,
           "actual_starter_ppg": 13.3,
           "league_median_actual_ppg": 13.5,
           "players": [
@@ -5322,11 +5321,11 @@
               "position": "RB",
               "nfl_team": "ATL",
               "injury_status": null,
-              "value_ppg": 18.7,
+              "value_ppg": 18.8,
               "value_source": "projection",
               "season_ppg": 17.2,
               "games": 14,
-              "league_median_slot_ppg": 15.7
+              "league_median_slot_ppg": 16.0
             },
             {
               "slot": "RB2",
@@ -5335,14 +5334,14 @@
               "position": "RB",
               "nfl_team": "BAL",
               "injury_status": null,
-              "value_ppg": 9.5,
+              "value_ppg": 9.6,
               "value_source": "projection",
               "season_ppg": 13.3,
               "games": 15,
-              "league_median_slot_ppg": 10.9
+              "league_median_slot_ppg": 11.0
             }
           ],
-          "reason": "RB2 (Derrick Henry) projects 9.5 PPG vs league median 10.9; RB starters have scored 13.3 per slot per week (median 13.5)"
+          "reason": "RB2 (Derrick Henry) projects 9.6 PPG vs league median 11.0; RB starters have scored 13.3 per slot per week (median 13.5)"
         },
         {
           "group": "WR",
@@ -5355,11 +5354,11 @@
             "WR2"
           ],
           "grade": "OK",
-          "z": 0.17,
-          "rank": 6,
-          "percentile": 55,
+          "z": 0.18,
+          "rank": 5,
+          "percentile": 64,
           "roster_value_ppg": 13.8,
-          "league_median_roster_value_ppg": 13.1,
+          "league_median_roster_value_ppg": 13.0,
           "actual_starter_ppg": 11.1,
           "league_median_actual_ppg": 11.3,
           "players": [
@@ -5370,11 +5369,11 @@
               "position": "WR",
               "nfl_team": "GB",
               "injury_status": null,
-              "value_ppg": 14.0,
+              "value_ppg": 14.1,
               "value_source": "projection",
               "season_ppg": 15.2,
               "games": 15,
-              "league_median_slot_ppg": 14.2
+              "league_median_slot_ppg": 14.1
             },
             {
               "slot": "WR2",
@@ -5387,10 +5386,10 @@
               "value_source": "projection",
               "season_ppg": 12.8,
               "games": 14,
-              "league_median_slot_ppg": 12.6
+              "league_median_slot_ppg": 12.5
             }
           ],
-          "reason": "WR1 (Christian Watson) projects 14.0 PPG vs league median 14.2; WR starters have scored 11.1 per slot per week (median 11.3)"
+          "reason": "WR1 (Christian Watson) projects 14.1 PPG vs league median 14.1; WR starters have scored 11.1 per slot per week (median 11.3)"
         },
         {
           "group": "FLEX",
@@ -5405,10 +5404,10 @@
             "FLEX2"
           ],
           "grade": "OK",
-          "z": -0.11,
+          "z": -0.13,
           "rank": 6,
           "percentile": 55,
-          "roster_value_ppg": 8.7,
+          "roster_value_ppg": 8.6,
           "league_median_roster_value_ppg": 9.1,
           "actual_starter_ppg": 11.0,
           "league_median_actual_ppg": 9.9,
@@ -5452,10 +5451,10 @@
           "slots": [
             "REC_FLEX"
           ],
-          "grade": "OK",
-          "z": -0.74,
-          "rank": 10,
-          "percentile": 18,
+          "grade": "Need",
+          "z": -0.78,
+          "rank": 9,
+          "percentile": 27,
           "roster_value_ppg": 9.4,
           "league_median_roster_value_ppg": 10.7,
           "actual_starter_ppg": 6.9,
@@ -5489,9 +5488,9 @@
             "IDP_FLEX"
           ],
           "grade": "OK",
-          "z": -0.03,
-          "rank": 6,
-          "percentile": 55,
+          "z": -0.06,
+          "rank": 7,
+          "percentile": 45,
           "roster_value_ppg": 8.0,
           "league_median_roster_value_ppg": 8.1,
           "actual_starter_ppg": 8.8,
@@ -5514,14 +5513,26 @@
           "reason": "IDP_FLEX (Blake Cashman) projects 8.0 PPG vs league median 8.1; IDP_FLEX starters have scored 8.8 per slot per week (median 8.5)"
         }
       ],
-      "needs": [],
+      "needs": [
+        {
+          "group": "REC_FLEX",
+          "label": "REC_FLEX (WR/TE)",
+          "positions": [
+            "WR",
+            "TE"
+          ],
+          "z": -0.78,
+          "rank": 9,
+          "reason": "REC_FLEX (Antonio Williams) projects 9.4 PPG vs league median 10.7; REC_FLEX starters have scored 6.9 per slot per week (median 9.7)"
+        }
+      ],
       "strengths": [
         {
           "group": "QB",
           "label": "QB",
           "z": 1.16,
           "rank": 3,
-          "reason": "QB (Brock Purdy) projects 23.5 PPG vs league median 19.5; QB starters have scored 21.1 per slot per week (median 17.2)"
+          "reason": "QB (Brock Purdy) projects 23.5 PPG vs league median 19.6; QB starters have scored 21.1 per slot per week (median 17.2)"
         }
       ],
       "surplus": [],
@@ -5583,7 +5594,7 @@
             16
           ],
           "projected_next_week": 4.9,
-          "trending_adds_48h": 751415,
+          "trending_adds_48h": 710752,
           "for_need": "REC_FLEX",
           "for_need_label": "REC_FLEX (WR/TE)",
           "fit": "Would compete with your REC_FLEX (9.4 PPG value)",
@@ -5594,23 +5605,23 @@
           }
         },
         {
-          "player_id": "12718",
-          "name": "Konata Mumpfield",
-          "position": "WR",
-          "nfl_team": "LAR",
+          "player_id": "7694",
+          "name": "Tommy Tremble",
+          "position": "TE",
+          "nfl_team": "CAR",
           "injury_status": null,
-          "recent_ppg": 10.8,
+          "recent_ppg": 12.4,
           "recent_games": 3,
           "recent_weeks": [
             14,
             15,
             16
           ],
-          "projected_next_week": 10.3,
-          "trending_adds_48h": 490365,
-          "for_need": "FLEX",
-          "for_need_label": "FLEX (RB/WR/TE)",
-          "fit": "Would compete with your FLEX2 (8.3 PPG value)",
+          "projected_next_week": 5.8,
+          "trending_adds_48h": 0,
+          "for_need": "REC_FLEX",
+          "for_need_label": "REC_FLEX (WR/TE)",
+          "fit": "Would compete with your REC_FLEX (9.4 PPG value)",
           "faab_range": {
             "min": 0,
             "max": 0,
@@ -5631,7 +5642,7 @@
             16
           ],
           "projected_next_week": 7.8,
-          "trending_adds_48h": 72338,
+          "trending_adds_48h": 69788,
           "for_need": "REC_FLEX",
           "for_need_label": "REC_FLEX (WR/TE)",
           "fit": "Would compete with your REC_FLEX (9.4 PPG value)",
@@ -5655,10 +5666,10 @@
             16
           ],
           "projected_next_week": 6.5,
-          "trending_adds_48h": 49294,
-          "for_need": "FLEX",
-          "for_need_label": "FLEX (RB/WR/TE)",
-          "fit": "Would compete with your FLEX2 (8.3 PPG value)",
+          "trending_adds_48h": 43256,
+          "for_need": "REC_FLEX",
+          "for_need_label": "REC_FLEX (WR/TE)",
+          "fit": "Would compete with your REC_FLEX (9.4 PPG value)",
           "faab_range": {
             "min": 0,
             "max": 0,
@@ -5690,9 +5701,57 @@
           }
         }
       ],
-      "fa_note": "No group grades as a Need; waiver ideas target the lowest-graded spots (REC_FLEX (WR/TE), FLEX (RB/WR/TE)).",
-      "trade_fits": [],
-      "trade_note": "No Need-graded spot, so no trade fits listed."
+      "fa_note": null,
+      "trade_fits": [
+        {
+          "for_need": "REC_FLEX",
+          "for_need_label": "REC_FLEX (WR/TE)",
+          "partner_roster_id": 4,
+          "partner_owner": "Lij",
+          "partner_team_name": "Taylor Swift",
+          "partner_surplus": "TE",
+          "partner_depth_examples": [
+            "T.J. Hockenson",
+            "Colston Loveland"
+          ],
+          "fit_strength": "good",
+          "mutual": false,
+          "why": "Lij has extra startable TE depth (2 on the bench).",
+          "you_could_offer": "No clear surplus here; bench RB depth, future picks or FAAB could help balance a deal."
+        },
+        {
+          "for_need": "REC_FLEX",
+          "for_need_label": "REC_FLEX (WR/TE)",
+          "partner_roster_id": 5,
+          "partner_owner": "Doug",
+          "partner_team_name": "9 - 5",
+          "partner_surplus": "WR",
+          "partner_depth_examples": [
+            "DeVonta Smith",
+            "Omar Cooper Jr."
+          ],
+          "fit_strength": "good",
+          "mutual": false,
+          "why": "Doug has extra startable WR depth (2 on the bench).",
+          "you_could_offer": "No clear surplus here; bench RB depth, future picks or FAAB could help balance a deal."
+        },
+        {
+          "for_need": "REC_FLEX",
+          "for_need_label": "REC_FLEX (WR/TE)",
+          "partner_roster_id": 2,
+          "partner_owner": "Matt Z",
+          "partner_team_name": "Rolling With Mahomies",
+          "partner_surplus": "TE",
+          "partner_depth_examples": [
+            "Harold Fannin Jr."
+          ],
+          "fit_strength": "good",
+          "mutual": false,
+          "why": "Matt Z has extra startable TE depth (1 on the bench).",
+          "you_could_offer": "No clear surplus here; bench RB depth, future picks or FAAB could help balance a deal."
+        }
+      ],
+      "trade_note": null
     },
     {
       "roster_id": 12,
@@ -5720,11 +5779,11 @@
             "QB"
           ],
           "grade": "Strength",
-          "z": 1.29,
+          "z": 1.23,
           "rank": 2,
           "percentile": 91,
-          "roster_value_ppg": 23.0,
-          "league_median_roster_value_ppg": 19.5,
+          "roster_value_ppg": 22.7,
+          "league_median_roster_value_ppg": 19.6,
           "actual_starter_ppg": 22.8,
           "league_median_actual_ppg": 17.2,
           "players": [
@@ -5735,14 +5794,14 @@
               "position": "QB",
               "nfl_team": "CIN",
               "injury_status": null,
-              "value_ppg": 23.0,
+              "value_ppg": 22.7,
               "value_source": "projection",
               "season_ppg": 22.8,
               "games": 15,
-              "league_median_slot_ppg": 19.5
+              "league_median_slot_ppg": 19.6
             }
           ],
-          "reason": "QB (Joe Burrow) projects 23.0 PPG vs league median 19.5; QB starters have scored 22.8 per slot per week (median 17.2)"
+          "reason": "QB (Joe Burrow) projects 22.7 PPG vs league median 19.6; QB starters have scored 22.8 per slot per week (median 17.2)"
         },
         {
           "group": "RB",
@@ -5755,11 +5814,11 @@
             "RB2"
           ],
           "grade": "Need",
-          "z": -1.39,
+          "z": -1.4,
           "rank": 11,
           "percentile": 9,
           "roster_value_ppg": 9.2,
-          "league_median_roster_value_ppg": 13.4,
+          "league_median_roster_value_ppg": 13.5,
           "actual_starter_ppg": 9.1,
           "league_median_actual_ppg": 13.5,
           "players": [
@@ -5770,11 +5829,11 @@
               "position": "RB",
               "nfl_team": "BAL",
               "injury_status": null,
-              "value_ppg": 9.6,
+              "value_ppg": 9.7,
               "value_source": "projection",
               "season_ppg": 8.4,
               "games": 15,
-              "league_median_slot_ppg": 15.7
+              "league_median_slot_ppg": 16.0
             },
             {
               "slot": "RB2",
@@ -5783,14 +5842,14 @@
               "position": "RB",
               "nfl_team": "CIN",
               "injury_status": null,
-              "value_ppg": 8.8,
+              "value_ppg": 8.7,
               "value_source": "projection",
               "season_ppg": 7.5,
               "games": 15,
-              "league_median_slot_ppg": 10.9
+              "league_median_slot_ppg": 11.0
             }
           ],
-          "reason": "RB1 (Justice Hill) projects 9.6 PPG vs league median 15.7; RB starters have scored 9.1 per slot per week (median 13.5)"
+          "reason": "RB1 (Justice Hill) projects 9.7 PPG vs league median 16.0; RB starters have scored 9.1 per slot per week (median 13.5)"
         },
         {
           "group": "WR",
@@ -5802,12 +5861,12 @@
             "WR1",
             "WR2"
           ],
-          "grade": "OK",
-          "z": 0.73,
+          "grade": "Strength",
+          "z": 0.76,
           "rank": 4,
           "percentile": 73,
-          "roster_value_ppg": 14.8,
-          "league_median_roster_value_ppg": 13.1,
+          "roster_value_ppg": 14.9,
+          "league_median_roster_value_ppg": 13.0,
           "actual_starter_ppg": 12.7,
           "league_median_actual_ppg": 11.3,
           "players": [
@@ -5818,11 +5877,11 @@
               "position": "WR",
               "nfl_team": "DET",
               "injury_status": null,
-              "value_ppg": 15.3,
+              "value_ppg": 15.5,
               "value_source": "projection",
               "season_ppg": 15.3,
               "games": 15,
-              "league_median_slot_ppg": 14.2
+              "league_median_slot_ppg": 14.1
             },
             {
               "slot": "WR2",
@@ -5835,10 +5894,10 @@
               "value_source": "projection",
               "season_ppg": 13.3,
               "games": 14,
-              "league_median_slot_ppg": 12.6
+              "league_median_slot_ppg": 12.5
             }
           ],
-          "reason": "WR1 (Amon-Ra St. Brown) projects 15.3 PPG vs league median 14.2; WR starters have scored 12.7 per slot per week (median 11.3)"
+          "reason": "WR2 (Justin Jefferson) projects 14.3 PPG vs league median 12.5; WR starters have scored 12.7 per slot per week (median 11.3)"
         },
         {
           "group": "FLEX",
@@ -5853,7 +5912,7 @@
             "FLEX2"
           ],
           "grade": "Need",
-          "z": -1.34,
+          "z": -1.35,
           "rank": 11,
           "percentile": 9,
           "roster_value_ppg": 7.4,
@@ -5900,11 +5959,11 @@
           "slots": [
             "REC_FLEX"
           ],
-          "grade": "OK",
-          "z": -0.73,
-          "rank": 9,
-          "percentile": 27,
-          "roster_value_ppg": 8.5,
+          "grade": "Need",
+          "z": -0.78,
+          "rank": 10,
+          "percentile": 18,
+          "roster_value_ppg": 8.4,
           "league_median_roster_value_ppg": 10.7,
           "actual_starter_ppg": 7.8,
           "league_median_actual_ppg": 9.7,
@@ -5916,14 +5975,14 @@
               "position": "WR",
               "nfl_team": "MIN",
               "injury_status": null,
-              "value_ppg": 8.5,
+              "value_ppg": 8.4,
               "value_source": "projection",
               "season_ppg": 7.6,
               "games": 11,
               "league_median_slot_ppg": 10.7
             }
           ],
-          "reason": "REC_FLEX (Jordan Addison) projects 8.5 PPG vs league median 10.7; REC_FLEX starters have scored 7.8 per slot per week (median 9.7)"
+          "reason": "REC_FLEX (Jordan Addison) projects 8.4 PPG vs league median 10.7; REC_FLEX starters have scored 7.8 per slot per week (median 9.7)"
         },
         {
           "group": "IDP",
@@ -5937,10 +5996,10 @@
             "IDP_FLEX"
           ],
           "grade": "OK",
-          "z": -0.03,
-          "rank": 5,
-          "percentile": 64,
-          "roster_value_ppg": 8.7,
+          "z": -0.01,
+          "rank": 4,
+          "percentile": 73,
+          "roster_value_ppg": 8.8,
           "league_median_roster_value_ppg": 8.1,
           "actual_starter_ppg": 7.5,
           "league_median_actual_ppg": 8.5,
@@ -5952,14 +6011,14 @@
               "position": "LB",
               "nfl_team": "KC",
               "injury_status": null,
-              "value_ppg": 8.7,
+              "value_ppg": 8.8,
               "value_source": "projection",
               "season_ppg": 9.0,
               "games": 15,
               "league_median_slot_ppg": 8.1
             }
           ],
-          "reason": "IDP_FLEX (Nick Bolton) projects 8.7 PPG vs league median 8.1; IDP_FLEX starters have scored 7.5 per slot per week (median 8.5)"
+          "reason": "IDP_FLEX (Nick Bolton) projects 8.8 PPG vs league median 8.1; IDP_FLEX starters have scored 7.5 per slot per week (median 8.5)"
         }
       ],
       "needs": [
@@ -5969,9 +6028,9 @@
           "positions": [
             "RB"
           ],
-          "z": -1.39,
+          "z": -1.4,
           "rank": 11,
-          "reason": "RB1 (Justice Hill) projects 9.6 PPG vs league median 15.7; RB starters have scored 9.1 per slot per week (median 13.5)"
+          "reason": "RB1 (Justice Hill) projects 9.7 PPG vs league median 16.0; RB starters have scored 9.1 per slot per week (median 13.5)"
         },
         {
           "group": "FLEX",
@@ -5981,18 +6040,36 @@
             "WR",
             "TE"
           ],
-          "z": -1.34,
+          "z": -1.35,
           "rank": 11,
           "reason": "FLEX1 (Rico Dowdle) projects 7.9 PPG vs league median 9.7; FLEX starters have scored 7.5 per slot per week (median 9.9)"
+        },
+        {
+          "group": "REC_FLEX",
+          "label": "REC_FLEX (WR/TE)",
+          "positions": [
+            "WR",
+            "TE"
+          ],
+          "z": -0.78,
+          "rank": 10,
+          "reason": "REC_FLEX (Jordan Addison) projects 8.4 PPG vs league median 10.7; REC_FLEX starters have scored 7.8 per slot per week (median 9.7)"
         }
       ],
       "strengths": [
         {
           "group": "QB",
           "label": "QB",
-          "z": 1.29,
+          "z": 1.23,
           "rank": 2,
-          "reason": "QB (Joe Burrow) projects 23.0 PPG vs league median 19.5; QB starters have scored 22.8 per slot per week (median 17.2)"
+          "reason": "QB (Joe Burrow) projects 22.7 PPG vs league median 19.6; QB starters have scored 22.8 per slot per week (median 17.2)"
+        },
+        {
+          "group": "WR",
+          "label": "WR",
+          "z": 0.76,
+          "rank": 4,
+          "reason": "WR2 (Justin Jefferson) projects 14.3 PPG vs league median 12.5; WR starters have scored 12.7 per slot per week (median 11.3)"
         }
       ],
       "surplus": [
@@ -6103,10 +6180,34 @@
             16
           ],
           "projected_next_week": 4.9,
-          "trending_adds_48h": 751415,
+          "trending_adds_48h": 710752,
           "for_need": "FLEX",
           "for_need_label": "FLEX (RB/WR/TE)",
           "fit": "Would compete with your FLEX2 (6.9 PPG value)",
+          "faab_range": {
+            "min": 7,
+            "max": 15,
+            "text": "$7-$15 of $74 left"
+          }
+        },
+        {
+          "player_id": "7694",
+          "name": "Tommy Tremble",
+          "position": "TE",
+          "nfl_team": "CAR",
+          "injury_status": null,
+          "recent_ppg": 12.4,
+          "recent_games": 3,
+          "recent_weeks": [
+            14,
+            15,
+            16
+          ],
+          "projected_next_week": 5.8,
+          "trending_adds_48h": 0,
+          "for_need": "REC_FLEX",
+          "for_need_label": "REC_FLEX (WR/TE)",
+          "fit": "Would compete with your REC_FLEX (8.4 PPG value)",
           "faab_range": {
             "min": 7,
             "max": 15,
@@ -6127,7 +6228,7 @@
             16
           ],
           "projected_next_week": 2.2,
-          "trending_adds_48h": 317737,
+          "trending_adds_48h": 249809,
           "for_need": "RB",
           "for_need_label": "RB",
           "fit": "Depth for RB",
@@ -6138,51 +6239,27 @@
           }
         },
         {
-          "player_id": "12718",
-          "name": "Konata Mumpfield",
+          "player_id": "13293",
+          "name": "Ja'Kobi Lane",
           "position": "WR",
-          "nfl_team": "LAR",
+          "nfl_team": "BAL",
           "injury_status": null,
-          "recent_ppg": 10.8,
+          "recent_ppg": 9.7,
           "recent_games": 3,
           "recent_weeks": [
             14,
             15,
             16
           ],
-          "projected_next_week": 10.3,
-          "trending_adds_48h": 490365,
+          "projected_next_week": 7.8,
+          "trending_adds_48h": 69788,
           "for_need": "FLEX",
           "for_need_label": "FLEX (RB/WR/TE)",
           "fit": "Would compete with your FLEX2 (6.9 PPG value)",
           "faab_range": {
-            "min": 7,
-            "max": 15,
-            "text": "$7-$15 of $74 left"
-          }
-        },
-        {
-          "player_id": "11643",
-          "name": "Jaylen Wright",
-          "position": "RB",
-          "nfl_team": "MIA",
-          "injury_status": null,
-          "recent_ppg": 6.0,
-          "recent_games": 3,
-          "recent_weeks": [
-            14,
-            15,
-            16
-          ],
-          "projected_next_week": 1.0,
-          "trending_adds_48h": 0,
-          "for_need": "RB",
-          "for_need_label": "RB",
-          "fit": "Depth for RB",
-          "faab_range": {
-            "min": 0,
-            "max": 1,
-            "text": "$0-$1 of $74 left"
+            "min": 3,
+            "max": 7,
+            "text": "$3-$7 of $74 left"
           }
         }
       ],
